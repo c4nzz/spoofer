@@ -1,0 +1,1852 @@
+1400df920	00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
+1400dfb98	Unknown exception
+1400dfbe0	bad array new length
+1400dfbf8	string too long
+1400dfcb0	powershell.exe -NoProfile -NonInteractive -WindowStyle Hidden -Command "
+1400dfd48	[EAC Cleaner] Starting trace cleanup...
+1400dfd70	, Failed: 
+1400dfd80	, Missing: 
+1400dfd90	[EAC Cleaner] Removed: 
+1400dfdb0	evicted
+1400dfdc0	[EAC Cleaner] TPM quote key: 
+1400dfde0	[Network] Disabling Wi-Fi / BT adapters...
+1400dfe10	Get-NetAdapter | Disable-NetAdapter -Confirm:$false
+1400dfe78	Adapters disabled.
+1400dfe90	Disable failed (run as admin).
+1400dfeb0	[Spoofer] Running full spoof pipeline...
+1400dfee0	[Spoofer] Spoof completed.
+1400dff00	[Spoofer] Spoof failed.
+1400dff18	[Spoofer] 
+1400dff28	[Spoofer] Detail: 
+1400dff40	[Cleaner] Starting standalone trace / identity cleanup...
+1400dff80	[Cleaner] Traces removed: 
+1400dffa4	Warn: 
+1400dffb0	[Windows ID] 
+1400dffd0	Info: 
+1400dffd8	[TPM Quote Key] 
+1400dfff0	[Cleaner] Cleanup completed.
+1400e0010	HEXRDM SPOOFER
+1400e0020	Spoofer
+1400e0028	Checker
+1400e0038	License
+1400e0040	Enter your license key
+1400e0058	##license
+1400e0068	SIGN IN
+1400e0078	Invalid license key.
+1400e0090	Need Help
+1400e00a0	Contact your reseller to renew or recover your license.
+1400e00d8	Spoofing Logs
+1400e00e8	SpoofingLogs
+1400e00f8	Ready. Press SPOOF to start.
+1400e0118	EAC Cleaner
+1400e0128	Disable Wi-Fi / BT
+1400e013c	SPOOF
+1400e0144	CLEAN
+1400e0150	Serial Checker
+1400e0160	CheckerList
+1400e0170	Unknown
+1400e0178	Scanning serials...
+1400e0190	No data. Reopen this tab to rescan.
+1400e01b4	EXTRA
+1400e01c0	ELEVATED
+1400e01d0	REQUIRED
+1400e01e0	ADMIN STATUS: %s
+1400e01f8	https://discord.gg/hexrdm
+1400e0230	open
+1400e0240	HexRdmWnd
+1400e0258	HexRDm Spoofer
+1400e0278	1.93.1 WIP
+1400e0288	C:\Windows\Fonts\segoeui.ttf
+1400e02a8	HexRdmRoot
+1400e02b8	Sign in to continue
+1400e0308	vector too long
+1400e0318	invalid string position
+1400e0438	generic
+1400e0478	system
+1400e0480	unknown error
+1400e04a0	{%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X}
+1400e0510	{%08x-%04x-%04x-%02x%02x-%02x%02x%02x%02x%02x%02x}
+1400e0580	%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X
+1400e05f0	%08x-%04x-%04x-%02x%02x-%02x%02x%02x%02x%02x%02x
+1400e0658	%05u-%05u-%05u-AA%03u
+1400e0688	BCDFGHJKMPQRTVWXY2346789
+1400e06c8	MachineGuid
+1400e06e0	SOFTWARE\WOW6432Node\Microsoft\Cryptography
+1400e0740	SOFTWARE\Microsoft\Windows NT\CurrentVersion
+1400e07a0	BuildGUID
+1400e07b8	BuildGUIDEx
+1400e07d0	InstallDate
+1400e07e8	InstallTime
+1400e0800	DigitalProductId
+1400e0828	DigitalProductId4
+1400e0850	\DefaultProductKey
+1400e0878	\DefaultProductKey2
+1400e08a0	ProductId
+1400e08b8	OSProductContentId
+1400e08e0	\SoftwareProtectionPlatform
+1400e0918	BackupProductKeyDefault
+1400e0948	ProductActivationTime
+1400e0978	\Activation
+1400e0990	actionlist
+1400e09a8	ServiceSessionId
+1400e09d0	PreviousHwid
+1400e09f0	\ClipSVC\Diagnostics
+1400e0a20	SOFTWARE\Microsoft\SQMClient
+1400e0a60	MachineId
+1400e0a78	WinSqmFirstSessionStartTime
+1400e0ab0	SusClientIdValidation
+1400e0ae0	UserId
+1400e0af0	SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate
+1400e0b60	SusClientId
+1400e0b78	AccountDomainSid
+1400e0ba0	PingID
+1400e0bb0	deviceId
+1400e0bd0	SOFTWARE\Microsoft\Windows\CurrentVersion\OneSettings\WSD\UpdateAgent\QueryParameters
+1400e0c80	LastEventlogWrittenTime
+1400e0cb0	SOFTWARE\Microsoft\Windows\CurrentVersion\Diagnostics\DiagTrack\SevilleEventlogManager
+1400e0d60	StartTime
+1400e0d80	SOFTWARE\Microsoft\Windows\CurrentVersion\VFUProvider
+1400e0df0	IE Installed Date
+1400e0e20	SOFTWARE\Microsoft\Internet Explorer\Migration
+1400e0e80	HiberbootEnabled
+1400e0eb0	SYSTEM\CurrentControlSet\Control\Session Manager\Power
+1400e0f20	WppRecorder_TraceGuid
+1400e0f50	SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows\Win32kWPP\Parameters
+1400e0fe8	kbdclass
+1400e1000	kbdhid
+1400e1010	mouhid
+1400e1020	\Parameters
+1400e1040	SYSTEM\CurrentControlSet\Services\
+1400e1090	HARDWARE\DESCRIPTION\System\BIOS
+1400e10d8	BaseBoardManufacturer
+1400e1108	BaseBoardProduct
+1400e1130	BaseBoardVersion
+1400e1158	BiosMajorRelease
+1400e1180	BiosMinorRelease
+1400e11a8	BIOSReleaseDate
+1400e11c8	BIOSVendor
+1400e11e0	BIOSVersion
+1400e11f8	ECFirmwareMajorRelease
+1400e1228	ECFirmwareMinorRelease
+1400e1258	EnclosureType
+1400e1278	SystemFamily
+1400e1298	SystemManufacturer
+1400e12c0	SystemProductName
+1400e12e8	SystemSKU
+1400e1300	SystemVersion
+1400e1320	SYSTEM\HardwareConfig
+1400e1350	\ComputerIds
+1400e1370	\ProductIds
+1400e1388	LastUse
+1400e13a0	SystemBiosVersion
+1400e13d0	HARDWARE\DESCRIPTION\System\MultifunctionAdapter\0\DiskController\0\DiskPeripheral
+1400e1478	%08x-%08x-A
+1400e1490	Identifier
+1400e14b0	SYSTEM\CurrentControlSet\Enum\SCSI
+1400e14f8	\Device Parameters\Partmgr
+1400e1530	DiskId
+1400e1540	SYSTEM\CurrentControlSet\Control\GraphicsDrivers\Configuration
+1400e15c0	SYSTEM\CurrentControlSet\Control\GraphicsDrivers\Connectivity
+1400e1640	SetId
+1400e1650	SYSTEM\CurrentControlSet\Enum\PCI
+1400e1698	\Device Parameters
+1400e16c0	VideoID
+1400e16d0	AOCID
+1400e16e0	SYSTEM\CurrentControlSet\Services\TPM\WMI
+1400e1738	\TaskStates
+1400e1750	\User
+1400e1760	EKNonce
+1400e1770	\Endorsement
+1400e1790	OwnerAuthNew
+1400e17c0	EkPub
+1400e17d0	\INF\setupapi.dev.log
+1400e1800	*.pf
+1400e1810	\Prefetch
+1400e1828	\Logs\WindowsUpdate
+1400e1850	\Logs\CBS
+1400e1868	\Logs\DISM
+1400e1880	\Logs\DPX
+1400e1898	\Logs\MeasuredBoot
+1400e18c0	\Logs\NetSetup
+1400e18e0	\Logs\waasmedic
+1400e1900	\Microsoft\Windows\Caches
+1400e1940	\Microsoft\Windows\ClipSVC\Archive\Apps
+1400e1990	\Microsoft\Windows\ClipSVC\Archive\KeyHolder
+1400e19f0	\Microsoft\Windows\WER\ReportArchive
+1400e1a40	\Microsoft\Windows\WER\ReportQueue
+1400e1a88	\Microsoft\Windows\WER\Temp
+1400e1ac0	\D3DSCache
+1400e1ad8	\ConnectedDevicesPlatform
+1400e1b10	\Steam\htmlcache
+1400e1b38	\Microsoft\Feeds
+1400e1b60	\Microsoft\Feeds Cache
+1400e1b90	\Microsoft\Windows\History
+1400e1bc8	\Microsoft\Windows\INetCache
+1400e1c08	\Microsoft\Windows\INetCookies
+1400e1c48	\Microsoft\Windows\WebCache
+1400e1c80	\AppData\LocalLow\Microsoft\CryptnetUrlCache
+1400e1ce0	\Microsoft\Windows\Recent
+1400e1d18	\config\config.vdf
+1400e1d40	\config\DialogConfig.vdf
+1400e1d78	\config\virtualgamepadinfo.txt
+1400e1db8	DialogConfigOverlay_*.vdf
+1400e1df0	\config
+1400e1e00	\userdata
+1400e1e18	\config\localconfig.vdf
+1400e1e48	\config\licensecache
+1400e1e78	\config\cloudstorage
+1400e1ea8	\config\librarycache
+1400e1ed8	\querycache
+1400e1ef0	\gamerecordings
+1400e1f10	SOFTWARE\Microsoft\Dfrg\Statistics
+1400e1f60	SYSTEM\CurrentControlSet\Services\bam\State\UserSettings
+1400e1fe0	SYSTEM\ControlSet001\Services\bam\State\UserSettings
+1400e2050	SYSTEM\CurrentControlSet\Services\RdyBoost\Parameters
+1400e20c0	_Classes
+1400e20e0	\Local Settings\Software\Microsoft\Windows\Shell\BagMRU
+1400e2150	\Local Settings\Software\Microsoft\Windows\Shell\Bags
+1400e21c0	\Local Settings\Software\Microsoft\Windows\Shell\MuiCache
+1400e2240	\Software\Microsoft\IdentityCRL
+1400e2280	\Software\Epic Games
+1400e22b0	\Software\Valve\Steam\ActiveProcess
+1400e22f8	\Software\Valve\Steam\Apps
+1400e2330	\Software\Valve\Steam\Users
+1400e2368	\Software\Microsoft\OneDrive
+1400e23b0	\Software\Microsoft\DevDiv\Installation
+1400e2400	\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Compatibility Assistant\Store
+1400e24c0	\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedPidlMRU
+1400e2560	\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\OpenSavePidlMRU
+1400e2600	\Software\Microsoft\Windows\CurrentVersion\Explorer\RecentDocs
+1400e2680	\Software\Microsoft\Windows\CurrentVersion\Explorer\FeatureUsage\AppBadgeUpdated
+1400e2730	\Software\Microsoft\Windows\Shell\BagMRU
+1400e2790	\Software\Microsoft\Windows\Shell\Bags
+1400e27e0	map/set too long
+1400e27f8	0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+1400e2820	DESKTOP-
+1400e2838	COMPUTERNAME
+1400e2858	SeRestorePrivilege
+1400e2880	SeBackupPrivilege
+1400e28a8	ComputerName
+1400e28d0	SYSTEM\CurrentControlSet\Control\ComputerName\ActiveComputerName
+1400e2960	SYSTEM\CurrentControlSet\Control\ComputerName\ComputerName
+1400e29d8	Hostname
+1400e29f0	SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
+1400e2a58	NV Hostname
+1400e2a70	Environment
+1400e2a88	HwProfileGuid
+1400e2ab0	SYSTEM\CurrentControlSet\Control\IDConfigDB\Hardware Profiles\0001
+1400e2b38	(unavailable)
+1400e2b48	MachineGuid
+1400e2b60	SOFTWARE\Microsoft\Cryptography
+1400e2ba0	HwProfileGuid
+1400e2bb0	Reg BaseBoardSerial
+1400e2bc8	BaseBoardSerialNumber
+1400e2bf8	Reg SystemSerial
+1400e2c10	SystemSerialNumber
+1400e2c38	ComputerName
+1400e2c48	ActiveComputerName
+1400e2c60	PendingComputerName
+1400e2c74	%08lX
+1400e2c80	Volume Serial (
+1400e2c90	SMBIOS System Serial
+1400e2cb0	%02X%02X%02X%02X-%02X%02X-%02X%02X-%02X%02X-%02X%02X%02X%02X%02X%02X
+1400e2cf8	SMBIOS System UUID
+1400e2d10	SMBIOS Baseboard Serial
+1400e2d28	SMBIOS Chassis Serial
+1400e2d40	\\.\PhysicalDrive
+1400e2d68	 Serial
+1400e2d70	Adapter
+1400e2d80	Bluetooth
+1400e2d90	Virtual
+1400e2da0	Wintun
+1400e2da8	%02X:%02X:%02X:%02X:%02X:%02X
+1400e2dcc	MAC [
+1400e3008	Spoofer failure, please contact support.
+1400e3038	Spoofer started without Administrator privileges.
+1400e3070	PDB resolution failed: 
+1400e3088	Failed writing hardware identity registry keys.
+1400e30b8	Failed sending profile to AegisSpoofer disk filter.
+1400e30f0	Mapped disk filter device was not reachable.
+1400e3120	powershell.exe -NoProfile -WindowStyle Hidden -Command "Reset-PhysicalDisk *"
+1400e31c0	net.exe stop winmgmt /y
+1400e31f0	net.exe start winmgmt /y
+1400e3228	wevtutil.exe cl System
+1400e3258	wevtutil.exe cl Application
+1400e3290	wevtutil.exe cl Security
+1400e32d0	wevtutil.exe cl "Windows PowerShell"
+1400e3320	wevtutil.exe cl "Microsoft-Windows-PowerShell/Operational"
+1400e33a0	wevtutil.exe cl "Microsoft-Windows-Kernel-PnP/Configuration"
+1400e3420	certutil.exe -URLCache * delete
+1400e3460	fsutil.exe usn deletejournal /d 
+1400e34a8	\Prefetch\
+1400e34c0	APPDATA
+1400e34d0	\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt
+1400e3558	LOCALAPPDATA
+1400e3578	\NYX\nyx.log
+1400e3598	\NYX\nyx.log.1
+1400e35b8	\NYX\crash.flag
+1400e35d8	\NYX\game-crash.flag
+1400e3610	\AegisSpoofer\spoof_baseline.txt
+1400e3658	Spoofer successful.
+1400e3720	iostream
+1400e3730	iostream stream error
+1400e3760	bad cast
+1400e3790	bad locale name
+1400e3830	ios_base::badbit set
+1400e3848	ios_base::failbit set
+1400e3860	ios_base::eofbit set
+1400e39b8	failed to read PE: 
+1400e39d0	invalid DOS header: 
+1400e39e8	invalid NT headers: 
+1400e3a00	unsupported PE format: 
+1400e3a18	truncated section headers: 
+1400e3a38	no debug directory: 
+1400e3a50	truncated debug directory: 
+1400e3a70	%08X%04X%04X%02X%02X%02X%02X%02X%02X%02X%02X%x
+1400e3aa0	no RSDS CodeView entry: 
+1400e3ae8	WinHttpOpen failed: 
+1400e3b00	WinHttpConnect failed: 
+1400e3b20	WinHttpOpenRequest failed: 
+1400e3b40	empty PDB response for 
+1400e3b58	 downloading 
+1400e3b68	HTTP 
+1400e3b70	WinHttpSendRequest failed for 
+1400e3be0	invalid MSF 7.0 header
+1400e3bf8	invalid MSF block map
+1400e3c10	truncated MSF directory map
+1400e3c30	invalid MSF directory block
+1400e3c50	truncated MSF stream directory
+1400e3c70	invalid MSF stream count
+1400e3c90	truncated MSF stream block list
+1400e3cb0	invalid TPI header
+1400e3cc8	truncated TPI stream
+1400e3ce0	type not found in TPI: 
+1400e3d00	member not found in TPI: 
+1400e3d20	invalid DBI stream in 
+1400e3d38	symbol not found in 
+1400e3da8	unordered_map/set too long
+1400e3dc8	invalid hash bucket count
+1400e3de8	0x%08lX
+1400e3df0	kernel-mapper driver load failed: 
+1400e3e18	kernel-mapper args allocation failed
+1400e3e40	kernel-mapper SMBIOS module failed: 
+1400e3e68	kernel-mapper disk filter failed: 
+1400e3e90	0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+1400e3eb8	WD-WCC
+1400e3ec0	WD-WMC
+1400e3ed8	50026B72
+1400e3ef0	\\.\PhysicalDrive0
+1400e3f20	ChassisSerialNumber
+1400e3f48	%08X
+1400e3f60	NTFS    
+1400e3f6c	exFAT
+1400e3f78	EXFAT   
+1400e3f84	FAT32
+1400e3f90	FAT32   
+1400e3f9c	FAT16
+1400e4030	\\.\%c:
+1400e4040	volume in use - could not open for raw write
+1400e40a0	read boot sector failed: 
+1400e40e0	unrecognised filesystem on that volume
+1400e4140	dry run: would write 
+1400e4170	 at 0x
+1400e4190	volume is busy - Windows holds it open; serial unchanged (other vectors still applied)
+1400e4240	lock volume failed: 
+1400e4270	volume is busy - boot sector write denied; serial unchanged
+1400e42e8	write boot sector failed: 
+1400e4320	SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}
+1400e43c0	%02X%02X%02X%02X%02X%02X
+1400e4400	wintun
+1400e4410	wireguard
+1400e4430	vmware
+1400e4440	vbox
+1400e4450	kdnic
+1400e4460	loopback
+1400e4478	PCI\
+1400e4488	USB\
+1400e4498	Characteristics
+1400e44b8	ComponentId
+1400e44d8	DeviceInstanceID
+1400e4500	mac must be 6 bytes
+1400e4528	network class key not readable
+1400e4568	%04u
+1400e4578	OriginalNetworkAddress
+1400e45a8	InstallTimeStamp
+1400e45d0	NetworkInterfaceInstallTimestamp
+1400e4618	NetworkAddress
+1400e4640	no physical adapters found under the network class key
+1400e46b0	4262460
+1400e4738	{PROFILE}
+1400e4750	USERPROFILE
+1400e4768	{LOCAL}
+1400e4778	{ROAM}
+1400e4788	{TEMP}
+1400e4798	TEMP
+1400e47a8	{PROGRAMDATA}
+1400e47c8	ProgramData
+1400e47e0	{WINDIR}
+1400e47f8	  ->  
+1400e4808	[DRY] 
+1400e4818	[OK]  
+1400e4830	[ERR] 
+1400e4840	reg_
+1400e4850	.dat
+1400e4860	  (journaled)
+1400e4880	  (no journal)
+1400e48a8	\rob_run_path.txt
+1400e48d0	[DRY] temp -> 
+1400e48f0	Steam cloud cache (
+1400e4918	LocalLow\Kefir
+1400e4940	DevToDev database, previous device id
+1400e4990	{PROFILE}\AppData\LocalLow\Kefir
+1400e49d8	LocalLow\Unity
+1400e49f8	Unity player cache and logs
+1400e4a30	{PROFILE}\AppData\LocalLow\Unity
+1400e4a78	LocalLow\Temp
+1400e4a98	Unity temp inside LocalLow
+1400e4ad0	{PROFILE}\AppData\LocalLow\Temp
+1400e4b10	Kefir registry
+1400e4b30	HKCU\Software\Kefir (Unity PlayerPrefs)
+1400e4b80	Software\Kefir
+1400e4ba0	Unity registry
+1400e4bc0	HKCU\Software\Unity (all keys)
+1400e4c00	Software\Unity
+1400e4c20	Unity graphics key
+1400e4c50	HKCU\Software\Unity\UnityGraphicsQuality
+1400e4cb0	Software\Unity\UnityGraphicsQuality
+1400e4cf8	Kefir machine key
+1400e4d20	HKLM\SOFTWARE\Kefir
+1400e4d48	SOFTWARE\Kefir
+1400e4d68	Prefetch
+1400e4d80	%WINDIR%\Prefetch\*.pf launch traces
+1400e4dd0	{WINDIR}\Prefetch
+1400e4df8	User temp
+1400e4e10	%TEMP% contents
+1400e4e30	Local temp
+1400e4e48	%LOCALAPPDATA%\Temp contents
+1400e4e88	{LOCAL}\Temp
+1400e4ea8	Windows temp
+1400e4ec8	%WINDIR%\Temp contents
+1400e4ef8	{WINDIR}\Temp
+1400e4f18	Sentry roaming
+1400e4f40	%APPDATA%\Sentry installation id
+1400e4f88	{ROAM}\Sentry
+1400e4fa8	Sentry local
+1400e4fc8	%LOCALAPPDATA%\Sentry
+1400e4ff8	{LOCAL}\Sentry
+1400e5018	EOS storage
+1400e5030	Epic Online Services device ids
+1400e5070	{LOCAL}\EpicOnlineServices
+1400e50a8	EOS alternate
+1400e50d0	Epic Online Services (spaced path)
+1400e5118	{LOCAL}\Epic Online Services
+1400e5158	EAC roaming
+1400e5170	%APPDATA%\EasyAntiCheat cached modules
+1400e51c0	{ROAM}\EasyAntiCheat
+1400e51f0	EAC EOS setup temp
+1400e5220	%TEMP%\EasyAntiCheat_EOS_Setup.exe
+1400e5270	{TEMP}\EasyAntiCheat_EOS_Setup.exe
+1400e52b8	WER report archive
+1400e52e0	%PROGRAMDATA%\Microsoft\Windows\WER\ReportArchive
+1400e5350	{PROGRAMDATA}\Microsoft\Windows\WER\ReportArchive
+1400e53b8	WER report queue
+1400e53e0	%PROGRAMDATA%\Microsoft\Windows\WER\ReportQueue
+1400e5440	{PROGRAMDATA}\Microsoft\Windows\WER\ReportQueue
+1400e54a0	Unity analytics
+1400e54c0	%LOCALAPPDATA%\Unity\Analytics
+1400e5500	{LOCAL}\Unity\Analytics
+1400e5530	Unity persistent
+1400e5560	%LOCALAPPDATA%\Unity\UnityAnalytics
+1400e55a8	{LOCAL}\Unity\UnityAnalytics
+1400e55e8	Unity roaming
+1400e5608	%APPDATA%\Unity
+1400e5628	{ROAM}\Unity
+1400e5648	Unity program data
+1400e5670	%PROGRAMDATA%\Unity
+1400e5698	{PROGRAMDATA}\Unity
+1400e56c0	Unity cache
+1400e56d8	%LOCALAPPDATA%\Unity\cache
+1400e5710	{LOCAL}\Unity\cache
+1400e5738	Kefir local
+1400e5750	%LOCALAPPDATA%\Kefir leftovers
+1400e5790	{LOCAL}\Kefir
+1400e57b0	Kefir roaming
+1400e57d0	%APPDATA%\Kefir leftovers
+1400e5808	{ROAM}\Kefir
+1400e5828	Crash dumps
+1400e5840	%LOCALAPPDATA%\CrashDumps
+1400e5878	{LOCAL}\CrashDumps
+1400e58a0	Steam cloud cache
+1400e58d0	userdata\<id>\4262460 per account
+1400e5928	Software\Valve\Steam
+1400e5958	SteamPath
+1400e5970	SOFTWARE\WOW6432Node\Valve\Steam
+1400e59b8	InstallPath
+1400e59d0	C:\Program Files (x86)\Steam
+1400e5a10	C:\Program Files\Steam
+1400e5a40	D:\Steam
+1400e5a58	D:\SteamLibrary
+1400e5a78	E:\Steam
+1400e5a90	E:\SteamLibrary
+1400e5ab0	\steamapps\libraryfolders.vdf
+1400e5af0	\config\libraryfolders.vdf
+1400e5b28	\steamapps\common\Rob Run
+1400e5b60	.acf
+1400e5b70	\steamapps\appmanifest_
+1400e5ba0	installdir
+1400e5bb8	\steamapps\common\
+1400e5be0	NyxoriaFilter
+1400e5c4d	!This program cannot be run in DOS mode.\r\r\n$
+1400e5e60	.pdata
+1400e5e87	HINIT
+1400e5eaf	b.reloc
+1400e81f0	\DosDevices\NyxoriaFilter
+1400e8230	\Device\NyxoriaFilter
+1400e8260	\Driver\Nyxoria_%08X
+1400e8290	\??\PhysicalDrive%lu
+1400e82d0	SystemSerialNumber
+1400e8300	\Registry\Machine\HARDWARE\DESCRIPTION\System\BIOS
+1400e8370	BaseBoardSerialNumber
+1400e83a0	ChassisSerialNumber
+1400e83d0	MachineGuid
+1400e83f0	\Registry\Machine\SOFTWARE\Microsoft\Cryptography
+1400e8460	ProductId
+1400e8480	\Registry\Machine\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+1400e8998	c:\Users\Mashti\Desktop\rr project\fav\driver\x64\Release\HwidSpoofer.pdb
+1400e8a70	.rdata
+1400e8aa8	.data
+1400e8ac8	.pdata
+1400e936a	RtlInitUnicodeString
+1400e9382	KeGetCurrentIrql
+1400e9396	KeInitializeSpinLock
+1400e93ae	KeAcquireSpinLockAtDpcLevel
+1400e93cc	KeAcquireSpinLockRaiseToDpc
+1400e93ea	KeReleaseSpinLock
+1400e93fe	KeReleaseSpinLockFromDpcLevel
+1400e941e	IofCompleteRequest
+1400e9434	IoCreateDevice
+1400e9446	IoCreateSymbolicLink
+1400e945e	IoDeleteDevice
+1400e9470	IoDeleteSymbolicLink
+1400e9488	IoCreateDriver
+1400e949a	ExAllocatePoolWithTag
+1400e94b2	ExFreePoolWithTag
+1400e94c6	IoAttachDeviceToDeviceStack
+1400e94e4	IofCallDriver
+1400e94f4	IoDetachDevice
+1400e9506	IoGetDeviceObjectPointer
+1400e9522	ObReferenceObjectByHandle
+1400e953e	ObfDereferenceObject
+1400e9556	ZwOpenFile
+1400e9564	ZwClose
+1400e956e	IoFileObjectType
+1400e9582	ZwOpenKey
+1400e958e	ZwSetValueKey
+1400e959e	RtlAnsiCharToUnicodeChar
+1400e95b8	ntoskrnl.exe
+1400e9d88	\\.\NyxoriaFilter
+1400e9db8	powershell.exe
+1400e9dd8	\FavSpoofer
+1400e9df0	\journal
+1400e9e08	registry key not readable
+1400e9e40	journal write failed
+1400e9e70	SOFTWARE\Microsoft\Cryptography
+1400e9eb0	SOFTWARE\Microsoft\Windows NT\CurrentVersion
+1400e9f10	SOFTWARE\Microsoft\SQMClient
+1400e9f50	winid.dat
+1400e9f68	%llu
+1400e9f80	original identity could not be journaled
+1400e9fe0	-NoProfile -Command "Get-CimInstance Win32_OperatingSystem | Out-Null"
+1400ea070	one or more identity values were rejected
+1400ea0d0	Micro-Star International Co., Ltd.
+1400ea120	MAG B660M MORTAR WIFI DDR4 (MS-7D42)
+1400ea170	American Megatrends International, LLC.
+1400ea1c0	B660
+1400ea1d0	1.40
+1400ea1e0	Gigabyte Technology Co., Ltd.
+1400ea220	B550M DS3H
+1400ea238	B550
+1400ea250	ASRock
+1400ea260	B450M Steel Legend
+1400ea288	American Megatrends Inc.
+1400ea2c0	B450
+1400ea2d0	P4.30
+1400ea2e0	ASUSTeK COMPUTER INC.
+1400ea310	TUF GAMING B560M-PLUS
+1400ea340	B560
+1400ea350	1203
+1400ea360	Z690 UD AX DDR4
+1400ea380	Z690
+1400ea3a0	HARDWARE\DESCRIPTION\System\BIOS
+1400ea3f0	SYSTEM\CurrentControlSet\Control\SystemInformation
+1400ea458	wmi_bios.dat
+1400ea478	wmi_info.dat
+1400ea5c8	%s/%02u/%u
+1400ea5e0	unseeded
+1400ea600	BIOS key could not be journaled; 
+1400ea650	Default string
+1400ea670	ChassisAssetTag
+1400ea690	SystemInformation could not be journaled; 
+1400ea6e8	hwid-main
+1400ea700	hwid-set-%d
+1400ea718	ComputerHardwareId
+1400ea740	ComputerHardwareIds
+1400ea768	 hardware GUIDs
+1400ea790	BIOS strings + SystemInformation + 
+1400ea7d8	 values written
+1400ea800	SYSTEM\CurrentControlSet\Services\TPM
+1400ea850	SYSTEM\CurrentControlSet\Services\TPM\WMI
+1400ea8b0	SYSTEM\CurrentControlSet\Services\TPM\PlatformQuoteKeys
+1400ea920	SYSTEM\CurrentControlSet\Services\TPM\WMI\Endorsement
+1400ea990	SYSTEM\CurrentControlSet\Services\TPM\KeyAttestationKeys
+1400eaa10	SYSTEM\CurrentControlSet\Services\TPM\ClearInfo
+1400eaa70	SYSTEM\CurrentControlSet\Services\TPM\ProvisionInfo
+1400eaad8	tpm_quote.dat
+1400eaaf8	tpm_ek.dat
+1400eab10	tpm_aik.dat
+1400eab28	tpm_clear.dat
+1400eab50	EAC handle already absent from NVRAM
+1400eaba0	TBS refused the command - TPM busy, close the game and retry
+1400eac20	EAC persistent key 0x810EAC00 evicted - re-provisions on next launch
+1400eacb0	EAC key eviction returned TPM rc 0x%03X
+1400ead10	no TPM driver key on this machine - nothing to clear
+1400ead80	SYSTEM\CurrentControlSet\Services\EasyAntiCheat_EOS\Attestation
+1400eae00	WindowsAIKHash
+1400eae20	TaskManufacturerId
+1400eae48	%u.%u.0.0
+1400eae60	FirmwareVersionAtLastProvision
+1400eaea0	TaskFirmwareVersion
+1400eaec8	TotalTPMProvisioningCount
+1400eaf00	LastTPMProvisionedBootId
+1400eaf40	 keys, original material not journaled - Restore will be partial
+1400eafc8	cleared 
+1400eafe0	already clear - quote key, EK store, AIK keys all absent
+1400eb060	quote key, EK store, AIK keys cleared, AIK hash regenerated
+1400eb0e0	12th Gen Intel(R) Core(TM) i5-12400F
+1400eb130	12th Gen Intel(R) Core(TM) i5-12600K
+1400eb180	12th Gen Intel(R) Core(TM) i7-12700K
+1400eb1d0	13th Gen Intel(R) Core(TM) i5-13400F
+1400eb220	13th Gen Intel(R) Core(TM) i7-13700K
+1400eb270	HARDWARE\DESCRIPTION\System\CentralProcessor\0
+1400eb2d0	SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}
+1400eb370	SYSTEM\CurrentControlSet\Control\Video
+1400eb3c0	SYSTEM\CurrentControlSet\Control\ComputerName\ComputerName
+1400eb440	SYSTEM\CurrentControlSet\Control\ComputerName\ActiveComputerName
+1400eb4d0	SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
+1400eb540	SOFTWARE\Microsoft\Windows NT\CurrentVersion
+1400eb5a0	SOFTWARE\WOW6432Node\EasyAntiCheat_EOS
+1400eb5f0	surf_vals.dat
+1400eb660	ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789
+1400eb6b0	ProductsInstalled
+1400eb6d8	ErrRpt_LastProductId
+1400eb708	ErrRpt_LastInitProductId
+1400eb740	ErrRpt_LastInitSandboxId
+1400eb778	ErrRpt_LastInitDeploymentId
+1400eb7b0	ErrRpt_LastInitBuildId
+1400eb7e0	ErrRpt_LastInitTime
+1400eb808	ErrRpt_LastUnloadDuration
+1400eb840	ErrRpt_LastInitInfo1
+1400eb870	ErrRpt_LastInitInfo2
+1400eb8a0	ErrRpt_GameState
+1400eb8c8	ErrRpt_ServiceState
+1400eb8f0	ErrRpt_GameCrashPID
+1400eb918	ErrRpt_GameCrashProductId
+1400eb950	ErrRpt_GameCrashCreateTime
+1400eb988	ErrRpt_GameCrashExitTime
+1400eb9c0	ErrRpt_GameCrashExitStatus
+1400eb9f8	ErrRpt_GameCrashInfo01
+1400eba28	ErrRpt_GameCrashInfo02
+1400eba58	ErrRpt_GameCrashInfo03
+1400eba88	ErrRpt_GameCrashInfo04
+1400ebab8	ErrRpt_GameCrashInfo05
+1400ebae8	ErrRpt_GameCrashInfo06
+1400ebb18	ErrRpt_GameCrashInfo07
+1400ebb48	ErrRpt_GameCrashInfo08
+1400ebb78	ErrRpt_GameCrashInfo09
+1400ebba8	ErrRpt_GameCrashInfo10
+1400ebbd8	ErrRpt_GameCrashInfo11
+1400ebc08	ErrRpt_GameCrashInfo12
+1400ebc38	ErrRpt_GameCrashInfo13
+1400ebc68	ErrRpt_GameCrashInfo14
+1400ebc98	ProcessorNameString
+1400ebcc0	~MHz
+1400ebcd0	build-guid
+1400ebcf0	SOFTWARE\EasyAntiCheat_EOS
+1400ebd30	surface originals could not be journaled; 
+1400ebd88	 + BuildGUID
+1400ebda8	CPU strings + machine name 
+1400ebde0	\AppData\LocalLow\Kefir\Rob Run
+1400ebe20	0123456789abcdef
+1400ebe38	\.installation
+1400ebe58	\.sentry-native
+1400ebe80	\installation_id
+1400ebea8	\settings.dat
+1400ebec8	\Sentry
+1400ebed8	sentry-global
+1400ebef8	sentry-game
+1400ebf10	sentry-settings
+1400ebf30	sentry-run
+1400ebf50	no Sentry storage to seed - the game is not installed yet
+1400ebfd0	 files, game id 
+1400ebff8	installation id seeded - 
+1400ec030	{XXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX}
+1400ec080	0123456789ABCDEF
+1400ec0a8	0123456789abcdef
+1400ec0d0	XXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+1400ec118	random_guid: %ws\n
+1400ec130	MutateString
+1400ec140	%s: %ws to %ws\n
+1400ec190	Software\Hex-Rays\IDA\History
+1400ec1d0	Software\Hex-Rays\IDA\History64
+1400ec210	Software\Microsoft\OneDrive\Accounts
+1400ec260	LastEnum
+1400ec280	Software\Microsoft\Windows\CurrentVersion\Explorer\BitBucket
+1400ec300	Software\Microsoft\Windows\CurrentVersion\Explorer\BitBucket\Volume
+1400ec390	Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2
+1400ec410	Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist
+1400ec490	SOFTWARE\Microsoft\Windows NT\CurrentVersion\NetworkCards\%i
+1400ec510	ServiceName
+1400ec528	UserModeDriverGUID
+1400ec550	SYSTEM\ControlSet001\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000
+1400ec5f0	MatchingDeviceId
+1400ec618	HardwareInformation.BiosString
+1400ec658	DriverVersion
+1400ec680	SYSTEM\ControlSet001\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\%04i
+1400ec720	SYSTEM\ControlSet001\Control\IDConfigDB\Hardware Profiles\%04i
+1400ec7a0	SYSTEM\ControlSet001\Control\ProductOptions
+1400ec800	SYSTEM\ControlSet001\Control\SystemInformation
+1400ec860	SYSTEM\ControlSet001\Control\Video
+1400ec8a8	EDID
+1400ec8c0	SYSTEM\ControlSet001\Enum\DISPLAY
+1400ec910	SYSTEM\ControlSet001\Services\monitor\Enum
+1400ec968	AcpiData
+1400ec980	SYSTEM\ControlSet001\Services\mssmbios
+1400ec9d0	BiosData
+1400ec9e8	RegistersData
+1400eca08	SMBiosData
+1400eca20	Dhcpv6DUID
+1400eca40	SYSTEM\ControlSet001\Services\Tcpip6\Parameters
+1400ecaa0	SYSTEM\ControlSet001\Services\TPM\WMI
+1400ecaf0	SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000
+1400ecba0	SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\%04i
+1400ecc48	SYSTEM\MountedDevices
+1400ecc78	Blizzard Entertainment
+1400ecca8	IDA\History
+1400eccc0	BitBucket\Volume
+1400ecce8	Explorer\MountPoints2
+1400ecd18	Explorer\UserAssist
+1400ecd40	\Software\Blizzard Entertainment
+1400ecd88	\Software\Hex-Rays\IDA\History
+1400ecdd0	\Software\Hex-Rays\IDA\History64
+1400ece20	\Software\Microsoft\Windows\CurrentVersion\Explorer\BitBucket\Volume
+1400eceb0	\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2
+1400ecf40	\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist
+1400ed150	NtQuerySystemInformation
+1400ed170	ntdll.dll
+1400ed180	NtDuplicateObject
+1400ed198	NtQueryObject
+1400ed1a8	ALPC Port
+1400ed1c0	RPC Control
+1400ed1d8	wmic diskdrive get serialnumber,model
+1400ed200	ProcessIdentifier
+1400ed230	SOFTWARE\Microsoft\Wbem\Transports\Decoupled\Server
+1400ed298	NtAddAtom
+1400f7d10	abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ
+1400f7d48	ntoskrnl.exe
+1400f7d58	WdFilter.sys
+1400f7d68	xxx????xx
+1400f7d90	xx????xxx
+1400f7db0	x?xx???????????x
+1400f7de0	x?x???x???????????x
+1400f7e40	xxxxxxxxx????xxx
+1400f7e6c	.text
+1400f7e78	xxxxxxxxx????xxxxxxx
+1400f7ea8	xx????xxxx????xxx
+1400f7ed8	xx??x???xxx
+1400f7ef4	PAGELK
+1400f7f00	xx??xx????x???xxx
+1400f7f30	ExAllocatePoolWithTag
+1400f7f48	ExAcquireResourceExclusiveLite
+1400f7f68	ExReleaseResourceLite
+1400f7f80	RtlDeleteElementGenericTableAvl
+1400f7fa0	RtlLookupElementGenericTableAvl
+1400f7fc0	xxxxxx????xxxxx????xxx????xxxxx????x????xx?x
+1400f8020	xxxxxx
+1400f8030	xxx????xxxxx????xxx????x????x
+1400f8070	xxxxxx????xxxxx????xxx????xxxxx????xx????xx?x
+1400f80d0	xxxxxxxx
+1400f80f8	xxx????x?xxxxxxx
+1400f8200	\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r%%%%%%%%%%%%%%%%HHHHHHHHHHHHHHHHTTTTTTTTTTTTTTTTSYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters
+1400f8298	BootId
+1400f82a0	Software\HexRDm
+1400f82b0	Software\VeoxDMA
+1400f82c8	SYSTEM\ZxrgvC
+1400f82d8	SysDtb
+1400f82e0	VirtualLock failed for the CR3 marker page
+1400f8310	HARDWARE\RESOURCEMAP\System Resources\Physical Memory
+1400f8348	.Translated
+1400f8358	\\.\ATSZIO
+1400f8370	opening \\.\ATSZIO failed
+1400f8390	ATSZIO device is not open
+1400f83b0	no cached, low-stub, or reverse-walk CR3 passed validation
+1400f83f0	the validated CR3 does not map an MZ kernel near LSTAR
+1400f8430	ImagePath
+1400f8450	\Registry\Machine\System\CurrentControlSet\Services\
+1400f84c0	SYSTEM\ControlSet001\Services\
+1400f8500	SYSTEM\ControlSet002\Services\
+1400f8540	SYSTEM\CurrentControlSet\Enum\Root\LEGACY_
+1400f85a0	SYSTEM\ControlSet001\Enum\Root\LEGACY_
+1400f85f0	SYSTEM\ControlSet002\Enum\Root\LEGACY_
+1400f875f	gChChChChChChChChEjEjEjEjEjEjEjEjTab
+1400f8788	Dear ImGui 1.93.1 WIP (19301)
+1400f87a8	Size column to fit###SizeOne
+1400f87c8	Size all columns to fit###SizeAll
+1400f87f0	Size all columns to default###SizeAll
+1400f8818	Reset
+1400f8820	Reset order###ResetOrder
+1400f8840	Reset visibility###ResetVisibility
+1400f8868	(Main menu bar)
+1400f8878	(Popup)
+1400f8880	(Untitled)
+1400f8890	Open '%s'
+1400f88a0	Copy Link###CopyLink
+1400f88b8	LeftArrow
+1400f88c8	RightArrow
+1400f88d8	UpArrow
+1400f88e0	DownArrow
+1400f88ec	PageUp
+1400f88f8	PageDown
+1400f8910	Insert
+1400f8918	Delete
+1400f8920	Backspace
+1400f892c	Space
+1400f8934	Enter
+1400f893c	Escape
+1400f8948	LeftCtrl
+1400f8958	LeftShift
+1400f8968	LeftAlt
+1400f8970	LeftSuper
+1400f8980	RightCtrl
+1400f8990	RightShift
+1400f89a0	RightAlt
+1400f89b0	RightSuper
+1400f8ab0	Apostrophe
+1400f8abc	Comma
+1400f8ac4	Minus
+1400f8acc	Period
+1400f8ad4	Slash
+1400f8ae0	Semicolon
+1400f8aec	Equal
+1400f8af8	LeftBracket
+1400f8b08	Backslash
+1400f8b18	RightBracket
+1400f8b28	GraveAccent
+1400f8b38	CapsLock
+1400f8b48	ScrollLock
+1400f8b58	NumLock
+1400f8b60	PrintScreen
+1400f8b6c	Pause
+1400f8b78	Keypad0
+1400f8b80	Keypad1
+1400f8b88	Keypad2
+1400f8b90	Keypad3
+1400f8b98	Keypad4
+1400f8ba0	Keypad5
+1400f8ba8	Keypad6
+1400f8bb0	Keypad7
+1400f8bb8	Keypad8
+1400f8bc0	Keypad9
+1400f8bc8	KeypadDecimal
+1400f8bd8	KeypadDivide
+1400f8be8	KeypadMultiply
+1400f8bf8	KeypadSubtract
+1400f8c08	KeypadAdd
+1400f8c18	KeypadEnter
+1400f8c28	KeypadEqual
+1400f8c38	AppBack
+1400f8c40	AppForward
+1400f8c4c	Oem102
+1400f8c58	GamepadStart
+1400f8c68	GamepadBack
+1400f8c78	GamepadFaceLeft
+1400f8c88	GamepadFaceRight
+1400f8ca0	GamepadFaceUp
+1400f8cb0	GamepadFaceDown
+1400f8cc0	GamepadDpadLeft
+1400f8cd0	GamepadDpadRight
+1400f8ce8	GamepadDpadUp
+1400f8cf8	GamepadDpadDown
+1400f8d08	GamepadL1
+1400f8d18	GamepadR1
+1400f8d28	GamepadL2
+1400f8d38	GamepadR2
+1400f8d48	GamepadL3
+1400f8d58	GamepadR3
+1400f8d68	GamepadLStickLeft
+1400f8d80	GamepadLStickRight
+1400f8d98	GamepadLStickUp
+1400f8da8	GamepadLStickDown
+1400f8dc0	GamepadRStickLeft
+1400f8dd8	GamepadRStickRight
+1400f8df0	GamepadRStickUp
+1400f8e00	GamepadRStickDown
+1400f8e18	MouseLeft
+1400f8e28	MouseRight
+1400f8e38	MouseMiddle
+1400f8e48	MouseX1
+1400f8e50	MouseX2
+1400f8e58	MouseWheelX
+1400f8e68	MouseWheelY
+1400f8e78	ModCtrl
+1400f8e80	ModShift
+1400f8e8c	ModAlt
+1400f8e98	ModSuper
+1400f8ea8	<unknown>
+1400f8eb8	*Missing Text*
+1400f8ec8	imgui.ini
+1400f8ed8	imgui_log.txt
+1400f8ee8	[io] Super+Left Click aliased into Right Click\n
+1400f9ab8	Calling PopStyleColor() too many times!
+1400f9ae0	Calling PushStyleVar() variant with wrong type!
+1400f9b10	Calling PopStyleVar() too many times!
+1400f9b3c	Window
+1400f9b48	Forgot to shutdown Platform backend?
+1400f9b70	Forgot to shutdown Renderer backend?
+1400f9b98	#MOVE
+1400f9ba0	SetActiveID() cancel MovingWindow\n
+1400f9bc8	SetActiveID() 0x%08X in "%s"%*s(previously 0x%08X in "%s")\n
+1400f9c08	Invalid flags for IsItemHovered()!
+1400f9c30	##Background
+1400f9c40	##Foreground
+1400f9c50	NewFrame(): ClearActiveID() 0x%08X because it isn't marked alive anymore!\n
+1400f9ca0	##DragDropCancelHandler
+1400f9cc0	(Debug Log: Auto-disabled some ImGuiDebugLogFlags after 2 frames)\n
+1400f9d08	Debug##Default
+1400f9d18	Forgot to call ImGui::NewFrame()?
+1400f9d40	[io] Calling Platform_SetImeDataFn(): WantVisible: %d, InputPos (%.2f,%.2f) for Viewport 0x%08X\n
+1400f9da8	%s/%s_%08X
+1400f9db8	%s/%08X
+1400f9dc8	#RESIZE
+1400f9dd0	#COLLAPSE
+1400f9ddc	#CLOSE
+1400f9de8	Calling End() too many times!
+1400f9e08	Must call EndPopup() and not End()!
+1400f9e30	Must call EndChild() and not End()!
+1400f9e58	Calling PopItemFlag() too many times!
+1400f9e80	Calling EndDisabled() too many times!
+1400f9ea8	Calling PopTextWrapPos() too many times!
+1400f9ed8	Invalid flags for IsWindowHovered()!
+1400f9f00	Calling PopFocusScope() too many times!
+1400f9f28	Calling PopFont() too many times!
+1400f9f50	Calling PopID() too many times!
+1400f9f78	Super+
+1400f9f88	Shift+
+1400f9f90	Ctrl+
+1400f9f98	%s%s%s%s%s
+1400f9fb0	SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> always, no register\n
+1400fa000	SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> filtered as potential char input\n
+1400fa060	SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> score %d\n
+1400fa0a8	--> granting current route\n
+1400fa0d0	[io] LockWheelingWindow() "%s"\n
+1400fa0f0	Mouse
+1400fa0f8	TouchScreen
+1400fa108	[io] %s: MousePos (-FLT_MAX, -FLT_MAX)\n
+1400fa130	[io] %s: MousePos (%.1f, %.1f) (%s)\n
+1400fa168	[io] %s: MouseButton %d %s (%s)\n
+1400fa190	[io] %s: MouseWheel (%.3f, %.3f) (%s)\n
+1400fa1b8	[io] %s: Key "%s" %s\n
+1400fa1d0	[io] %s: Text: '%s' (U+%08X)\n
+1400fa1f0	[io] %s: AppFocused %d\n
+1400fa208	Processed
+1400fa218	Remaining
+1400fa230	Code uses SetCursorPos()/SetCursorScreenPos() to extend window/parent boundaries.\nPlease submit an item e.g. Dummy() afterwards in order to grow window/parent boundaries.
+1400fa2e0	Missing EndTable()
+1400fa2f8	Missing EndChild()
+1400fa310	Missing End()
+1400fa320	Missing EndTabBar()
+1400fa338	Missing EndMultiSelect()
+1400fa358	Missing EndMenuBar()
+1400fa370	Missing TreePop()
+1400fa388	Missing EndGroup()
+1400fa3a0	Missing PopID()
+1400fa3b0	Missing EndDisabled()
+1400fa3c8	Missing PopStyleColor()
+1400fa3e0	Missing PopItemFlag()
+1400fa3f8	Missing PopStyleVar()
+1400fa410	Missing PopFont()
+1400fa428	Missing PopFocusScope()
+1400fa440	[imgui-error] (current settings: Assert=%d, Log=%d, Tooltip=%d)\n
+1400fa488	[imgui-error] In window '%s': %s\n
+1400fa4b0	In window '%s': %s
+1400fa4c8	(and more errors)
+1400fa4e0	Programmer error: %d visible items with conflicting ID!
+1400fa520	Code should use PushID()/PopID() in loops, or append "##xx" to same-label identifiers!
+1400fa580	Empty label e.g. Button("") == same ID as parent widget/node. Use Button("##xx") instead!
+1400fa5e0	Set io.ConfigDebugHighlightIdConflicts=false to disable this warning in non-programmers builds.
+1400fa640	(Hold Ctrl to: use 
+1400fa658	Item Picker
+1400fa668	 to break in item call-stack, or 
+1400fa690	(Hold Ctrl to: 
+1400fa6a0	https://github.com/ocornut/imgui/blob/master/docs/FAQ.md#qa-usage
+1400fa6e8	read FAQ "About ID Stack System"
+1400fa710	Enable Asserts
+1400fa720	##Tooltip_Error
+1400fa730	MESSAGE FROM DEAR IMGUI
+1400fa748	Calling PopItemWidth() too many times!
+1400fa770	##Tooltip_DragDrop_%02d
+1400fa788	##Tooltip_%02d
+1400fa798	[popup] OpenPopup("%s" -> 0x%08X)\n
+1400fa7c0	[popup] OpenPopupEx(0x%08X)\n
+1400fa7e0	<NULL>
+1400fa7e8	[popup] ClosePopupsOverWindow("%s")\n
+1400fa810	[popup] ClosePopupToLevel(%d), restore_under=%d\n
+1400fa848	[popup] - Closing PopupID 0x%08X Window "%s"\n
+1400fa878	[popup] CloseCurrentPopup %d -> %d\n
+1400fa8a0	##Popup_%08x
+1400fa8b0	%s###Menu_%02d
+1400fa8c0	Calling EndPopup() in wrong window!
+1400fa8f0	[focus] FocusWindow("%s", UnlessBelowModal): prevented by "%s".\n
+1400fa938	[focus] SetNavWindow("%s")\n
+1400fa958	[focus] NavRestoreLayer: from "%s" to SetNavWindow("%s")\n
+1400fa9a0	[nav] NavInitRequest: from NavInitWindow(), init_for_nav=%d, window="%s", layer=%d\n
+1400faa00	[nav] NavInitRequest: ApplyResult: NavID 0x%08X in Layer %d Window "%s"\n
+1400faa50	[nav] NavMoveRequestForward %d\n
+1400faa70	[nav] NavInitRequest: from move, window "%s", layer=%d\n
+1400faaa8	[nav] NavMoveRequest: clamp NavRectRel for gamepad move\n
+1400faae8	[nav] NavMoveSubmitted but not led to a result!\n
+1400fab20	[focus] NavMoveRequest: SetNavWindow("%s")\n
+1400fab50	[nav] NavMoveRequest: result NavID 0x%08X in Layer %d Window "%s"\n
+1400fab98	[nav] NavUpdateCancelRequest()\n
+1400fabb8	##NavUpdateWindowing
+1400fabd0	##MainMenuBar
+1400fabe0	##NavWindowingOverlay
+1400fabf8	[dragdrop] ClearDragDrop()\n
+1400fac18	%*s%.*s
+1400fac30	Pos=%i,%i
+1400fac40	Size=%i,%i
+1400fac50	Collapsed=%d
+1400fac60	IsChild=%d
+1400fac70	LastUsed=%d
+1400fac80	[%s][%s]\n
+1400fac90	IsChild=1\n
+1400faca0	Size=%d,%d\n
+1400facb0	Pos=%d,%d\n
+1400facc0	Collapsed=1\n
+1400facd0	LastUsed=%08d\n
+1400facf0	stb_truetype
+1400fad00	Clear
+1400fad18	[%s] [%05d] 
+1400fad28	[%05d] 
+1400fad30	[imgui] 
+1400fad3c	Table
+1400fad48	HoveredId: 0x%08X
+1400fad60	Press ESC to abort picking.
+1400fad84	Right
+1400fad8c	Middle
+1400fada0	Remap w/ Ctrl+Shift: click anywhere to select new mouse button.
+1400fade0	Click %s Button to break in debugger! (remap w/ Ctrl+Shift)
+1400fae28	(void*)0x%p
+1400fae38	0x%08X [override]
+1400fb070	Incorrect parameter. Did you swap 'thickness' and 'flags'?
+1400fb0e0	..-         -XXXXXXX-    X    -           X           -XXXXXXX          -          XXXXXXX-     XX          - XX       XX ..-         -X.....X-   X.X   -          X.X          -X.....X          -          X.....X-    X..X         -X..X     X..X---         -XXX.XXX-  X...X  -         X...X         -X....X           -           X....X-    X..X         -X...X   X...XX           -  X.X  - X.....X -        X.....X        -X...X            -            X...X-    X..X         - X...X X...X XX          -  X.X  -X.......X-       X.......X       -X..X.X           -           X.X..X-    X..X         -  X...X...X  X.X         -  X.X  -XXXX.XXXX-       XXXX.XXXX       -X.X X.X          -          X.X X.X-    X..XXX       -   X.....X   X..X        -  X.X  -   X.X   -          X.X          -XX   X.X         -         X.X   XX-    X..X..XXX    -    X...X    X...X       -  X.X  -   X.X   -    XX    X.X    XX    -      X.X        -        X.X      -    X..X..X..XX  -     X.X     X....X      -  X.X  -   X.X   -   X.X    X.X    X.X   -       X.X       -       X.X       -    X..X..X..X.X -    X...X    X.....X     -  X.X  -   X.X   -  X..X    X.X    X..X  -        X.X      -      X.X        -XXX X..X..X..X..X-   X.....X   X......X    -  X.X  -   X.X   - X...XXXXXX.XXXXXX...X -         X.X   XX-XX   X.X         -X..XX........X..X-  X...X...X  X.......X   -  X.X  -   X.X   -X.....................X-          X.X X.X-X.X X.X          -X...X...........X- X...X X...X X........X  -  X.X  -   X.X   - X...XXXXXX.XXXXXX...X -           X.X..X-X..X.X           - X..............X-X...X   X...XX.........X -XXX.XXX-   X.X   -  X..X    X.X    X..X  -            X...X-X...X            -  X.............X-X..X     X..XX..........X-X.....X-   X.X   -   X.X    X.X    X.X   -           X....X-X....X           -  X.............X- XX       XX X......XXXXX-XXXXXXX-   X.X   -    XX    X.X    XX    -          X.....X-X.....X          -   X............X--------------X...X..X    ---------   X.X   -          X.X          -          XXXXXXX-XXXXXXX          -   X...........X -             X..X X..X   -       -XXXX.XXXX-       XXXX.XXXX       -------------------------------------    X..........X -             X.X  X..X   -       -X.......X-       X.......X       -    XX           XX    -           -    X..........X -             XX    X..X  -       - X.....X -        X.....X        -   X.X           X.X   -           -     X........X  -                   X..X  -       -  X...X  -         X...X         -  X..X           X..X  -           -     X........X  -                    XX   -       -   X.X   -          X.X          - X...XXXXXXXXXXXXX...X -           -     XXXXXXXXXX  -             -------------       -    X    -           X           -X.....................X-           -------------------                                 ----------------------------------- X...XXXXXXXXXXXXX...X -                                                                                                 -  X..X           X..X  -                                                                                                 -   X.X           X.X   -                                                                                                 -    XX           XX    -                                           
+1400fe7d2	 !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`a
+140101d28	[font] ImFontAtlas::ClearFonts()\n
+140101d50	Backend does not support ImGuiBackendFlags_RendererHasTextures, and font atlas is not built! Update backend OR make sure you called ImGui_ImplXXXX_NewFrame() function for renderer backend, which should call io.Fonts->GetTexDataAsRGBA32() / GetTexDataAsAlpha8().
+140101e60	Called ImFontAtlas::Build() before ImGuiBackendFlags_RendererHasTextures got set! With new backends: you don't need to call Build().
+140101ee8	ProggyClean.ttf
+140101ef8	ProggyForever.ttf
+140101f10	While loading '%s'\n
+140101f28	Could not load font file!
+140101f50	[font] Created baked %.2fpx\n
+140101f70	[font] Discard baked %.2f for "%s"\n
+140101fa0	[font] Texture #%03d: resize+repack %dx%d => Texture #%03d: %dx%d\n
+140101fe8	[font] Texture #%03d: resize failed. Will grow.\n
+140102020	[font] Failed packing %dx%d rectangle. Returning fallback.\n
+140102060	[font] Texture #%03d: create %dx%d\n
+140102090	[font] Texture #%03d: destroy %dx%d, texid=0x%I64X, backend_data=%p\n
+1401020e0	[font] Texture #%03d: update %d regions, texid=0x%I64X, backend_data=0x%I64X\n
+140102130	stbtt_GetFontOffsetForIndex(): FontData is incorrect, or FontNo cannot be found.
+140102190	stbtt_InitFont(): failed to parse FontData. It is correct and complete? Check FontDataSize.
+1401021f8	.,;!?"
+1401022de	L?XXXXXXXXXXXXXXXX[table] 0x%08X RefScale %.3f -> %.3f, scaling width by %.3f\n
+140102330	EndTable() call should only be done while in BeginTable() scope!
+140102378	Mismatching PushID/PopID!
+140102398	Too many PopItemWidth!
+1401023b0	TableSetupColumn(): can only specify width/weight if sizing policy is set explicitly in either Table or Column.
+140102420	[table] Reconcile columns for table 0x%08X\n
+140102450	[table] - old %d -> new %d "%s"\n
+140102478	##ContextMenu
+140102488	<Unknown>
+140102498	0x%08X,%d
+1401024a8	RefScale=%f
+1401024b8	Column %d%n
+1401024c8	UserID=0x%08X%n
+1401024d8	Width=%d%n
+1401024e8	Weight=%f%n
+1401024f8	Visible=%d%n
+140102508	Order=%d%n
+140102518	Sort=%d%c%n
+140102528	ID=0x%08X%n
+140102538	[%s][0x%08X,%d]\n
+140102550	RefScale=%g\n
+140102560	Column %-2d
+140102570	 Weight=%.4f
+140102580	 Width=%d
+140102590	 Visible=%d
+1401025a0	 Order=%d
+1401025b0	 Sort=%d%c
+1401025c0	 ID=0x%08X
+140102608	%I64u
+140102610	float
+14010261c	double
+140102630	char*
+140102640	#SCROLLX
+140102650	#SCROLLY
+140102670	--------------------------------\n
+140102698	##ComboPopup
+1401026b0	##Combo_%02d
+1401026c0	Calling EndCombo() in wrong window!
+140102908	SelectAll
+140102918	[selection] %s: Request: SetAll %d (= %s)\n
+140102950	[selection] %s: Request: SetRange %I64d..%I64d (0x%I64X..0x%I64X) = %d (dir %d)\n
+1401029a8	EndMultiSelect() FocusScope mismatch!
+1401029d0	[selection] EndMultiSelect: Reset RangeSrcItem.\n
+140102a08	[selection] EndMultiSelect: Reset NavIdItem.\n
+140102a38	EndMultiSelect
+140102a48	Calling EndMenu() in wrong window!
+140102a70	Mismatched BeginTabBar()/EndTabBar()!
+140102b68	vertexBuffer
+140102ba8	ProjectionMatrix
+140102bcc	Microsoft (R) HLSL Shader Compiler 10.1
+140102c4c	POSITION
+140102c55	COLOR
+140102c5b	TEXCOORD
+140102cbc	SV_POSITION
+140102cc8	COLOR
+140102cce	TEXCOORD
+140102de0	STATt
+140102ef8	sampler0
+140102f01	texture0
+140102f0a	Microsoft (R) HLSL Shader Compiler 10.1
+140102f8c	SV_POSITION
+140102f98	COLOR
+140102f9e	TEXCOORD
+140102fd0	SV_Target
+140103078	STATt
+1401030f8	POSITION
+140103108	TEXCOORD
+140103114	COLOR
+14010314f	iimgui_impl_dx11
+1401031a0	imgui_impl_win32
+1401031b8	xinput1_4.dll
+1401031c8	xinput1_3.dll
+1401031d8	xinput9_1_0.dll
+1401031e8	xinput1_2.dll
+1401031f8	xinput1_1.dll
+140103208	XInputGetCapabilities
+140103220	XInputGetState
+140103290	device or resource busy
+1401032a8	invalid argument
+1401032c0	no such process
+1401032d0	not enough memory
+1401032e8	operation not permitted
+140103300	resource deadlock would occur
+140103320	resource unavailable try again
+140103398	bad allocation
+1401033c0	bad function call
+140105ae0	!x-sys-default-locale
+140105b10	success
+140105b18	address family not supported
+140105b38	address in use
+140105b48	address not available
+140105b60	already connected
+140105b78	argument list too long
+140105b90	argument out of domain
+140105ba8	bad address
+140105bb8	bad file descriptor
+140105bd0	bad message
+140105be0	broken pipe
+140105bf0	connection aborted
+140105c08	connection already in progress
+140105c28	connection refused
+140105c40	connection reset
+140105c58	cross device link
+140105c70	destination address required
+140105c90	directory not empty
+140105ca8	executable format error
+140105cc0	file exists
+140105cd0	file too large
+140105ce0	filename too long
+140105cf8	function not supported
+140105d10	host unreachable
+140105d28	identifier removed
+140105d40	illegal byte sequence
+140105d58	inappropriate io control operation
+140105d80	interrupted
+140105d90	invalid seek
+140105da0	io error
+140105db0	is a directory
+140105dc0	message size
+140105dd0	network down
+140105de0	network reset
+140105df0	network unreachable
+140105e08	no buffer space
+140105e18	no child process
+140105e30	no link
+140105e38	no lock available
+140105e50	no message available
+140105e68	no message
+140105e78	no protocol option
+140105e90	no space on device
+140105ea8	no stream resources
+140105ec0	no such device or address
+140105ee0	no such device
+140105ef0	no such file or directory
+140105f10	not a directory
+140105f20	not a socket
+140105f30	not a stream
+140105f40	not connected
+140105f50	not supported
+140105f60	operation canceled
+140105f78	operation in progress
+140105f90	operation not supported
+140105fa8	operation would block
+140105fc0	owner dead
+140105fd0	permission denied
+140105fe8	protocol error
+140105ff8	protocol not supported
+140106010	read only file system
+140106028	result out of range
+140106040	state not recoverable
+140106058	stream timeout
+140106068	text file busy
+140106078	timed out
+140106088	too many files open in system
+1401060a8	too many files open
+1401060c0	too many links
+1401060d0	too many symbolic link levels
+1401060f0	value too large
+140106100	wrong protocol type
+1401068b0	unknown error
+1401068c0	invalid random_device value
+140106b18	w+bx
+140106cb8	bad exception
+140106cc8	__based(
+140106cd8	__cdecl
+140106ce0	__stdcall
+140106cf0	__thiscall
+140106d00	__fastcall
+140106d10	__vectorcall
+140106d20	__preserve_none
+140106d30	__clrcall
+140106d48	__swift_1
+140106d58	__swift_2
+140106d68	__swift_3
+140106d80	__restrict
+140106d90	__unaligned
+140106da0	restrict(
+140106db8	 delete
+140106de0	operator
+140106e50	`vftable'
+140106e60	`vbtable'
+140106e88	`local static guard'
+140106ea0	`string'
+140106eb0	`vbase destructor'
+140106ec8	`vector deleting destructor'
+140106ee8	`default constructor closure'
+140106f08	`scalar deleting destructor'
+140106f28	`vector constructor iterator'
+140106f48	`vector destructor iterator'
+140106f68	`vector vbase constructor iterator'
+140106f90	`virtual displacement map'
+140106fb0	`eh vector constructor iterator'
+140106fd8	`eh vector destructor iterator'
+140106ff8	`eh vector vbase constructor iterator'
+140107020	`copy constructor closure'
+140107040	`udt returning'
+140107060	`local vftable'
+140107070	`local vftable constructor closure'
+1401070a0	 delete[]
+1401070b0	`omni callsig'
+1401070c0	`placement delete closure'
+1401070e0	`placement delete[] closure'
+140107100	`managed vector constructor iterator'
+140107128	`managed vector destructor iterator'
+140107150	`eh vector copy constructor iterator'
+140107178	`eh vector vbase copy constructor iterator'
+1401071a8	`dynamic initializer for '
+1401071c8	`dynamic atexit destructor for '
+1401071f0	`vector copy constructor iterator'
+140107218	`vector vbase copy constructor iterator'
+140107248	`managed vector copy constructor iterator'
+140107278	`local static thread guard'
+140107298	operator "" 
+1401072a8	operator co_await
+1401072c0	operator<=>
+1401072d0	 Type Descriptor'
+1401072e8	 Base Class Descriptor at (
+140107308	 Base Class Array'
+140107320	 Class Hierarchy Descriptor'
+140107340	 Complete Object Locator'
+140107360	`anonymous namespace'
+140107d30	(null)
+140107d40	COMSPEC
+140107d48	cmd.exe
+140108730	minkernel\crts\ucrt\inc\corecrt_internal_strtox.h
+1401087a0	__crt_strtox::floating_point_value::as_double
+140108800	_is_double
+140108820	__crt_strtox::floating_point_value::as_float
+140108880	!_is_double
+140108920	INITY
+140108928	inity
+140108a7c	fmodf
+140108a84	sqrtf
+140108a8c	acosf
+140109960	LC_ALL
+140109970	LC_COLLATE
+140109988	LC_CTYPE
+1401099a0	LC_MONETARY
+1401099b8	LC_NUMERIC
+1401099d0	LC_TIME
+14010a4b8	mscoree.dll
+14010a4d0	CorExitProcess
+14010a6f0	api-ms-win-core-datetime-l1-1-1
+14010a730	api-ms-win-core-fibers-l1-1-2
+14010a770	api-ms-win-core-file-l1-2-4
+14010a7a8	api-ms-win-core-file-l1-2-2
+14010a7e0	api-ms-win-core-file-l2-1-4
+14010a820	api-ms-win-core-localization-l1-2-1
+14010a870	api-ms-win-core-localization-obsolete-l1-2-0
+14010a8d0	api-ms-win-core-processthreads-l1-1-2
+14010a920	api-ms-win-core-string-l1-1-0
+14010a960	api-ms-win-core-synch-l1-2-0
+14010a9a0	api-ms-win-core-sysinfo-l1-2-1
+14010a9e0	api-ms-win-core-winrt-l1-1-0
+14010aa20	api-ms-win-core-xstate-l2-1-0
+14010aa60	api-ms-win-rtcore-ntuser-window-l1-1-0
+14010aab0	api-ms-win-security-systemfunctions-l1-1-0
+14010ab10	ext-ms-win-ntuser-dialogbox-l1-1-0
+14010ab60	ext-ms-win-ntuser-windowstation-l1-1-0
+14010abb0	advapi32
+14010abc8	kernel32
+14010abe0	kernelbase
+14010abf8	ntdll
+14010ac10	api-ms-win-appmodel-runtime-l1-1-2
+14010ac58	user32
+14010ac68	api-ms-
+14010ac78	ext-ms-
+14010ac90	AreFileApisANSI
+14010aca8	CompareStringEx
+14010acc0	EnumSystemLocalesEx
+14010ace0	FlsGetValue2
+14010acf8	GetDateFormatEx
+14010ad10	GetLocaleInfoEx
+14010ad28	GetTimeFormatEx
+14010ad40	GetUserDefaultLocaleName
+14010ad68	IsValidLocaleName
+14010ad88	LCMapStringEx
+14010ada0	LCIDToLocaleName
+14010adc0	LocaleNameToLCID
+14010add8	RoInitialize
+14010adf0	RoUninitialize
+14010ae08	AppPolicyGetProcessTerminationMethod
+14010ae38	AppPolicyGetThreadInitializationType
+14010ae68	SystemFunction036
+14010b15c	Sunday
+14010b164	Monday
+14010b170	Tuesday
+14010b178	Wednesday
+14010b188	Thursday
+14010b194	Friday
+14010b1a0	Saturday
+14010b1e0	January
+14010b1e8	February
+14010b1f4	March
+14010b1fc	April
+14010b214	August
+14010b220	September
+14010b230	October
+14010b238	November
+14010b248	December
+14010b260	MM/dd/yy
+14010b270	dddd, MMMM dd, yyyy
+14010b288	HH:mm:ss
+14010b2d0	Sunday
+14010b2e0	Monday
+14010b2f0	Tuesday
+14010b300	Wednesday
+14010b318	Thursday
+14010b330	Friday
+14010b340	Saturday
+14010b3b8	January
+14010b3c8	February
+14010b3e0	March
+14010b3f0	April
+14010b400	June
+14010b410	July
+14010b420	August
+14010b430	September
+14010b448	October
+14010b458	November
+14010b470	December
+14010b498	MM/dd/yy
+14010b4b0	dddd, MMMM dd, yyyy
+14010b4d8	HH:mm:ss
+14010b4f0	en-US
+14010b590	NAN(SNAN)
+14010b5a0	nan(snan)
+14010b5b0	NAN(IND)
+14010b5c0	nan(ind)
+14010b5cc	e+000
+14010b660	UTF-8
+14010b668	UTF-16LEUNICODE
+14010b680	UTF-8
+14010b690	UTF-16LEUNICODE
+14010d210	log10
+14010da70	ja-JP
+14010da80	zh-CN
+14010da90	ko-KR
+14010daa0	zh-TW
+14010e048	american
+14010e060	american english
+14010e088	american-english
+14010e0b0	australian
+14010e0c8	belgian
+14010e0d8	canadian
+14010e100	chinese
+14010e110	chinese-hongkong
+14010e138	chinese-simplified
+14010e160	chinese-singapore
+14010e188	chinese-traditional
+14010e1b0	dutch-belgian
+14010e1d0	english-american
+14010e1f8	english-aus
+14010e210	english-belize
+14010e230	english-can
+14010e248	english-caribbean
+14010e270	english-ire
+14010e288	english-jamaica
+14010e2a8	english-nz
+14010e2c0	english-south africa
+14010e2f0	english-trinidad y tobago
+14010e328	english-uk
+14010e340	english-us
+14010e358	english-usa
+14010e370	french-belgian
+14010e390	french-canadian
+14010e3b0	french-luxembourg
+14010e3d8	french-swiss
+14010e3f8	german-austrian
+14010e418	german-lichtenstein
+14010e440	german-luxembourg
+14010e468	german-swiss
+14010e488	irish-english
+14010e4a8	italian-swiss
+14010e4c8	norwegian
+14010e4e0	norwegian-bokmal
+14010e508	norwegian-nynorsk
+14010e530	portuguese-brazilian
+14010e560	spanish-argentina
+14010e588	spanish-bolivia
+14010e5a8	spanish-chile
+14010e5c8	spanish-colombia
+14010e5f0	spanish-costa rica
+14010e618	spanish-dominican republic
+14010e650	spanish-ecuador
+14010e670	spanish-el salvador
+14010e698	spanish-guatemala
+14010e6c0	spanish-honduras
+14010e6e8	spanish-mexican
+14010e708	spanish-modern
+14010e728	spanish-nicaragua
+14010e750	spanish-panama
+14010e770	spanish-paraguay
+14010e798	spanish-peru
+14010e7b8	spanish-puerto rico
+14010e7e0	spanish-uruguay
+14010e800	spanish-venezuela
+14010e828	swedish-finland
+14010e848	swiss
+14010e870	america
+14010e880	britain
+14010e890	china
+14010e8b0	england
+14010e8c0	great britain
+14010e8e0	holland
+14010e8f0	hong-kong
+14010e908	new-zealand
+14010e928	pr china
+14010e940	pr-china
+14010e958	puerto-rico
+14010e980	south africa
+14010e9a0	south korea
+14010e9b8	south-africa
+14010e9d8	south-korea
+14010e9f0	trinidad & tobago
+14010ea18	united-kingdom
+14010ea38	united-states
+14010ea58	utf8
+14010ea70	utf-8
+14010fb70	de-DE
+14010fcf0	sl-SI
+14010fdf8	hi-IN
+14010fe90	bn-IN
+14010fea0	pa-IN
+14010fec0	ta-IN
+14010fed0	te-IN
+14010fee0	kn-IN
+14010ff10	sa-IN
+14010ffc0	de-CH
+140110040	sr-SP-Latn
+140110080	se-SE
+1401100e8	de-AT
+140110128	sr-SP-Cyrl
+1401101b0	fr-CH
+140110200	de-LI
+140110240	bs-BA-Latn
+1401102a8	sr-BA-Latn
+1401114c0	bn-in
+1401114d0	bs-ba-latn
+140111528	de-at
+140111538	de-ch
+140111548	de-de
+140111558	de-li
+140111808	fr-ch
+140111878	hi-in
+140111938	kn-in
+140111a68	pa-in
+140111af8	sa-in
+140111b28	se-se
+140111b48	sl-si
+140111be0	sr-ba-latn
+140111bf8	sr-sp-cyrl
+140111c10	sr-sp-latn
+140111c68	ta-in
+140111c78	te-in
+140111db4	1#INF
+140111dbc	1#QNAN
+140111dc4	1#SNAN
+140111dcc	1#IND
+1401120a0	CONOUT$
+140114ea4	.rdata
+140114ef0	.rdata$voltmd
+140115018	.data
+14011505c	.pdata
+14011506c	.fptable
+140124fc2	D3D11CreateDeviceAndSwapChain
+140124fe0	d3d11.dll
+140124fec	ShellExecuteW
+140124ffc	SHGetKnownFolderPath
+140125012	SHELL32.dll
+140125020	TranslateMessage
+140125034	DispatchMessageW
+140125048	PeekMessageW
+140125058	DefWindowProcW
+14012506a	PostQuitMessage
+14012507c	UnregisterClassW
+140125090	RegisterClassExW
+1401250a4	CreateWindowExW
+1401250b6	DestroyWindow
+1401250c6	ShowWindow
+1401250d4	GetSystemMetrics
+1401250e8	UpdateWindow
+1401250f8	ScreenToClient
+14012510a	LoadCursorW
+140125118	SendMessageTimeoutW
+14012512e	wsprintfW
+14012513a	OpenClipboard
+14012514a	CloseClipboard
+14012515c	SetClipboardData
+140125170	GetClipboardData
+140125184	EmptyClipboard
+140125196	GetKeyboardLayout
+1401251aa	TrackMouseEvent
+1401251bc	GetMessageExtraInfo
+1401251d2	GetKeyState
+1401251e0	GetCapture
+1401251ee	SetCapture
+1401251fc	ReleaseCapture
+14012520e	IsWindowUnicode
+140125220	GetForegroundWindow
+140125236	GetClientRect
+140125246	SetCursorPos
+140125256	SetCursor
+140125262	GetCursorPos
+140125272	ClientToScreen
+140125282	USER32.dll
+140125290	BCryptGenRandom
+1401252a0	bcrypt.dll
+1401252ae	WinHttpOpen
+1401252bc	WinHttpCloseHandle
+1401252d2	WinHttpConnect
+1401252e4	WinHttpReadData
+1401252f6	WinHttpQueryDataAvailable
+140125312	WinHttpSetTimeouts
+140125328	WinHttpOpenRequest
+14012533e	WinHttpSendRequest
+140125354	WinHttpReceiveResponse
+14012536e	WinHttpQueryHeaders
+140125382	WINHTTP.dll
+140125390	OpenProcessToken
+1401253a4	AdjustTokenPrivileges
+1401253bc	LookupPrivilegeValueW
+1401253d4	RegCloseKey
+1401253e2	RegCreateKeyExW
+1401253f4	RegDeleteValueW
+140125406	RegEnumKeyExW
+140125416	RegOpenKeyExW
+140125426	RegQueryValueExW
+14012543a	RegSetValueExW
+14012544c	RegDeleteTreeW
+14012545e	GetTokenInformation
+140125474	RegEnumValueW
+140125484	RegQueryInfoKeyW
+140125498	RegDeleteKeyW
+1401254a8	RegSetValueW
+1401254b8	RegGetValueW
+1401254c8	SetKernelObjectSecurity
+1401254e2	ConvertStringSecurityDescriptorToSecurityDescriptorW
+14012551a	RegCreateKeyExA
+14012552c	RegOpenKeyExA
+14012553c	RegQueryValueExA
+140125550	RegSetValueExA
+140125562	RegCreateKeyW
+140125572	RegOpenKeyW
+140125580	RegSetKeyValueW
+140125590	ADVAPI32.dll
+1401255a0	CoTaskMemFree
+1401255b0	CoCreateGuid
+1401255be	ole32.dll
+1401255ca	SetupDiGetDeviceInstanceIdW
+1401255e8	SetupDiEnumDeviceInfo
+140125600	SetupDiDestroyDeviceInfoList
+140125620	SetupDiGetClassDevsW
+140125638	SetupDiCallClassInstaller
+140125654	SetupDiSetClassInstallParamsW
+140125672	SETUPAPI.dll
+140125682	GetAdaptersAddresses
+140125698	IPHLPAPI.DLL
+1401256a8	NtQuerySystemInformation
+1401256c4	RtlAdjustPrivilege
+1401256da	RtlInitUnicodeString
+1401256f2	NtLoadDriver
+140125702	NtUnloadDriver
+140125712	ntdll.dll
+14012571e	Tbsi_Context_Create
+140125734	Tbsip_Context_Close
+14012574a	Tbsip_Submit_Command
+140125760	tbs.dll
+14012576a	CloseHandle
+140125778	WaitForSingleObject
+14012578e	GetExitCodeProcess
+1401257a4	CreateProcessW
+1401257b6	WideCharToMultiByte
+1401257cc	GetEnvironmentVariableW
+1401257e6	SetEnvironmentVariableW
+140125800	CreateFileW
+14012580e	DeleteFileW
+14012581c	FindClose
+140125828	FindFirstFileW
+14012583a	FindNextFileW
+14012584a	FlushFileBuffers
+14012585e	GetDriveTypeW
+14012586e	GetFileSizeEx
+14012587e	GetLogicalDrives
+140125892	GetVolumeInformationW
+1401258aa	RemoveDirectoryW
+1401258be	SetFileAttributesW
+1401258d4	WriteFile
+1401258e0	GetLastError
+1401258f0	DeviceIoControl
+140125902	GetCurrentProcess
+140125916	GetSystemDirectoryA
+14012592c	GetWindowsDirectoryW
+140125944	SetComputerNameExW
+14012595a	GetSystemFirmwareTable
+140125974	SetComputerNameW
+140125988	GetComputerNameW
+14012599c	Sleep
+1401259a4	MultiByteToWideChar
+1401259ba	ReadFile
+1401259c6	SetFilePointer
+1401259d8	GetFileAttributesW
+1401259ee	GetFileSize
+1401259fc	GetModuleFileNameW
+140125a12	MoveFileExW
+140125a20	CreatePipe
+140125a2e	GetTickCount64
+140125a40	CreateDirectoryW
+140125a54	GetSystemTimeAsFileTime
+140125a6e	lstrlenW
+140125a7a	DuplicateHandle
+140125a8c	OpenProcess
+140125a9a	GetModuleHandleA
+140125aae	GetProcAddress
+140125ac0	LocalFree
+140125acc	GetCurrentProcessId
+140125ae2	GetCurrentThreadId
+140125af8	VirtualAlloc
+140125b08	VirtualFree
+140125b16	GlobalMemoryStatusEx
+140125b2e	GetPhysicallyInstalledSystemMemory
+140125b54	VirtualLock
+140125b62	VirtualUnlock
+140125b72	GetTempPathW
+140125b82	OutputDebugStringA
+140125b98	GlobalAlloc
+140125ba6	GlobalUnlock
+140125bb6	GlobalLock
+140125bc4	GlobalFree
+140125bd2	QueryPerformanceCounter
+140125bec	QueryPerformanceFrequency
+140125c08	FreeLibrary
+140125c16	LoadLibraryA
+140125c26	GetLocaleInfoA
+140125c38	IsDBCSLeadByte
+140125c4a	ReleaseSRWLockExclusive
+140125c64	AcquireSRWLockExclusive
+140125c7e	FormatMessageA
+140125c90	GetLocaleInfoEx
+140125ca2	FindFirstFileExW
+140125cb6	GetFileAttributesExW
+140125cce	SetFileInformationByHandle
+140125cec	CreateFile2
+140125cfa	GetModuleHandleW
+140125d0e	GetFileInformationByHandleEx
+140125d2e	WakeAllConditionVariable
+140125d4a	SleepConditionVariableSRW
+140125d66	EnterCriticalSection
+140125d7e	LeaveCriticalSection
+140125d96	InitializeCriticalSectionEx
+140125db4	DeleteCriticalSection
+140125dcc	EncodePointer
+140125ddc	DecodePointer
+140125dec	LCMapStringEx
+140125dfc	GetStringTypeW
+140125e0e	GetCPInfo
+140125e1a	SetUnhandledExceptionFilter
+140125e38	GetStartupInfoW
+140125e4a	IsProcessorFeaturePresent
+140125e66	InitializeSListHead
+140125e7a	KERNEL32.dll
+140125e8a	ImmGetContext
+140125e9a	ImmReleaseContext
+140125eae	ImmSetCompositionWindow
+140125ec8	ImmSetCandidateWindow
+140125ede	IMM32.dll
+140125eea	RtlPcToFileHeader
+140125efe	RtlLookupFunctionEntry
+140125f18	RtlUnwindEx
+140125f26	RtlCaptureContext
+140125f3a	RtlVirtualUnwind
+140125f4e	RaiseException
+140125f60	SetLastError
+140125f70	FlsAlloc
+140125f7c	FlsGetValue
+140125f8a	FlsSetValue
+140125f98	FlsFree
+140125fa2	CreateThread
+140125fb2	ExitThread
+140125fc0	FreeLibraryAndExitThread
+140125fdc	GetModuleHandleExW
+140125ff2	ExitProcess
+140126000	TerminateProcess
+140126014	GetStdHandle
+140126024	IsDebuggerPresent
+140126038	UnhandledExceptionFilter
+140126054	HeapAlloc
+140126060	HeapFree
+14012606c	VirtualProtect
+14012607e	LoadLibraryExW
+140126090	CompareStringW
+1401260a2	LCMapStringW
+1401260b2	GetLocaleInfoW
+1401260c4	IsValidLocale
+1401260d4	GetUserDefaultLCID
+1401260ea	EnumSystemLocalesW
+140126100	GetFileType
+14012610e	GetConsoleOutputCP
+140126124	GetConsoleMode
+140126136	SetFilePointerEx
+14012614a	ReadConsoleW
+14012615a	HeapReAlloc
+140126168	GetTimeZoneInformation
+140126182	IsValidCodePage
+140126194	GetACP
+14012619e	GetOEMCP
+1401261aa	GetCommandLineA
+1401261bc	GetCommandLineW
+1401261ce	GetEnvironmentStringsW
+1401261e8	FreeEnvironmentStringsW
+140126202	GetProcessHeap
+140126214	SetStdHandle
+140126224	HeapSize
+140126230	WriteConsoleW
+140126240	SetEndOfFile
+140126250	RtlUnwind
+14013c5fa	abcdefghijklmnopqrstuvwxyz
+14013c61a	ABCDEFGHIJKLMNOPQRSTUVWXYZ
+14013c821	abcdefghijklmnopqrstuvwxyz
+14013c841	ABCDEFGHIJKLMNOPQRSTUVWXYZ
+14013ca10	.?AVexception@std@@
+14013ca38	.?AVbad_array_new_length@std@@
+14013ca68	.?AVbad_alloc@std@@
+14013ca90	.?AV<lambda_1>@?1???R0?1??StartFullSpoof@?A0x2b23d740@@YAXAEAUAppState@2@_N1@Z@QEBA@XZ@
+14013caf8	.?AVruntime_error@std@@
+14013cb20	.?AVsystem_error@std@@
+14013cb48	.?AV_System_error@std@@
+14013cb70	.?AVbad_cast@std@@
+14013cb98	.?AVfailure@ios_base@std@@
+14013cbc8	.?AV<lambda_7>@?1??spoof_registry@@YAXXZ@
+14013cc08	.?AV<lambda_6>@?1??spoof_registry@@YAXXZ@
+14013cc48	.?AV<lambda_5>@?1??spoof_registry@@YAXXZ@
+14013cc88	.?AV<lambda_4>@?1??spoof_registry@@YAXXZ@
+14013ccc8	.?AV<lambda_3>@?1??spoof_registry@@YAXXZ@
+14013cd08	.?AV<lambda_2>@?1??spoof_registry@@YAXXZ@
+14013cd48	.?AV<lambda_1>@?1??spoof_registry@@YAXXZ@
+14013cd88	.?AVlogic_error@std@@
+14013cdb0	.?AVlength_error@std@@
+14013cdd8	.?AVout_of_range@std@@
+14013ce00	.?AVbad_function_call@std@@
+14013ce30	.?AVbad_exception@std@@
+14013ce60	.?AV?$_Func_base@XAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@
+14013ced0	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1???R1?1??StartFullSpoof@?A0x2b23d740@@YAXAEAUAppState@3@_N1@Z@QEBA@XZ@XAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@
+14013cf98	.?AVerror_category@std@@
+14013cfc8	.?AV_Generic_error_category@std@@
+14013d000	.?AV_System_error_category@std@@
+14013d038	.?AV_Ref_count_base@std@@
+14013d070	.?AV?$_Ref_count_obj2@U_Dir_enum_impl@filesystem@std@@@std@@
+14013d0c0	.?AVios_base@std@@
+14013d0e8	.?AV?$_Iosb@H@std@@
+14013d110	.?AV?$basic_ios@DU?$char_traits@D@std@@@std@@
+14013d150	.?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@
+14013d1a0	.?AV?$basic_istream@DU?$char_traits@D@std@@@std@@
+14013d1f0	.?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@
+14013d240	.?AV?$basic_ifstream@DU?$char_traits@D@std@@@std@@
+14013d288	.?AV_Iostream_error_category2@std@@
+14013d2c0	.?AV_Facet_base@std@@
+14013d2e8	.?AVfacet@locale@std@@
+14013d310	.?AU_Crt_new_delete@std@@
+14013d340	.?AVcodecvt_base@std@@
+14013d368	.?AUctype_base@std@@
+14013d390	.?AU_Ctype_constants_base@std@@
+14013d3c0	.?AV?$ctype@D@std@@
+14013d3e8	.?AV?$codecvt@DDU_Mbstatet@@@std@@
+14013d420	.?AV?$_Func_base@XPEA_W@std@@
+14013d450	.?AV?$_Func_base@XPEAEI@std@@
+14013d480	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+14013d4e0	.?AV?$_Func_impl_no_alloc@V<lambda_2>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+14013d540	.?AV?$_Func_impl_no_alloc@V<lambda_3>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+14013d5a0	.?AV?$_Func_impl_no_alloc@V<lambda_4>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+14013d600	.?AV?$_Func_impl_no_alloc@V<lambda_5>@?1??spoof_registry@@YAXXZ@XPEAEI@std@@
+14013d660	.?AV?$_Func_impl_no_alloc@V<lambda_6>@?1??spoof_registry@@YAXXZ@XPEAEI@std@@
+14013d6c0	.?AV?$_Func_impl_no_alloc@V<lambda_7>@?1??spoof_registry@@YAXXZ@XPEAEI@std@@
+14013d720	.?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@
+14013d770	.?AV?$basic_ofstream@DU?$char_traits@D@std@@@std@@
+14013d7b8	.?AV_Locimp@locale@std@@
+14013d7e8	.?AVtype_info@@
+140159060	<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">\n  <assemblyIdentity version="1.0.0.0" processorArchitecture="amd64" name="AegisSpoofer" type="win32"/>\n  <description>Aegis HWID Spoofer</description>\n  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">\n    <security>\n      <requestedPrivileges>\n        <requestedExecutionLevel level="requireAdministrator" uiAccess="false"/>\n      </requestedPrivileges>\n    </security>\n  </trustInfo>\n  <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">\n    <application>\n      <supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/>\n    </application>\n  </compatibility>\n</assembly>\n
+ff000002d0	
+ff000002ee	
+ff00001268	
+ff00001710	00000000-0000-0000-0000-000000000000

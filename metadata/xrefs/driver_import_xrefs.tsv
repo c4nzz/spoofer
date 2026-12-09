@@ -1,0 +1,13 @@
+function	imports
+0x140001000-0x140001044	ntoskrnl.exe!IofCompleteRequest
+0x140001044-0x1400010A7	ntoskrnl.exe!IoCreateDriver | ntoskrnl.exe!RtlInitUnicodeString
+0x14000126C-0x140001299	ntoskrnl.exe!KeAcquireSpinLockAtDpcLevel | ntoskrnl.exe!KeAcquireSpinLockRaiseToDpc | ntoskrnl.exe!KeGetCurrentIrql
+0x1400012C0-0x140001417	ntoskrnl.exe!IoCreateDevice | ntoskrnl.exe!IoCreateSymbolicLink | ntoskrnl.exe!IoDeleteDevice | ntoskrnl.exe!IoDeleteSymbolicLink | ntoskrnl.exe!KeInitializeSpinLock | ntoskrnl.exe!RtlInitUnicodeString
+0x1400014D0-0x140001518	ntoskrnl.exe!IoDeleteDevice | ntoskrnl.exe!IoDeleteSymbolicLink | ntoskrnl.exe!RtlInitUnicodeString
+0x140001520-0x140001718	ntoskrnl.exe!ExFreePoolWithTag
+0x140001720-0x1400018DB	ntoskrnl.exe!ExAllocatePoolWithTag | ntoskrnl.exe!IofCallDriver | ntoskrnl.exe!IofCompleteRequest
+0x1400018E0-0x140001935	ntoskrnl.exe!IofCallDriver | ntoskrnl.exe!IofCompleteRequest
+0x140001938-0x140001ABC	ntoskrnl.exe!IoAttachDeviceToDeviceStack | ntoskrnl.exe!IoCreateDevice | ntoskrnl.exe!IoDeleteDevice | ntoskrnl.exe!IoGetDeviceObjectPointer | ntoskrnl.exe!ObfDereferenceObject | ntoskrnl.exe!RtlInitUnicodeString
+0x140001ABC-0x140001B42	ntoskrnl.exe!IoDeleteDevice | ntoskrnl.exe!IoDetachDevice
+0x140001B44-0x140001C9E	ntoskrnl.exe!IoFileObjectType | ntoskrnl.exe!ObReferenceObjectByHandle | ntoskrnl.exe!ObfDereferenceObject | ntoskrnl.exe!RtlInitUnicodeString | ntoskrnl.exe!ZwClose | ntoskrnl.exe!ZwOpenFile
+0x140001CA0-0x140001DB7	ntoskrnl.exe!RtlInitUnicodeString | ntoskrnl.exe!ZwClose | ntoskrnl.exe!ZwOpenKey | ntoskrnl.exe!ZwSetValueKey

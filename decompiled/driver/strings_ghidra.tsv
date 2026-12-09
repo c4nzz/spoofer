@@ -1,0 +1,51 @@
+1400031f0	\DosDevices\NyxoriaFilter
+140003230	\Device\NyxoriaFilter
+140003260	\Driver\Nyxoria_%08X
+140003290	\??\PhysicalDrive%lu
+1400032c0	\??\C:\
+1400032d0	SystemSerialNumber
+140003300	\Registry\Machine\HARDWARE\DESCRIPTION\System\BIOS
+140003370	BaseBoardSerialNumber
+1400033a0	ChassisSerialNumber
+1400033d0	MachineGuid
+1400033f0	\Registry\Machine\SOFTWARE\Microsoft\Cryptography
+140003460	ProductId
+140003480	\Registry\Machine\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+140004141	null)
+140004148	(null)
+140004470	.rdata
+1400044a8	.data
+1400044c8	.pdata
+14000716a	RtlInitUnicodeString
+140007182	KeGetCurrentIrql
+140007196	KeInitializeSpinLock
+1400071ae	KeAcquireSpinLockAtDpcLevel
+1400071cc	KeAcquireSpinLockRaiseToDpc
+1400071ea	KeReleaseSpinLock
+1400071fe	KeReleaseSpinLockFromDpcLevel
+14000721e	IofCompleteRequest
+140007234	IoCreateDevice
+140007246	IoCreateSymbolicLink
+14000725e	IoDeleteDevice
+140007270	IoDeleteSymbolicLink
+140007288	IoCreateDriver
+14000729a	ExAllocatePoolWithTag
+1400072b2	ExFreePoolWithTag
+1400072c6	IoAttachDeviceToDeviceStack
+1400072e4	IofCallDriver
+1400072f4	IoDetachDevice
+140007306	IoGetDeviceObjectPointer
+140007322	ObReferenceObjectByHandle
+14000733e	ObfDereferenceObject
+140007356	ZwOpenFile
+140007364	ZwClose
+14000736e	IoFileObjectType
+140007382	ZwOpenKey
+14000738e	ZwSetValueKey
+14000739e	RtlAnsiCharToUnicodeChar
+1400073b8	ntoskrnl.exe
+14000804d	!This program cannot be run in DOS mode.\r\r\n$
+ff000002d0	
+ff000002ee	
+ff00001268	
+ff00001710	00000000-0000-0000-0000-000000000000

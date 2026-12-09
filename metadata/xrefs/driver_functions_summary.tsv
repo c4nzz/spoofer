@@ -1,0 +1,39 @@
+start	end	size	imports	strings
+0x140001000	0x140001044	68	ntoskrnl.exe!IofCompleteRequest	
+0x140001044	0x1400010A7	99	ntoskrnl.exe!IoCreateDriver | ntoskrnl.exe!RtlInitUnicodeString	\Driver\Nyxoria_%08X
+0x1400010A8	0x140001113	107		
+0x14000116C	0x140001187	27		
+0x140001188	0x1400011A8	32		
+0x1400011A8	0x14000126A	194		
+0x14000126C	0x140001299	45	ntoskrnl.exe!KeAcquireSpinLockAtDpcLevel | ntoskrnl.exe!KeAcquireSpinLockRaiseToDpc | ntoskrnl.exe!KeGetCurrentIrql	
+0x1400012C0	0x140001417	343	ntoskrnl.exe!IoCreateDevice | ntoskrnl.exe!IoCreateSymbolicLink | ntoskrnl.exe!IoDeleteDevice | ntoskrnl.exe!IoDeleteSymbolicLink | ntoskrnl.exe!KeInitializeSpinLock | ntoskrnl.exe!RtlInitUnicodeString	@USVWAVH | \Device\NyxoriaFilter | \DosDevices\NyxoriaFilter
+0x140001418	0x1400014C7	175		
+0x1400014D0	0x140001518	72	ntoskrnl.exe!IoDeleteDevice | ntoskrnl.exe!IoDeleteSymbolicLink | ntoskrnl.exe!RtlInitUnicodeString	\DosDevices\NyxoriaFilter
+0x140001520	0x140001718	504	ntoskrnl.exe!ExFreePoolWithTag	
+0x140001720	0x1400018DB	443	ntoskrnl.exe!ExAllocatePoolWithTag | ntoskrnl.exe!IofCallDriver | ntoskrnl.exe!IofCompleteRequest	
+0x1400018E0	0x140001935	85	ntoskrnl.exe!IofCallDriver | ntoskrnl.exe!IofCompleteRequest	
+0x140001938	0x140001ABC	388	ntoskrnl.exe!IoAttachDeviceToDeviceStack | ntoskrnl.exe!IoCreateDevice | ntoskrnl.exe!IoDeleteDevice | ntoskrnl.exe!IoGetDeviceObjectPointer | ntoskrnl.exe!ObfDereferenceObject | ntoskrnl.exe!RtlInitUnicodeString	\??\PhysicalDrive%lu
+0x140001ABC	0x140001B42	134	ntoskrnl.exe!IoDeleteDevice | ntoskrnl.exe!IoDetachDevice	
+0x140001B44	0x140001C9E	346	ntoskrnl.exe!IoFileObjectType | ntoskrnl.exe!ObReferenceObjectByHandle | ntoskrnl.exe!ObfDereferenceObject | ntoskrnl.exe!RtlInitUnicodeString | ntoskrnl.exe!ZwClose | ntoskrnl.exe!ZwOpenFile	\??\C:\
+0x140001CA0	0x140001DB7	279	ntoskrnl.exe!RtlInitUnicodeString | ntoskrnl.exe!ZwClose | ntoskrnl.exe!ZwOpenKey | ntoskrnl.exe!ZwSetValueKey	fD9 t
+0x140001DB8	0x140001EE4	300		BaseBoardSerialNumber | ChassisSerialNumber | MachineGuid | ProductId | SystemSerialNumber | \Registry\Machine\HARDWARE\DESCRIPTION\System\BIOS | \Registry\Machine\SOFTWARE\Microsoft\Cryptography | \Registry\Machine\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+0x140001EE4	0x140001F2B	71		
+0x140001F2C	0x140001F43	23		
+0x140001F44	0x140002033	239		
+0x14000204C	0x140002995	2377		(null) | D9\$`
+0x140002998	0x1400029E4	76		
+0x1400029E4	0x140002A36	82		
+0x140002A38	0x140002AA5	109		
+0x140002AC0	0x140002B5C	156		
+0x140002B78	0x140002BBD	69		
+0x140002BC0	0x140002C0E	78		
+0x140002C10	0x140002C2E	30		
+0x140002C30	0x140002C90	96		
+0x140002CC0	0x140002CDE	30		
+0x140002D00	0x140002D05	5		
+0x140002D20	0x140002D26	6		
+0x140002D40	0x140002E47	263		
+0x140002E80	0x140002EC3	67		AQAPRQPH
+0x140002F00	0x140002F26	38		
+0x140002F40	0x1400031EA	682		
+0x140007000	0x14000702C	44		

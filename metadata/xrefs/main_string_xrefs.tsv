@@ -1,0 +1,684 @@
+function	strings
+0x140001000-0x14000102D	@VAVAWH | NyxoriaFilter
+0x14000147F-0x1400014EA	@SVATAWH
+0x140001784-0x1400017A8	@SVAUAWH
+0x140001815-0x140001834	@VAUAWH
+0x1400019B0-0x140001A21	@WAWH
+0x140001D80-0x140001F92	@SVWAVH
+0x140002380-0x1400023AD	@SUVWAVH | @USVWATAUAVAWH
+0x1400023B0-0x1400023DD	@SUVWAVH | @USVWATAUAVAWH
+0x1400023E0-0x140002546	@SUVWAVH
+0x140002AE0-0x140002B69	@SVWAVH
+0x140002FE0-0x14000302A	@VAVAWH
+0x1400036C0-0x1400046CA	, Failed:  | , Missing:  | @SUVWATAUAVAWH | @SVATAWH | @SVWAVH | @USVWAVAWH | @VAVAWH | Info:  | OK:  | Warn:  | [Cleaner] Cleanup completed. | [Cleaner] Starting standalone trace / identity cleanup... | [Cleaner] Traces removed:  | [TPM Quote Key]  | [TPM]  | [WMI] 
+0x1400046D0-0x14000557C	, Failed:  | , Missing:  | @SUVWATAUAVAWH | @SVATAWH | @SVWAVH | Adapters disabled. | Disable failed (run as admin). | Get-NetAdapter | Disable-NetAdapter -Confirm:$false | [EAC Cleaner] Removed:  | [EAC Cleaner] Starting trace cleanup... | [EAC Cleaner] TPM quote key:  | [Network] Disabling Wi-Fi / BT adapters... | [Spoofer]  | [Spoofer] Detail:  | [Spoofer] Running full spoof pipeline... | [Spoofer] Spoof completed. | [Spoofer] Spoof failed. | evicted | info
+0x1400055D0-0x14000566B	@SUVWATAUAVAWH | @SVWAVH
+0x140005750-0x1400059F5	@SUVWAVAWH | @SUVWH | @SWAVH | ADMIN STATUS: %s | CheckerList | ELEVATED | EXTRA | No data. Reopen this tab to rescan. | REQUIRED | Scanning serials... | Serial Checker | Unknown
+0x140005A00-0x140005BE9	@SUVWH | Checker | HEXRDM SPOOFER | Spoofer
+0x140005BF0-0x1400060A5	##license | @SUVWH | @SVAVH | Contact your reseller to renew or recover your license. | Enter your license key | Invalid license key. | License | Need Help | SIGN IN | ff&?
+0x1400060B0-0x1400064F8	@SUVWAVAWH | @SUVWH | @SWAVH | CLEAN | Disable Wi-Fi / BT | EAC Cleaner | Ready. Press SPOOF to start. | SPOOF | Spoofing Logs | SpoofingLogs
+0x140006500-0x140006680	@SUVWH
+0x1400067E0-0x140006B82	@VAUAWH | @VAVAWH | powershell.exe -NoProfile -NonInteractive -WindowStyle Hidden -Command "
+0x140006B90-0x140006C33	@SUVWH
+0x140006C40-0x140006D36	@SUVWH
+0x140007200-0x140007211	string too long
+0x140007220-0x140007231	vector too long
+0x140007240-0x140007251	invalid string position
+0x1400072D9-0x1400072FD	@VAUAWH
+0x1400073A0-0x14000740F	@SUVWAVH
+0x14000745B-0x1400076B1	@SUVWH | HexRDm Spoofer | HexRdmWnd | https://discord.gg/hexrdm | open
+0x1400076B1-0x140007D65	1.93.1 WIP | @UAWH | @USVWATAUAVAWH | @USVWAVAWH | C:\Windows\Fonts\segoeui.ttf | HexRdmRoot | Serial Checker | Sign in to continue | Spoofer
+0x1400081A0-0x14000820A	@SVATAWH
+0x1400082E0-0x14000833F	@VAVAWH
+0x1400084C0-0x14000857B	@SUVWATAUAVAWH | @VAVAWH
+0x140008720-0x140008954	@VAVAWH
+0x140008960-0x140008B94	@VAVAWH
+0x140008F00-0x14000908B	@SUVWAVH
+0x140009174-0x1400091A2	@VAUAWH
+0x140009D70-0x140009EB5	@SVWAVH
+0x140009EC0-0x140009FF2	@SVWAVH
+0x14000A0C0-0x14000A1B7	@SUVWAVAWH
+0x14000A5E0-0x14000A6F0	@SWAVH
+0x14000A6F0-0x14000A756	@SUVWATAUAVAWH | @SVWAVH
+0x14000A760-0x14000A965	@SUVWATAUAVAWH | @SVWAVH
+0x14000A970-0x14000AB29	@SUVWATAUAVAWH | @VATAUAVAWH | @VAVAWH
+0x14000ABD0-0x14000AD05	@SUVWAVH | @SVWATAVAWH
+0x14000AD70-0x14000AE3E	@SUVWAVAWH
+0x14000B860-0x14000BA0B	@SUVWATAUAVAWH | @VAVAWH
+0x14000BA10-0x14000BBBA	@SUVWAVAWH
+0x14000BC20-0x14000BC31	map/set too long
+0x14000BEB0-0x14000DF87	 Serial | %02X%02X%02X%02X-%02X%02X-%02X%02X-%02X%02X-%02X%02X%02X%02X%02X%02X | %02X:%02X:%02X:%02X:%02X:%02X | %08lX | @SUVWATAUAVAWH | @SUVWAVH | @SUWAVH | @SWH | @VAVAWH | ActiveComputerName | BaseBoardSerialNumber | Bluetooth | COMPUTERNAME | ComputerName | HARDWARE\DESCRIPTION\System\BIOS | HwProfileGuid | MAC [ | MachineGuid | PendingComputerName | ProductId | Reg BaseBoardSerial | Reg SystemSerial | SMBIOS Baseboard Serial | SMBIOS Chassis Serial | SMBIOS System Serial | SMBIOS System UUID | SOFTWARE\Microsoft\Cryptography | SOFTWARE\Microsoft\Windows NT\CurrentVersion | SYSTEM\CurrentControlSet\Control\ComputerName\ActiveComputerName | SYSTEM\CurrentControlSet\Control\ComputerName\ComputerName | SYSTEM\CurrentControlSet\Control\IDConfigDB\Hardware Profiles\0001 | SystemSerialNumber | Virtual | Wintun | \\.\PhysicalDrive | lAdapter
+0x14000E0E0-0x14000E38A	@SUVWAVAWH | @VAVAWH
+0x14000EA50-0x14000EBF7	%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X | %08x-%04x-%04x-%02x%02x-%02x%02x%02x%02x%02x%02x | @VAVAWH | {%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X} | {%08x-%04x-%04x-%02x%02x-%02x%02x%02x%02x%02x%02x}
+0x14000EC00-0x14000EE32	%05u-%05u-%05u-AA%03u | @VAVAWH
+0x14000EE40-0x14000EFD0	@SUAVH | @WATAVH | BCDFGHJKMPQRTVWXY2346789
+0x14000F030-0x14000F0E2	unknown error
+0x14000F110-0x14000F509	@VATAUAVAWH | @VAUAWH
+0x14000F5B0-0x14000F7E6	(unavailable) | @VAVAWH
+0x14000FFD0-0x140011FEA	*.pf | @SUVWAVAWH | @USVWAVAWH | @VATAUAVAWH | @VAVAWH | DialogConfigOverlay_*.vdf | SOFTWARE\Microsoft\Dfrg\Statistics | SYSTEM\ControlSet001\Services\bam\State\UserSettings | SYSTEM\CurrentControlSet\Services\RdyBoost\Parameters | SYSTEM\CurrentControlSet\Services\bam\State\UserSettings | \AppData\LocalLow\Microsoft\CryptnetUrlCache | \ConnectedDevicesPlatform | \D3DSCache | \INF\setupapi.dev.log | \Local Settings\Software\Microsoft\Windows\Shell\BagMRU | \Local Settings\Software\Microsoft\Windows\Shell\Bags | \Local Settings\Software\Microsoft\Windows\Shell\MuiCache | \Logs\CBS | \Logs\DISM | \Logs\DPX | \Logs\MeasuredBoot | \Logs\NetSetup | \Logs\WindowsUpdate | \Logs\waasmedic | \Microsoft\Feeds | \Microsoft\Feeds Cache | \Microsoft\Windows\Caches | \Microsoft\Windows\ClipSVC\Archive\Apps | \Microsoft\Windows\ClipSVC\Archive\KeyHolder | \Microsoft\Windows\History | \Microsoft\Windows\INetCache | \Microsoft\Windows\INetCookies | \Microsoft\Windows\Recent | \Microsoft\Windows\WER\ReportArchive | \Microsoft\Windows\WER\ReportQueue | \Microsoft\Windows\WER\Temp | \Microsoft\Windows\WebCache | \Prefetch | \Software\Epic Games | \Software\Microsoft\DevDiv\Installation | \Software\Microsoft\IdentityCRL | \Software\Microsoft\OneDrive | \Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Compatibility Assistant\Store | \Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedPidlMRU | \Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\OpenSavePidlMRU | \Software\Microsoft\Windows\CurrentVersion\Explorer\FeatureUsage\AppBadgeUpdated | \Software\Microsoft\Windows\CurrentVersion\Explorer\RecentDocs | \Software\Microsoft\Windows\Shell\BagMRU | \Software\Microsoft\Windows\Shell\Bags | \Software\Valve\Steam\ActiveProcess | \Software\Valve\Steam\Apps | \Software\Valve\Steam\Users | \Steam\htmlcache | \config | \config\DialogConfig.vdf | \config\cloudstorage | \config\config.vdf | \config\librarycache | \config\licensecache | \config\localconfig.vdf | \config\virtualgamepadinfo.txt | \gamerecordings | \querycache | \userdata | _Classes
+0x140011FF0-0x14001443D	*.pf | @SUVWATAUAVAWH | @SUVWATH | @SUVWAVAWH | @USVWATAUAVAWH | @USVWAVAWH | @VATAUAVAWH | @VAVAWH | @WATAVH | APPDATA | ATAVAWH | Failed sending profile to AegisSpoofer disk filter. | Failed writing hardware identity registry keys. | KLYW0%+ | L;GPt | LOCALAPPDATA | Mapped disk filter device was not reachable. | PDB resolution failed:  | Spoofer failure, please contact support. | Spoofer started without Administrator privileges. | Spoofer successful. | [-]  | \AegisSpoofer\spoof_baseline.txt | \Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt | \NYX\crash.flag | \NYX\game-crash.flag | \NYX\nyx.log | \NYX\nyx.log.1 | \Prefetch\ | certutil.exe -URLCache * delete | fsutil.exe usn deletejournal /d  | net.exe start winmgmt /y | net.exe stop winmgmt /y | powershell.exe -NoProfile -WindowStyle Hidden -Command "Reset-PhysicalDisk *" | wevtutil.exe cl "Microsoft-Windows-Kernel-PnP/Configuration" | wevtutil.exe cl "Microsoft-Windows-PowerShell/Operational" | wevtutil.exe cl "Windows PowerShell" | wevtutil.exe cl Application | wevtutil.exe cl Security | wevtutil.exe cl System | ~NQm*5
+0x1400145B0-0x140014851	@VAVAWH
+0x140014940-0x140014CC3	@SUVWATH
+0x140014CD0-0x140015A58	0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ | @VAVAWH | @WATAVH | COMPUTERNAME | ComputerName | DESKTOP- | Environment | Hostname | HwProfileGuid | NV Hostname | SYSTEM\CurrentControlSet\Control\ComputerName\ActiveComputerName | SYSTEM\CurrentControlSet\Control\ComputerName\ComputerName | SYSTEM\CurrentControlSet\Control\IDConfigDB\Hardware Profiles\0001 | SYSTEM\CurrentControlSet\Services\Tcpip\Parameters | SeBackupPrivilege | SeRestorePrivilege | {%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X}
+0x140015A60-0x140017E59	%08x-%08x-A | @VATAUAVAWH | @VAUAWH | @VAVAWH | AOCID | BIOSReleaseDate | BIOSVendor | BIOSVersion | BaseBoardManufacturer | BaseBoardProduct | BaseBoardVersion | BiosMajorRelease | BiosMinorRelease | DiskId | ECFirmwareMajorRelease | ECFirmwareMinorRelease | EKNonce | EkPub | EnclosureType | HARDWARE\DESCRIPTION\System\BIOS | HARDWARE\DESCRIPTION\System\MultifunctionAdapter\0\DiskController\0\DiskPeripheral | Identifier | LastUse | OwnerAuthNew | SYSTEM\CurrentControlSet\Control\GraphicsDrivers\Configuration | SYSTEM\CurrentControlSet\Control\GraphicsDrivers\Connectivity | SYSTEM\CurrentControlSet\Enum\PCI | SYSTEM\CurrentControlSet\Enum\SCSI | SYSTEM\CurrentControlSet\Services\TPM\WMI | SYSTEM\HardwareConfig | SetId | SystemBiosVersion | SystemFamily | SystemManufacturer | SystemProductName | SystemSKU | SystemVersion | VideoID | \Admin | \ComputerIds | \Device Parameters | \Device Parameters\Partmgr | \Endorsement | \ProductIds | \TaskStates | \User | {%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X} | {%08x-%04x-%04x-%02x%02x-%02x%02x%02x%02x%02x%02x}
+0x140017E60-0x140019DED	@SUVWH | @USVWAVAWH | @VAUAWH | @VAVAWH | AccountDomainSid | BackupProductKeyDefault | BuildGUID | BuildGUIDEx | DigitalProductId | DigitalProductId4 | HiberbootEnabled | IE Installed Date | InstallDate | InstallTime | LastEventlogWrittenTime | MachineGuid | MachineId | OSProductContentId | PingID | PreviousHwid | ProductActivationTime | ProductId | SOFTWARE\Microsoft\Internet Explorer\Migration | SOFTWARE\Microsoft\SQMClient | SOFTWARE\Microsoft\Windows NT\CurrentVersion | SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows\Win32kWPP\Parameters | SOFTWARE\Microsoft\Windows\CurrentVersion\Diagnostics\DiagTrack\SevilleEventlogManager | SOFTWARE\Microsoft\Windows\CurrentVersion\OneSettings\WSD\UpdateAgent\QueryParameters | SOFTWARE\Microsoft\Windows\CurrentVersion\VFUProvider | SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate | SOFTWARE\WOW6432Node\Microsoft\Cryptography | SYSTEM\CurrentControlSet\Control\Session Manager\Power | SYSTEM\CurrentControlSet\Services\ | ServiceSessionId | StartTime | SusClientId | SusClientIdValidation | UserId | WinSqmFirstSessionStartTime | WppRecorder_TraceGuid | \Activation | \ClipSVC\Diagnostics | \DefaultProductKey | \DefaultProductKey2 | \Parameters | \SoftwareProtectionPlatform | actionlist | deviceId | kbdclass | kbdhid | mouhid | {%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X}
+0x14001C670-0x14001C6CB	@USVWATAVAWH
+0x14001C8C2-0x14001C9C9	@SUVWH
+0x14001CA34-0x14001CAB0	H;s u
+0x14001D040-0x14001D2D6	@SVWAVH | @SWAVH | H;k u | unordered_map/set too long
+0x14001D2E0-0x14001D576	@SVWAVH | @SWAVH | H;k u | unordered_map/set too long
+0x14001D670-0x14001D77F	@USVWAVAWH
+0x14001D780-0x14001D88F	@USVWAVAWH
+0x14001D890-0x14001DB58	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x14001DB60-0x14001DD4A	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x14001DEA0-0x14001E068	@SVWAVH
+0x14001E190-0x14001E284	@USVWAVH
+0x14001F094-0x14001F25D	L;p u | L;w uMM
+0x14001F29D-0x14001F2AA	invalid hash bucket count
+0x14001F2B0-0x14001F436	bad locale name
+0x14001F440-0x14001F5DE	bad locale name
+0x14001F790-0x14001FA5F	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x14001FA90-0x14001FB39	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x14001FBC9-0x14001FC26	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x14001FEB0-0x140020455	@SVWH | @USVWATAUAVAWH
+0x140020460-0x140021077	 downloading  | 000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859 | @SUVWATAUAVAWH | @SUVWAVH | @SUVWH | @SVATAWH | @SVWH | HTTP  | WinHttpConnect failed:  | WinHttpOpen failed:  | WinHttpOpenRequest failed:  | WinHttpSendRequest failed for  | empty PDB response for  | p-( 6
+0x140021080-0x140021D5E	%08X%04X%04X%02X%02X%02X%02X%02X%02X%02X%02X%x | @SUVWH | @USVWAVH | @WAVH | failed to read PE:  | invalid DOS header:  | invalid NT headers:  | no RSDS CodeView entry:  | no debug directory:  | truncated debug directory:  | truncated section headers:  | unsupported PE format: 
+0x140021D60-0x140021EE8	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x140021F40-0x140021FA9	iostream stream error
+0x1400221B0-0x140022559	@SUVWAVAWH | @WAWH | Microsoft C/C++ MSF 7.00 | invalid MSF 7.0 header | invalid MSF block map | invalid MSF directory block | invalid MSF stream count | truncated MSF directory map | truncated MSF stream block list | truncated MSF stream directory
+0x140022650-0x1400227A6	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x140022A60-0x140023491	@SUVWATAUAVAWH | @USVWATAUAVAWH | invalid DBI stream in  | symbol not found in 
+0x1400234A0-0x1400241B0	@SUVWATAUAVAWH | H;{ u | invalid TPI header | member not found in TPI:  | truncated TPI stream | type not found in TPI: 
+0x1400245D0-0x1400247D4	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x1400249B0-0x140024A0C	@USWH
+0x140025160-0x140025213	000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859 | @SUVWAVH
+0x140025AD0-0x14002649F	@SUVWATAUAVAWH | @SVW | @USVWATAUAVAWH | @USVWAVH | kernel-mapper SMBIOS module failed:  | kernel-mapper args allocation failed | kernel-mapper disk filter failed:  | kernel-mapper driver load failed: 
+0x140026BB0-0x140026CB0	%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X | @VAVAWH
+0x140026CF0-0x1400270C2	@VAUAWH | @VAVAWH
+0x140027180-0x1400273A9	@UVWH
+0x1400273B0-0x14002755F	0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ | @UVWAVAWH | HARDWARE\DESCRIPTION\System\BIOS
+0x140027560-0x140027C23	%05u-%05u-%05u-AA%03u | %08X | %08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X | 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ | @USVWATAUAVAWH | @USVWAVH | @UVWAVAWH | @VAVAWH | BaseBoardSerialNumber | ChassisSerialNumber | SystemSerialNumber
+0x1400283E0-0x14002845A	\\.\PhysicalDrive0
+0x140028995-0x1400289FB	@VAUAWH
+0x140028A00-0x1400294E4	 at 0x | 000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859 | @SUVWAVH | @SVWATAVAWH | @UWATAWH | @VAUAWH | @VAVAWH | \\.\%c: | dry run: would write  | lock volume failed:  | read boot sector failed:  | unrecognised filesystem on that volume | volume in use - could not open for raw write | volume is busy - Windows holds it open; serial unchanged (other vectors still applied) | volume is busy - boot sector write denied; serial unchanged | write boot sector failed: 
+0x1400294F0-0x1400295A3	000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859 | @SUVWAVH
+0x140029610-0x1400299BF	%02X%02X%02X%02X%02X%02X | %04u | @SVWATAVAWH | @VAVAWH | InstallTimeStamp | NetworkAddress | NetworkInterfaceInstallTimestamp | OriginalNetworkAddress | SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318} | mac must be 6 bytes | network class key not readable | no physical adapters found under the network class key
+0x1400299C0-0x140029D1A	@SUVWAVAWH | Characteristics | ComponentId | DeviceInstanceID | vbox | vmware | wintun | wireguard
+0x140029D20-0x140029DF3	PCI\ | USB\
+0x140029E7B-0x14002A04D	PCI\ | USB\
+0x14002AC8C-0x14002AE22	@VATAWH
+0x14002AE53-0x14002AEAB	000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859
+0x14002AEC0-0x14002B077	@SUVWATAUAVAWH
+0x14002B1B0-0x14002B4BB	@USVWATAUAVAWH | @VAVAWH
+0x14002B530-0x14002BAED	@SUVWATAVAWH | @VAUAWH
+0x14002BAF0-0x14002BEDB	@SVWATAVAWH | @UVATAUAVH | @VAVAWH | {PROFILE} | {WINDIR}
+0x14002BEE0-0x14002CCA9	.acf | 4262460 | @SUVWATAVAWH | @USVWATAUAVAWH | @VAUAWH | \steamapps\appmanifest_ | \steamapps\common\ | \steamapps\common\Rob Run | installdir
+0x14002CCB0-0x14002CE7C	.dat | @VAUAWH | @VAVAWH | @WATAVH | reg_
+0x14002CE80-0x14002DA3C	4262460 | @SUVWATAVAWH | @VAUAWH | @VAVAWH | Steam cloud cache ( | \userdata
+0x14002DA40-0x14002E1C3	@SUVWATAVAWH | @VAUAWH | [DRY] temp -> 
+0x14002E1D0-0x14002E43A	@SUVWATAUAVAWH | @WATAVH
+0x14002E440-0x14002E80C	@SVAUAWH | @WATAVH
+0x14002E810-0x14002EF50	  ->   | 000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859 | @SUVWATAUAVAWH | @SUVWATAVAWH | @SUVWAVH | @VAUAWH | [DRY]  | [ERR]  | [OK]  
+0x14002EF50-0x14002F9A9	  (journaled) |   (no journal) | @SUVWATAUAVAWH | @SUVWAVH | @USVWATAUAVAWH | @VAUAWH | @VAVAWH | [DRY]  | [ERR]  | [OK]  
+0x14002F9B0-0x14002FC9E	@SUVWATAVAWH | @VATAWH | @VAVAWH | \rob_run_path.txt
+0x14002FCA0-0x1400303A3	@SUVWATAUAVAWH | @SUVWATAVAWH | \config\libraryfolders.vdf | \steamapps\libraryfolders.vdf
+0x1400303B0-0x140030873	@SUVWATAUAVAWH | @VAVAWH | C:\Program Files (x86)\Steam | C:\Program Files\Steam | D:\Steam | D:\SteamLibrary | E:\Steam | E:\SteamLibrary | InstallPath | SOFTWARE\WOW6432Node\Valve\Steam | Software\Valve\Steam | SteamPath
+0x140030880-0x14003108F	%APPDATA%\EasyAntiCheat cached modules | %APPDATA%\Kefir leftovers | %APPDATA%\Sentry installation id | %APPDATA%\Unity | %LOCALAPPDATA%\CrashDumps | %LOCALAPPDATA%\Kefir leftovers | %LOCALAPPDATA%\Sentry | %LOCALAPPDATA%\Temp contents | %LOCALAPPDATA%\Unity\Analytics | %LOCALAPPDATA%\Unity\UnityAnalytics | %LOCALAPPDATA%\Unity\cache | %PROGRAMDATA%\Microsoft\Windows\WER\ReportArchive | %PROGRAMDATA%\Microsoft\Windows\WER\ReportQueue | %PROGRAMDATA%\Unity | %TEMP% contents | %TEMP%\EasyAntiCheat_EOS_Setup.exe | %WINDIR%\Prefetch\*.pf launch traces | %WINDIR%\Temp contents | *.pf | Crash dumps | DevToDev database, previous device id | EAC EOS setup temp | EAC roaming | EOS alternate | EOS storage | Epic Online Services (spaced path) | Epic Online Services device ids | HKCU\Software\Kefir (Unity PlayerPrefs) | HKCU\Software\Unity (all keys) | HKCU\Software\Unity\UnityGraphicsQuality | HKLM\SOFTWARE\Kefir | Kefir local | Kefir machine key | Kefir registry | Kefir roaming | Local temp | LocalLow\Kefir | LocalLow\Temp | LocalLow\Unity | Prefetch | SOFTWARE\Kefir | Sentry local | Sentry roaming | Software\Kefir | Software\Unity | Software\Unity\UnityGraphicsQuality | Steam cloud cache | Unity analytics | Unity cache | Unity graphics key | Unity persistent | Unity player cache and logs | Unity program data | Unity registry | Unity roaming | Unity temp inside LocalLow | User temp | WER report archive | WER report queue | Windows temp | userdata\<id>\4262460 per account | {LOCAL}\CrashDumps | {LOCAL}\Epic Online Services | {LOCAL}\EpicOnlineServices | {LOCAL}\Kefir | {LOCAL}\Sentry | {LOCAL}\Temp | {LOCAL}\Unity\Analytics | {LOCAL}\Unity\UnityAnalytics | {LOCAL}\Unity\cache | {PROFILE}\AppData\LocalLow\Kefir | {PROFILE}\AppData\LocalLow\Temp | {PROFILE}\AppData\LocalLow\Unity | {PROGRAMDATA}\Microsoft\Windows\WER\ReportArchive | {PROGRAMDATA}\Microsoft\Windows\WER\ReportQueue | {PROGRAMDATA}\Unity | {ROAM}\EasyAntiCheat | {ROAM}\Kefir | {ROAM}\Sentry | {ROAM}\Unity | {TEMP} | {TEMP}\EasyAntiCheat_EOS_Setup.exe | {WINDIR}\Prefetch | {WINDIR}\Temp
+0x140031440-0x1400314B5	\\.\NyxoriaFilter
+0x1400314C0-0x140031ADE	@SVAUAWH | @VAVAWH | @WATAVH
+0x140031B30-0x140032040	BaseBoardSerialNumber | ChassisSerialNumber | HARDWARE\DESCRIPTION\System\BIOS | MachineGuid | ProductId | SOFTWARE\Microsoft\Cryptography | SOFTWARE\Microsoft\Windows NT\CurrentVersion | SystemSerialNumber
+0x1400321D0-0x140032416	@SUVWH
+0x140032440-0x140032B1E	@SUVWH | @VAVAWH
+0x140032B20-0x140032CF8	@VATAUAVAWH
+0x140032D00-0x140032FF6	@VATAUAVAWH
+0x140033000-0x140033264	@SVWATAVAWH | @VATAUAVAWH | @VAUAWH | ProgramData | \FavSpoofer | \journal
+0x140033270-0x1400338DF	@SVWATAVAWH | @USVWATAVAWH | @USVWH | @VAVAWH | journal write failed | registry key not readable
+0x1400338E0-0x140033B0F	@VATAUAVAWH
+0x140033CE0-0x140033F83	InstallDate | InstallTime | MachineGuid | MachineId | ProductId | SOFTWARE\Microsoft\Cryptography | SOFTWARE\Microsoft\SQMClient | SOFTWARE\Microsoft\Windows NT\CurrentVersion
+0x140033F90-0x1400346BF	%llu | -NoProfile -Command "Get-CimInstance Win32_OperatingSystem | Out-Null" | @SVWATAVAWH | @USVWATAVAWH | @USVWH | @VAVAWH | InstallDate | InstallTime | MachineGuid | MachineId | ProductId | SOFTWARE\Microsoft\Cryptography | SOFTWARE\Microsoft\SQMClient | SOFTWARE\Microsoft\Windows NT\CurrentVersion | one or more identity values were rejected | original identity could not be journaled | powershell.exe | winid.dat
+0x140034900-0x1400349D9	@USVWATAUAVAWH | @USVWH
+0x140034AA0-0x14003639F	 hardware GUIDs |  values written | %s/%02u/%u | @SUVWAVH | @SVWATAVAWH | @VAUAWH | @VAVAWH | @WATAVH | BIOS key could not be journaled;  | BIOS strings + SystemInformation +  | BIOSReleaseDate | BIOSVendor | BIOSVersion | BaseBoardManufacturer | BaseBoardProduct | ChassisAssetTag | ComputerHardwareId | ComputerHardwareIds | Default string | HARDWARE\DESCRIPTION\System\BIOS | SYSTEM\CurrentControlSet\Control\SystemInformation | SystemFamily | SystemInformation could not be journaled;  | SystemManufacturer | SystemProductName | SystemSKU | SystemVersion | hwid-main | hwid-set-%d | unseeded | wmi_bios.dat | wmi_info.dat
+0x140036400-0x140036549	@USVWATAUAVAWH | @USVWH
+0x140036550-0x1400367EF	@SVWATAVAWH | EAC handle already absent from NVRAM | EAC key eviction returned TPM rc 0x%03X | EAC persistent key 0x810EAC00 evicted - re-provisions on next launch | TBS refused the command - TPM busy, close the game and retry
+0x1400367F0-0x1400372A9	 keys, original material not journaled - Restore will be partial | %u.%u.0.0 | @8t$P | @SUVWAVH | @SVWATAVAWH | @VAUAWH | @VAVAWH | FirmwareVersionAtLastProvision | LastTPMProvisionedBootId | SYSTEM\CurrentControlSet\Services\EasyAntiCheat_EOS\Attestation | SYSTEM\CurrentControlSet\Services\TPM | SYSTEM\CurrentControlSet\Services\TPM\ClearInfo | SYSTEM\CurrentControlSet\Services\TPM\KeyAttestationKeys | SYSTEM\CurrentControlSet\Services\TPM\PlatformQuoteKeys | SYSTEM\CurrentControlSet\Services\TPM\ProvisionInfo | SYSTEM\CurrentControlSet\Services\TPM\WMI | SYSTEM\CurrentControlSet\Services\TPM\WMI\Endorsement | TaskFirmwareVersion | TaskManufacturerId | TotalTPMProvisioningCount | WindowsAIKHash | already clear - quote key, EK store, AIK keys all absent | cleared  | no TPM driver key on this machine - nothing to clear | quote key, EK store, AIK keys cleared, AIK hash regenerated | tpm_aik.dat | tpm_clear.dat | tpm_ek.dat | tpm_quote.dat
+0x140037850-0x140037DEC	@SVWATAVAWH
+0x140037DF0-0x140038444	surf_vals.dat
+0x140038450-0x1400387B2	@VAVAWH | @WATAVH | ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 | DESKTOP-
+0x1400387C0-0x140038EC0	@USVWATAVAWH | surf_vals.dat
+0x140038EC0-0x140038FE2	@VAVAWH
+0x140038FF0-0x140039EAF	 + BuildGUID |  values written | @SUVWAVH | @SVWATAVAWH | @USVWATAUAVAWH | @VAUAWH | @VAVAWH | BuildGUID | CPU strings + machine name  | ComputerName | HARDWARE\DESCRIPTION\System\CentralProcessor\0 | Hostname | NV Hostname | ProcessorNameString | SOFTWARE\EasyAntiCheat_EOS | SOFTWARE\Microsoft\Windows NT\CurrentVersion | SOFTWARE\WOW6432Node\EasyAntiCheat_EOS | SYSTEM\CurrentControlSet\Control\ComputerName\ActiveComputerName | SYSTEM\CurrentControlSet\Control\ComputerName\ComputerName | SYSTEM\CurrentControlSet\Services\Tcpip\Parameters | build-guid | surface originals could not be journaled;  | unseeded | ~MHz
+0x140039EB0-0x140039EC1	vector too long
+0x140039ED0-0x14003A04B	@VAVAWH
+0x14003A050-0x14003A3C8	0123456789abcdef | @UWAVH | @VAUAWH | @VAVAWH
+0x14003A3D0-0x14003AFF7	@SUVWAVH | @VATAUAVAWH | @VAUAWH | \.installation | \.sentry-native | \AppData\LocalLow\Kefir\Rob Run | \Sentry | \installation_id | \settings.dat
+0x14003B000-0x14003BF76	 files, game id  | 000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859 | @SUVWATAUAVAWH | @SUVWAVH | @SVWATAVAWH | @VATAUAVAWH | @VAUAWH | @VAVAWH | APPDATA | LOCALAPPDATA | USERPROFILE | \.installation | \Sentry | installation id seeded -  | no Sentry storage to seed - the game is not installed yet | sentry-game | sentry-global | sentry-run | sentry-settings | unseeded
+0x14003BF80-0x14003C058	@UWAVH
+0x14003C060-0x14003C1F9	@WATAVH
+0x14003C200-0x14003C3C4	@VAVAWH
+0x14003C3D0-0x14003C5E3	@VAVAWH
+0x14003C6C4-0x14003C700	%s: %ws to %ws | MutateString
+0x14003C800-0x14003C9B8	@USVATAUAWH
+0x14003CA44-0x14003CC88	@USVATAUAWH
+0x14003CCB0-0x14003CDAD	0123456789ABCDEF | 0123456789abcdef | XXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX | {XXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX}
+0x14003CDFB-0x14003CE68	random_guid: %ws
+0x14003CED0-0x14003CF76	@SVH
+0x14003CFE3-0x14003D18C	@SVH | f9(tKf9h
+0x14003D540-0x14003F25F	0123456789ABCDEF | 0123456789abcdef | @SVH | @SVWH | @USVATAUAWH | @VAVAWH | AcpiData | BiosData | BitBucket\Volume | Blizzard Entertainment | ComputerHardwareId | ComputerHardwareIds | Dhcpv6DUID | DriverVersion | EDID | Explorer\MountPoints2 | Explorer\UserAssist | HardwareInformation.BiosString | HwProfileGuid | IDA\History | InstallTimeStamp | LastEnum | MatchingDeviceId | OSProductContentId | RegistersData | SMBiosData | SOFTWARE\Microsoft\Windows NT\CurrentVersion\NetworkCards\%i | SYSTEM\ControlSet001\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000 | SYSTEM\ControlSet001\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\%04i | SYSTEM\ControlSet001\Control\IDConfigDB\Hardware Profiles\%04i | SYSTEM\ControlSet001\Control\ProductOptions | SYSTEM\ControlSet001\Control\SystemInformation | SYSTEM\ControlSet001\Control\Video | SYSTEM\ControlSet001\Enum\DISPLAY | SYSTEM\ControlSet001\Services\TPM\WMI | SYSTEM\ControlSet001\Services\Tcpip6\Parameters | SYSTEM\ControlSet001\Services\monitor\Enum | SYSTEM\ControlSet001\Services\mssmbios | SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000 | SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\%04i | SYSTEM\MountedDevices | ServiceName | Software\Blizzard Entertainment | Software\Hex-Rays\IDA\History | Software\Hex-Rays\IDA\History64 | Software\Microsoft\OneDrive\Accounts | Software\Microsoft\Windows\CurrentVersion\Explorer\BitBucket | Software\Microsoft\Windows\CurrentVersion\Explorer\BitBucket\Volume | Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2 | Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist | UserModeDriverGUID | WindowsAIKHash | \Software\Blizzard Entertainment | \Software\Hex-Rays\IDA\History | \Software\Hex-Rays\IDA\History64 | \Software\Microsoft\Windows\CurrentVersion\Explorer\BitBucket\Volume | \Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2 | \Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist
+0x14003F260-0x14003F2B0	@USWH
+0x14003F2B0-0x14003F450	ProcessIdentifier | SOFTWARE\Microsoft\Wbem\Transports\Decoupled\Server | wmic diskdrive get serialnumber,model
+0x14003F450-0x14003F90D	@VAVAWH | ALPC Port | NtDuplicateObject | NtQueryObject | NtQuerySystemInformation | RPC Control | ntdll.dll
+0x14003F910-0x14003FB17	@SUAVH | NtAddAtom | ntdll.dll
+0x14003FE80-0x1400401A1	@SUVWH
+0x140040280-0x1400406C5	@SUAVH | @WATAVH
+0x1400406D0-0x1400408D9	@SUAVH | @SUVWAVAWH | NtAddAtom | ntdll.dll
+0x1400408E0-0x140040AEB	@SUAVH | @SUVWAVAWH | NtAddAtom | ntdll.dll
+0x140040AF0-0x140040CF8	@SUAVH | @SUVWAVAWH | NtAddAtom | ntdll.dll
+0x140040D00-0x140040EE1	@SUAVH | @SUVWAVAWH | NtAddAtom | ntdll.dll
+0x140040EF0-0x1400410D1	@SUAVH | @SUVWAVAWH | NtAddAtom | ntdll.dll
+0x1400410E0-0x1400412F0	@SUAVH | @SUVWAVAWH | NtAddAtom | ntdll.dll
+0x1400412F0-0x1400414FC	@SUAVH | @SUVWAVAWH | NtAddAtom | ntdll.dll
+0x140041500-0x140041708	@SUAVH | @SUVWAVAWH | NtAddAtom | ntdll.dll
+0x140041710-0x140041917	@SUAVH | @SUVWAVAWH | NtAddAtom | ntdll.dll
+0x1400419D8-0x140041C70	%%%%%%%%%%%%%%%%HHHHHHHHHHHHHHHHTTTTTTTTTTTTTTTTSYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\Prefe
+0x140041CE8-0x140041F70	%%%%%%%%%%%%%%%%HHHHHHHHHHHHHHHHTTTTTTTTTTTTTTTTSYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\Prefe
+0x140041FB0-0x140042272	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x140042280-0x140042466	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x1400425F0-0x140042631	ntdll.dll
+0x140042631-0x140042861	%%%%%%%%%%%%%%%%HHHHHHHHHHHHHHHHTTTTTTTTTTTTTTTTSYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\Prefe
+0x140042861-0x140042948	ntdll.dll
+0x140042950-0x140042AD4	@SUAVH | ExAllocatePoolWithTag
+0x140042AE0-0x140043260	@SUAVH | @SUVWH | @USVWATAUAVAWH | @USVWH | @VAVAWH | @WATAVH | PAGE | ci.dll | xxx????x?xxxxxxx
+0x1400434A0-0x140043F05	@SUAVH | @SUVWH | HcD$HL | Hct$DH | PAGE | RtlDeleteElementGenericTableAvl | RtlLookupElementGenericTableAvl | xxx????xxxxx????xxx????x????x | xxxxxx | xxxxxx????xxxxx????xxx????xxxxx????x????xx?x | xxxxxx????xxxxx????xxx????xxxxx????xx????xx?x | xxxxxxxx
+0x140043F10-0x140044536	@SUVWAV | @SUVWH | @USVWH | @WATAVH | PAGE | WdFilter.sys | x?x???x???????????x | x?xx???????????x | xx????xxx | xxx????xx
+0x140044540-0x1400446B4	@SUAVH | ExAcquireResourceExclusiveLite
+0x1400446C0-0x140044827	@SUAVH | @USVWH | ExReleaseResourceLite
+0x140044830-0x1400448DE	@SUVWH
+0x140044990-0x140044AD5	@SUAVH | @USVWH
+0x140044B70-0x140044BC9	abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ
+0x140044D50-0x14004506A	@SUVWATAUAVAWH | @VAVAWH
+0x1400453E0-0x14004587F	@USVWATAUAVAWH | @USVWATAVAWH | @WATAVH | ntoskrnl.exe
+0x140045880-0x140045984	@SUVWAVAWH | @SUVWH
+0x140045990-0x140045B6A	.text | @SUVWH | xxxxxxxxx????xxx
+0x140045B70-0x140045E49	@SUVWH | PAGE | xx????xxxx????xxx | xxxxxxxxx????xxxxxxx
+0x140045E50-0x14004608B	@SUVWAV | @SUVWH | HcT$8H | PAGELK | xx??x???xxx | xx??xx????x???xxx
+0x1400460A0-0x1400460F4	HcD$8H
+0x140046100-0x140046199	@SUVWAVAWH
+0x1400461A0-0x140046621	@USVWATAUAVAWH | ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x140046650-0x1400466E8	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x140046B10-0x140046CB2	ios_base::badbit set | ios_base::eofbit set | ios_base::failbit set
+0x140047000-0x1400472BA	unordered_map/set too long
+0x140047660-0x1400479AE	.Translated | HARDWARE\RESOURCEMAP\System Resources\Physical Memory
+0x140047A87-0x140047B59	@SUVWATAUAVAWH | @VWAVAWH
+0x140047D90-0x1400483B7	VirtualLock failed for the CR3 marker page
+0x140048500-0x140048966	H;0r
+0x140048A20-0x140048D4A	@USVWATAUAVAWH | ATSZIO device is not open | BootId | L9e` | Software\HexRDm | SysDtb | no cached, low-stub, or reverse-walk CR3 passed validation | the validated CR3 does not map an MZ kernel near LSTAR
+0x140048DB0-0x1400492C7	SYSTEM\ZxrgvC | Software\HexRDm | Software\VeoxDMA | SysDtb
+0x1400494E0-0x1400495C1	\\.\ATSZIO | opening \\.\ATSZIO failed
+0x140049800-0x1400498B2	@SUVWAVH
+0x140049940-0x140049B1D	@VWAVAWH
+0x14004A427-0x14004A434	invalid hash bucket count
+0x14004AAC0-0x14004ADDC	@SVWAVH
+0x14004B2B0-0x14004B3F3	@SVWAVH
+0x14004B540-0x14004B8F0	@SUVWATAUAVAWH | @SVWAVH
+0x14004BA50-0x14004CC6D	55555555 | @SUVWATAUAVAWH | @VAUAWH
+0x14004CC70-0x14004DA23	%%%%%%%%%%%%%%%%HHHHHHHHHHHHHHHHTTTTTTTTTTTTTTTTSYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\Prefe | 55555555 | @SUVWATAUAVAWH | ImagePath | ntdll.dll
+0x14004DA30-0x14004E39B	%%%%%%%%%%%%%%%%HHHHHHHHHHHHHHHHTTTTTTTTTTTTTTTTSYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\Prefe | 55555555 | @SUVWATAUAVAWH | ntdll.dll
+0x140051060-0x140051144	@VAVAWH
+0x1400521C0-0x1400523ED	imgui.ini | imgui_log.txt
+0x140052DB0-0x1400532AD	#MOVE
+0x140053430-0x140053463	@SUVWAVH
+0x140053470-0x1400534A3	@SUVWAVH
+0x140053540-0x14005396D	@SUVWAVH
+0x14005410D-0x1400542F0	[io] Super+Left Click aliased into Right Click
+0x1400547EA-0x14005484E	ATAUAVAWH
+0x1400549C8-0x14005533F	D9l$Pt
+0x14005533F-0x140056947	@SUVWAVAWH | @SUVWAVH
+0x140056947-0x140056D47	@UVWAVH | ff&?
+0x140057050-0x1400570E0	@SUVWATAUAVAWH
+0x1400570E0-0x140057529	%s/%08X | %s/%s_%08X | @SWATH
+0x1400575F0-0x1400577FC	##Tooltip_Error | MESSAGE FROM DEAR IMGUI
+0x140057A20-0x140057ACD	##Popup_%08x
+0x140057AD0-0x140057BCC	%s###Menu_%02d
+0x140057BD0-0x140057C3E	##Tooltip_%02d
+0x140057CCA-0x140057D98	##Tooltip_DragDrop_%02d
+0x140058A60-0x140058AC1	@SUVWAVAWH
+0x140058FD0-0x1400590A0	[dragdrop] ClearDragDrop()
+0x140059250-0x140059324	@SUVWAVAWH | [popup] CloseCurrentPopup %d -> %d
+0x140059330-0x1400594CF	[popup] - Closing PopupID 0x%08X Window "%s" | [popup] ClosePopupToLevel(%d), restore_under=%d
+0x140059592-0x1400595CE	<NULL> | @SUVWAVAWH | [popup] ClosePopupsOverWindow("%s")
+0x140059980-0x140059A6C	@USVWATAVAWH
+0x140059EC0-0x140059F47	1.93.1 WIP
+0x14005A088-0x14005A175	%.*s | (void*)0x%p | 0x%08X [override] | @SUVWAVH
+0x14005A1F5-0x14005A2C7	@SVWAVH
+0x14005A2D0-0x14005A437	##Foreground | @SUVWAVH | @USVAVH
+0x14005A476-0x14005A53E	[%05d]  | [%s] [%05d] 
+0x14005A53E-0x14005A62A	HcD$`
+0x14005A67C-0x14005A69E	[imgui] 
+0x14005A6A0-0x14005A8CD	Down | Mouse | TouchScreen | Unknown | [io] %s: Key "%s" %s | [io] %s: MouseButton %d %s (%s) | [io] %s: MousePos (%.1f, %.1f) (%s) | [io] %s: MousePos (-FLT_MAX, -FLT_MAX) | [io] %s: MouseWheel (%.3f, %.3f) (%s)
+0x14005A8CD-0x14005A90C	[io] %s: Text: '%s' (U+%08X)
+0x14005A90C-0x14005A94B	[io] %s: AppFocused %d
+0x14005A9B0-0x14005A9E0	Calling End() too many times!
+0x14005A9E5-0x14005AA5F	Must call EndChild() and not End()! | Must call EndPopup() and not End()!
+0x14005AC3C-0x14005ACE6	Code uses SetCursorPos()/SetCursorScreenPos() to extend window/parent boundaries.
+0x14005ADAA-0x14005AF19	@SUVWAVH
+0x14005B020-0x14005B057	Forgot to call ImGui::NewFrame()?
+0x14005B057-0x14005B5B0	 to break in item call-stack, or  | (Hold Ctrl to:  | (Hold Ctrl to: use  | @SVH | @SWAVH | @SWH | @WAWH | Code should use PushID()/PopID() in loops, or append "##xx" to same-label identifiers! | Empty label e.g. Button("") == same ID as parent widget/node. Use Button("##xx") instead! | Enable Asserts | Item Picker | Missing End() | Missing EndChild() | Missing EndTable() | Programmer error: %d visible items with conflicting ID! | Set io.ConfigDebugHighlightIdConflicts=false to disable this warning in non-programmers builds. | [io] Calling Platform_SetImeDataFn(): WantVisible: %d, InputPos (%.2f,%.2f) for Viewport 0x%08X | https://github.com/ocornut/imgui/blob/master/docs/FAQ.md#qa-usage | read FAQ "About ID Stack System"
+0x14005B660-0x14005B7D8	Code uses SetCursorPos()/SetCursorScreenPos() to extend window/parent boundaries.
+0x14005B905-0x14005B9F0	@USVAVH
+0x14005BA9E-0x14005BAAF	Calling EndPopup() in wrong window!
+0x14005BB00-0x14005BCD5	##Foreground | (and more errors) | @SUVWAVH | @USVAVH | In window '%s': %s | NULL | [imgui-error] (current settings: Assert=%d, Log=%d, Tooltip=%d) | [imgui-error] In window '%s': %s
+0x14005BCE0-0x14005C190	@UVWH | @WAWH | Calling EndDisabled() too many times! | Calling PopFocusScope() too many times! | Calling PopID() too many times! | Calling PopItemFlag() too many times! | Calling PopStyleColor() too many times! | Missing EndDisabled() | Missing EndGroup() | Missing EndMenuBar() | Missing EndMultiSelect() | Missing EndTabBar() | Missing EndTable() | Missing PopFocusScope() | Missing PopFont() | Missing PopID() | Missing PopItemFlag() | Missing PopStyleColor() | Missing PopStyleVar() | Missing TreePop()
+0x14005C190-0x14005C391	@SUVWH
+0x14005C485-0x14005C567	@SUVWH
+0x14005CF50-0x14005D095	<NULL> | [focus] FocusWindow("%s", UnlessBelowModal): prevented by "%s".
+0x14005D095-0x14005D175	I9)t
+0x14005D175-0x14005D22E	@SWATH
+0x14005D5C0-0x14005D715	%s%s%s%s%s | Alt+ | Ctrl+ | Shift+ | Super+
+0x14005DE00-0x14005DF6D	@SUVWAVH
+0x14005E350-0x14005E3C6	@USVWATAVAWH
+0x14005E3D0-0x14005E4B8	(null)
+0x14005E4C4-0x14005E543	@USVWATAVAWH
+0x14005E570-0x14005E645	(null) | <.ucA
+0x14005E651-0x14005E6D0	@USVWATAVAWH
+0x14005EB40-0x14005EB61	@SUVWATAUAVAWD
+0x14005EBB7-0x14005EC0A	@SUVWATAUAVAWD
+0x14005ED30-0x14005F408	@SUVWAVH | @SVWAVH | Window
+0x14005F510-0x14005F84E	Invalid flags for IsItemHovered()!
+0x14005F8A0-0x14005F943	@SUVWH
+0x14005FFA0-0x140060074	@SUWAVH
+0x140060160-0x1400602E6	Invalid flags for IsWindowHovered()!
+0x140060560-0x14006085D	##Foreground | @SUVWAVH | @SUWAVH | @SWATH | @USVAVH
+0x140060DC0-0x140060F9C	%*s%.*s | @SUVWATAUAVAWH
+0x140060FC0-0x140060FFD	@SUVWH
+0x14006155C-0x1400615B1	[nav] NavInitRequest: from NavInitWindow(), init_for_nav=%d, window="%s", layer=%d
+0x1400615B1-0x140061645	@SUVWH
+0x140061650-0x140061A6D	@SUVWH | @SWATH | [focus] NavMoveRequest: SetNavWindow("%s") | [nav] NavMoveRequest: result NavID 0x%08X in Layer %d Window "%s" | [nav] NavMoveSubmitted but not led to a result!
+0x140062690-0x14006274E	@SUVWH | [focus] NavRestoreLayer: from "%s" to SetNavWindow("%s")
+0x140062B6C-0x140063367	#CLOSE | #COLLAPSE | @SUVWH | @SWH | [nav] NavInitRequest: ApplyResult: NavID 0x%08X in Layer %d Window "%s"
+0x140063367-0x14006352F	@SUVWH | @SVWH
+0x140063800-0x1400638C6	@SUVWH | @SWATH | [nav] NavUpdateCancelRequest()
+0x1400638C6-0x140063956	@SUVWH
+0x140063956-0x14006399F	@SUVWAVAWH
+0x140063A4E-0x140063D4D	@SUVWH | [nav] NavMoveRequestForward %d
+0x140063D4D-0x14006424C	<NULL> | [nav] NavInitRequest: from move, window "%s", layer=%d | [nav] NavMoveRequest: clamp NavRectRel for gamepad move
+0x140064503-0x14006459F	@SUVWH
+0x14006459F-0x1400646B0	@SUVWH
+0x1400646B0-0x14006471B	@SUVWH
+0x14006471B-0x14006479E	@SUVWH
+0x14006481E-0x14006493F	<#u&8
+0x140064947-0x140064C0B	@UVWAVH
+0x140064C0B-0x140064D83	@SUVWH
+0x140064D83-0x140064DD7	@SUVWH
+0x1400653E1-0x140065470	@SWATH
+0x140065470-0x140065526	@SWATH
+0x14006557B-0x140065680	##NavWindowingOverlay
+0x140065680-0x140065795	##MainMenuBar | *Missing Text*
+0x140065ABF-0x140066700	@SUVWATAUAVAWH | @SWATH | @SWAVH | @UVWAVH | NewFrame(): ClearActiveID() 0x%08X because it isn't marked alive anymore!
+0x140066700-0x140066C09	@SUVWATAUAVAWH | @SUVWH | @SWATH | Click %s Button to break in debugger! (remap w/ Ctrl+Shift) | HoveredId: 0x%08X | Left | Middle | Press ESC to abort picking. | Remap w/ Ctrl+Shift: click anywhere to select new mouse button. | Right
+0x140066C09-0x140066DD0	(Debug Log: Auto-disabled some ImGuiDebugLogFlags after 2 frames) | Debug##Default
+0x140066E00-0x140066E88	[popup] OpenPopup("%s" -> 0x%08X)
+0x140066EDE-0x14006708C	@SUVWAVAWH | [popup] OpenPopupEx(0x%08X)
+0x140067330-0x14006749C	open
+0x140067740-0x14006776C	Calling PopFont() too many times!
+0x1400678C0-0x14006793E	Calling PopStyleColor() too many times!
+0x140067940-0x140067B9C	Calling PopStyleVar() too many times!
+0x140067F87-0x140067F98	Calling PushStyleVar() variant with wrong type!
+0x14006801B-0x140068030	Calling PushStyleVar() variant with wrong type!
+0x1400680BA-0x1400680CF	Calling PushStyleVar() variant with wrong type!
+0x1400681A5-0x140068407	##Background | @SUVWAVH
+0x140068407-0x1400684C4	##Foreground | @SUVWATAVH | @SUVWAVH
+0x140068819-0x1400689D7	@USVAVH
+0x140068B4D-0x140068C71	@USVAVH
+0x140068C90-0x140068DD7	@USVAVH
+0x140068E4F-0x1400692FE	##Foreground | @SUVWAVH | @SVAVH
+0x1400693A0-0x1400694AA	@USVAVH
+0x1400694AA-0x1400695B1	@USVAVH
+0x1400696D2-0x140069887	%*s%.*s | @SUVWATAUAVAWH
+0x140069887-0x1400698AB	@SUVWATAUAVAWH
+0x140069966-0x140069B14	%*s%.*s | @SUVWATAUAVAWH
+0x140069B14-0x140069B30	@SUVWATAUAVAWH
+0x14006A0C0-0x14006A26C	%*s%.*s | @SUVWATAUAVAWH
+0x14006A32F-0x14006A4EA	%*s%.*s | @SUVWATAUAVAWH
+0x14006A4EA-0x14006A511	@SUVWATAUAVAWH
+0x14006ABDB-0x14006ADB7	@USVAVH
+0x14006ADE0-0x14006AFE6	@SVAVH
+0x14006AFF0-0x14006B4F5	#CLOSE | #COLLAPSE | @SVWATH | @UWAUH
+0x14006BC32-0x14006BD00	SetActiveID() cancel MovingWindow
+0x14006BD00-0x14006BD84	SetActiveID() 0x%08X in "%s"%*s(previously 0x%08X in "%s")
+0x14006C1D0-0x14006C1FC	@SUWAVH
+0x14006C730-0x14006C7D3	<NULL> | [focus] SetNavWindow("%s")
+0x14006C9C0-0x14006CC61	--> granting current route | @SUVWAVH | SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> always, no register | SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> filtered as potential char input | SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> score %d
+0x14006D280-0x14006D3A8	@UVWAVH
+0x14006D3B0-0x14006DB7B	@SUVWAVH | Forgot to shutdown Platform backend? | Forgot to shutdown Renderer backend?
+0x14006DB80-0x14006DC4E	@SWATH
+0x14006E790-0x14006E87F	Processed | Remaining
+0x14006EC70-0x14006F12D	@SUVWATAUAVAWH
+0x14006F56C-0x14006F7D4	@SWATH
+0x14006F829-0x14006F85D	<NULL> | [focus] FocusWindow("%s", UnlessBelowModal): prevented by "%s".
+0x14006FA90-0x14006FBDE	NULL | [io] LockWheelingWindow() "%s"
+0x14006FC5B-0x14006FED7	[io] LockWheelingWindow() "%s"
+0x14007015F-0x1400702BD	[io] LockWheelingWindow() "%s"
+0x1400702BD-0x140070394	[io] LockWheelingWindow() "%s"
+0x1400707BC-0x1400708BB	#RESIZE
+0x1400708BB-0x140070CB7	@SUVWAVAWH | @SUVWAVH | @SUVWH | @SWATH
+0x140070CB7-0x140070F5A	@SUVWAVAWH | @SUVWAVH | @SWATH
+0x140070F5A-0x140070F6B	Calling PopID() too many times!
+0x140071790-0x140071905	Collapsed=%d | IsChild=%d | LastUsed=%d | Pos=%i,%i | Size=%i,%i
+0x140071B7E-0x140071D19	Collapsed=1 | IsChild=1 | LastUsed=%08d | Pos=%d,%d | Size=%d,%d | [%s][%s]
+0x140071E10-0x140071E73	@USVWATAVAWH
+0x140071E73-0x140071F21	@USVWATAVAWH
+0x140074280-0x14007438B	@SUVWH
+0x140074390-0x1400744E2	@SVAVH | @SVWAWH
+0x14007454F-0x1400749FF	@SUVWH
+0x140074DF0-0x140075005	@SUVWH
+0x140075020-0x140075133	@SUVWATAUAVAWH
+0x1400752F0-0x1400756B8	@SUVWH | @UVWAVH | HcK H | LcghE3
+0x1400756C0-0x140075A6D	ProggyClean.ttf | ProggyForever.ttf
+0x140075A70-0x140075B0B	@SUAVH | Could not load font file! | While loading '%s'
+0x140075CB0-0x140075E69	@SVWAVH
+0x140075E70-0x140075FEB	@SUVWATAUAVAWH
+0x1400760BA-0x1400760FE	@SUVWH
+0x140076255-0x14007640F	@SUVWH
+0x1400764E8-0x1400766A2	@SUVWH
+0x1400766C0-0x140076807	Incorrect parameter. Did you swap 'thickness' and 'flags'?
+0x140076968-0x140076E46	@SUVWATAVAWH | @SUVWH | @SVWAWH
+0x14007709D-0x14007748D	@SUVWH | @SVWAVH
+0x1400777A0-0x14007792B	@SUVWAVH | @UVWAVH | [font] ImFontAtlas::ClearFonts()
+0x140077A00-0x140077B4D	@UVWAVH | HcNhH | HcNxH
+0x140077B50-0x140077BB0	@SVWAVH
+0x140077D38-0x140077E0C	@SUVWAVL
+0x140077EF0-0x140078312	@SUVWATAVAWH | [font] Created baked %.2fpx
+0x140078320-0x1400785C0	@SVH
+0x1400785C0-0x14007876C	<unknown> | HcK0H | IcL$ I | [font] Discard baked %.2f for "%s"
+0x140078CB0-0x140078E18	@UVWAVH
+0x140078E20-0x140078EAF	@SUVWATAUAVAWH
+0x140078EB0-0x1400790F5	@SUVWH | @VWH | stb_truetype
+0x140079100-0x140079295	@SUVWAVH | @UVWAVH | IcMhM
+0x14007942E-0x140079524	H98u | H9{hu
+0x140079784-0x1400798A0	@SUVWATAUAVAWH | @SUVWATAVAWH
+0x140079950-0x140079A97	@SUVWATAVAWH
+0x140079ABA-0x140079BD7	HcOhL | NULL
+0x140079BD7-0x140079C46	@UVWAVH
+0x140079D7E-0x140079DD2	@SUVWAVAWH
+0x140079ED8-0x140079F53	HcN H
+0x140079F60-0x14007A0CB	..-         -XXXXXXX-    X    -           X           -XXXXXXX          -          XXXXXXX-     XX          - XX       X | @SUVWH | XXXX
+0x14007A0CB-0x14007A363	................
+0x14007A3EE-0x14007A98D	@SUVWATAUAVAWH
+0x14007A9CB-0x14007AF9E	@SUVWH
+0x14007AFCE-0x14007B0CD	[font] Texture #%03d: create %dx%d | [font] Texture #%03d: destroy %dx%d, texid=0x%I64X, backend_data=%p | [font] Texture #%03d: update %d regions, texid=0x%I64X, backend_data=0x%I64X
+0x14007B0E0-0x14007B163	@UVWAVH
+0x14007B18F-0x14007B208	@SUVWATAUAVAWH
+0x14007B370-0x14007B665	@SATAVH | @SUVWH | @SVWAVH | [font] Failed packing %dx%d rectangle. Returning fallback.
+0x14007B876-0x14007B8C1	@SUVWH
+0x14007B940-0x14007BAEE	@UVWATAUH
+0x14007C230-0x14007C734	@SUVWATAUAVAWH | @SUVWH | @UVWATAUH | [font] Texture #%03d: resize failed. Will grow. | [font] Texture #%03d: resize+repack %dx%d => Texture #%03d: %dx%d
+0x14007C7B0-0x14007CA80	Backend does not support ImGuiBackendFlags_RendererHasTextures, and font atlas is not built! Update backend OR make sure | Called ImFontAtlas::Build() before ImGuiBackendFlags_RendererHasTextures got set! With new backends: you don't need to c
+0x14007CCD0-0x14007CEF2	@SUVWATAVAWH | @SVWAUAWH | fA;o0u
+0x14007CEF2-0x14007CF8E	@SVH
+0x14007CF8E-0x14007D001	@SVH
+0x14007D14E-0x14007D2B2	@SUVWATAUAVAWD | @SUVWATAUAVAWH
+0x14007D430-0x14007D6CA	@SUVWATAUAVAWD
+0x14007D7A0-0x14007DF2A	@SUVWATAUAVAWH
+0x14007DFA0-0x14007E0F4	stbtt_GetFontOffsetForIndex(): FontData is incorrect, or FontNo cannot be found. | stbtt_InitFont(): failed to parse FontData. It is correct and complete? Check FontDataSize.
+0x14007E114-0x14007E586	.,;!?" | @SUVWATAUAVAWD
+0x14007E6A6-0x14007E706	HcKHH
+0x14007ECB0-0x14007ED9B	HcM H
+0x14007EEC1-0x14007F113	HcD/
+0x14007F1A0-0x14007F259	HcVPI
+0x14007F4AA-0x14007F4E1	@SVWAWH
+0x14007F5EC-0x14007F642	HcWPH
+0x14007F642-0x14007F671	@SVWAWH
+0x14007FD10-0x14007FE41	@SUVWAVAWH
+0x1400801EE-0x1400803C0	@SUVWH
+0x1400805C1-0x140080D6F	@SUVWATAUAVAWD | @SUVWATAUAVAWH | @SUVWH | IcG  | IcG@Hk
+0x140081D64-0x140081DBE	@SUVWH
+0x1400823E2-0x14008241B	Incorrect parameter. Did you swap 'thickness' and 'flags'?
+0x1400827CC-0x140083B43	@SUVWH
+0x140083B80-0x140084628	@SUVWH
+0x140084630-0x140084D21	@SUVWH
+0x140084DC8-0x140085686	@SUVWH
+0x1400859E0-0x140085A6E	HcWPI
+0x140085CE0-0x140085D6D	HcUPI
+0x140085D9F-0x140085E7C	HcMP
+0x1400860CB-0x140086113	HcN`H
+0x1400865C0-0x1400866DA	H9=)Z
+0x140087260-0x14008773E	@SHcZ | @SUVWAVH | @SUVWD | @SUVWH | CFF  | GPOS | cmap | glyf | head | hhea | hmtx | kern | loca | maxp
+0x1400888E0-0x140088AAD	@SUVWD | @SUVWH
+0x140088CB0-0x140088CC5	HcA0H
+0x1400896D0-0x1400897E5	@SHcZ | @SUVWAVH | Hc\$t
+0x14008A3C0-0x14008B49C	@SUVWAVAWH | @SUVWD
+0x14008C19A-0x14008C20A	ATAUAVAWH
+0x14008C369-0x14008C390	ATAUAVAWH
+0x14008CB40-0x14008CC54	@SVWATAUH | @SVWAUAVH
+0x14008CD2F-0x14008CF58	@SUVWAVH
+0x14008D120-0x14008D15B	EndTable() call should only be done while in BeginTable() scope!
+0x14008D175-0x14008D933	@USVWATAUAVAWH
+0x14008D933-0x14008DBCF	@SUVWAVH | @SWAVH | Mismatching PushID/PopID! | Too many PopItemWidth!
+0x14008E5B8-0x14008E5FE	@USVAVH
+0x14008E7DE-0x14008E9CA	*Missing Text*
+0x14008EAE9-0x14008EF86	<Unknown> | @SUWAVH
+0x14008F0A6-0x14008F1BB	@SUVWATAUAVAWH
+0x14008F81D-0x14008F8BA	ATAUAVAWH
+0x14008FC70-0x14008FD1A	}1E;
+0x14008FDC0-0x14008FDFA	HcAd
+0x140090940-0x1400909B0	##ContextMenu | A;Hl
+0x140090CD0-0x140090FA8	A9H4u | [table] Reconcile columns for table 0x%08X
+0x140090FA8-0x140091163	TableSetupColumn(): can only specify width/weight if sizing policy is set explicitly in either Table or Column. | [table] - old %d -> new %d "%s"
+0x1400914F0-0x1400915AF	Table
+0x1400915B0-0x140091723	E90t%IcH
+0x140091AE0-0x140091C0D	Column %d%n | LastUsed=%d | RefScale=%f
+0x140091C0D-0x140091DE3	ID=0x%08X%n | Order=%d%n | Sort=%d%c%n | UserID=0x%08X%n | Visible=%d%n | Weight=%f%n | Width=%d%n
+0x140091E00-0x140091E55	0x%08X,%d
+0x140091E98-0x140092187	 ID=0x%08X |  Order=%d |  Sort=%d%c |  Visible=%d |  Weight=%.4f |  Width=%d | @SUVWAVH | Column %-2d | LastUsed=%08d | RefScale=%g | [%s][0x%08X,%d]
+0x140092361-0x140092450	@SVAUAVAWH
+0x140092938-0x140092B64	@SUVWAVH
+0x140092CD0-0x140094510	##ContextMenu | @SUH | ff&?
+0x140094660-0x14009472E	@SUVWAVH | @SUVWH
+0x140094880-0x140094A8A	@SUVWAVH | @SUVWH
+0x140094A9B-0x140094C90	##ComboPopup
+0x140094C90-0x140094D77	@UWAUH
+0x140094D77-0x140094DFC	@UWH | @VWAVH
+0x140094E51-0x140095032	##Combo_%02d | @SUVWH
+0x1400950E2-0x14009516C	@SUVWH | D91tdH
+0x1400951EB-0x1400953F2	@SUVWH | @UWH
+0x1400953F2-0x14009559D	@UWH
+0x1400955CF-0x1400958E3	@SUVWAVAWH
+0x1400958E3-0x140095945	@SUVWAVH
+0x140095977-0x140095A7A	@SUVWAVH
+0x140095DC3-0x140095E9C	@SUVWAVH | @SVWAVAWH
+0x140095E9C-0x140095F38	@UWH
+0x140095F60-0x140096641	@SUVWH | @SUWAVH | @SWATH
+0x1400966AB-0x1400967B5	@SUVWAVH | @SUVWH
+0x1400967B5-0x1400968E6	@UWAUH
+0x140096940-0x140096C6F	@SUVWAVH | @SUVWH
+0x140096E4D-0x140096EDF	@SUVWATAUAVAWH | @UWH
+0x140096EE0-0x14009704A	@SUVWAVH
+0x1400971E0-0x14009726F	@SUVWAVH
+0x140097450-0x140097507	##Combo_%02d | Calling EndCombo() in wrong window!
+0x140097510-0x140097566	Calling EndMenu() in wrong window!
+0x140097566-0x1400975B2	@SUVWAVAWH
+0x1400975FF-0x140097795	@SUVWH
+0x1400977BB-0x14009789E	EndMultiSelect() FocusScope mismatch!
+0x14009789E-0x140097920	[selection] EndMultiSelect: Reset NavIdItem. | [selection] EndMultiSelect: Reset RangeSrcItem.
+0x140097967-0x140097AB4	@USVAVH
+0x140097B4A-0x140097D70	@SUVWH
+0x140097D70-0x140097ED0	Clear | EndMultiSelect | SelectAll | [selection] %s: Request: SetAll %d (= %s) | [selection] %s: Request: SetRange %I64d..%I64d (0x%I64X..0x%I64X) = %d (dir %d)
+0x140097F35-0x140097F61	Mismatched BeginTabBar()/EndTabBar()!
+0x140098060-0x140098099	@SUVWATAUAVAWD
+0x140098180-0x14009B6A2	#SCROLLY | @SUVAVH | @SUVWATAUAVAWD | @SUVWATAUAVAWH | @SUVWAVAWH | @SUVWAVH | @SUVWH | @SUWH | @SVATAUH | @SWATH | @SWAVH | @UWH
+0x14009B9B4-0x14009BA5E	@SUVWATAUAVAWH
+0x14009BFA0-0x14009BFBC	@UVWAUAVH
+0x14009C033-0x14009C1F0	@SUVWH | @UWH
+0x14009C313-0x14009C46E	@SUVWH | @UWH
+0x14009C680-0x14009C712	@SUWAVH
+0x14009C934-0x14009CC69	@SUVWAVH | @SUVWH
+0x14009CC69-0x14009CC90	L9m L
+0x14009CE1A-0x14009CED1	@SUVWAVAWH | @SVATAUH
+0x14009D366-0x14009D43F	@SUVWATAUAVAWD | @SUVWATAUAVAWH
+0x14009D467-0x14009D554	@SUVWATAUAVAWH
+0x14009D600-0x14009D62E	@SUVAVH
+0x14009D62E-0x14009D6B0	@SUVWATAUAVAWD
+0x14009D6B0-0x14009D6F1	@SUVWATAUAVAWD
+0x14009D6F1-0x14009D82B	@SUVWATAUAVAWD
+0x14009D840-0x14009DA6A	#SCROLLX | #SCROLLY | @SUVWH
+0x14009DC79-0x14009DFA0	@SUVWAVH
+0x14009E175-0x14009E347	@SUVWH
+0x14009E347-0x14009E3B1	@SUVWAVH
+0x14009E3B1-0x14009E835	@SUVWH | @UWAUH
+0x14009E8DA-0x14009E9D3	@SUVWAVH
+0x14009E9DB-0x14009EA84	@SUVWAVH
+0x14009EA84-0x14009EAF8	-------------------------------- | @SUVWATAUAVAWH
+0x14009EB70-0x14009ECE0	@SUVWAVH
+0x14009ECE0-0x14009EEC4	@UVWATAUAVAWH
+0x14009EF68-0x14009F320	ATAUAVAWH
+0x14009F43F-0x14009F6CA	ATAUAVAWH
+0x14009F6CA-0x14009F9D0	@SUVWH
+0x14009FA1D-0x14009FC49	HcG 
+0x1400A06D0-0x1400A0951	@SUVATAVH | @SUVWH
+0x1400A09B0-0x1400A0A1A	@SVWAVAWH
+0x1400A0A20-0x1400A0AA7	@SUVWH | @SVWAVAWH
+0x1400A0C96-0x1400A0E4B	@SUVWAVH | @UWH
+0x1400A0E4B-0x1400A0F01	@SUVWAVH | @UWH
+0x1400A0F10-0x1400A1011	@SUVWAVH | @SUVWH
+0x1400A1011-0x1400A1245	@SUVWH | @UWH
+0x1400A1270-0x1400A1333	*Missing Text* | @UVWAUAVH | @UVWAVH
+0x1400A1350-0x1400A13A8	@SVWAVAWH
+0x1400A13B0-0x1400A1457	@SVWAVAWH
+0x1400A1822-0x1400A187A	@SUVWATAUAVAWD
+0x1400A1B50-0x1400A1DD3	@SUVWATAUAVAWD
+0x1400A1DE0-0x1400A1E99	@SVATAUH
+0x1400A1FBD-0x1400A2000	@SUVWAVAWH
+0x1400A2039-0x1400A2268	@SUVWAVAWH
+0x1400A2320-0x1400A23ED	@SVATAUH
+0x1400A23F0-0x1400A2480	@SUVWH
+0x1400A26F7-0x1400A27AE	@SUVWATAUAVAWD
+0x1400A27D0-0x1400A36D4	@SUH | @SUVWATAUAVAWD | @SUVWH | @SUWAWH | @SVATAUH | @SVWH | @SWH | @VWH
+0x1400A36E0-0x1400A375E	@SUVWAVAWH
+0x1400A3760-0x1400A3A7D	COLOR | DXBC | DXBC) | POSITION | TEXCOORD
+0x1400A3B70-0x1400A3D2D	1.93.1 WIP
+0x1400A3F09-0x1400A40E0	@UWATAVH
+0x1400A4F00-0x1400A4F8D	1.93.1 WIP
+0x1400A4F8D-0x1400A50A9	imgui_impl_win32 | xinput1_1.dll | xinput1_2.dll | xinput1_3.dll | xinput1_4.dll | xinput9_1_0.dll
+0x1400A50A9-0x1400A50E1	XInputGetCapabilities | XInputGetState
+0x1400A5730-0x1400A59F7	9~(t
+0x1400A6CC0-0x1400A6E02	@USVWAVH
+0x1400A71E0-0x1400A7348	@SUVWATAUAWH | @USVWAVH
+0x1400A7350-0x1400A7545	@SUVWATAUAVAWH
+0x1400A8985-0x1400A8AF5	@USVWATAUAVAWH
+0x1400A8B70-0x1400A8CBC	@SUVWATAUAVAWH | @USVWAVH
+0x1400A8D00-0x1400A8DD4	!x-sys-default-locale
+0x1400A9690-0x1400A96B8	invalid random_device value
+0x1400A9D73-0x1400A9E67	@USVWATAUAVAWH
+0x1400A9ED3-0x1400A9FC7	@USVWATAUAVAWH
+0x1400AAB40-0x1400AAB7B	@UVH
+0x1400AAED0-0x1400AAF42	@SUVWATAUAVAWH
+0x1400ABD90-0x1400ABDC4	@SVWATAUAVAWH
+0x1400AC1B0-0x1400AC2DE	@SVWATAUAVAWH
+0x1400AC2E0-0x1400AC456	@SVWATAUAVAWH
+0x1400ADAC0-0x1400ADB77	@SVWAUAVAWH
+0x1400ADB80-0x1400ADC38	@SVWAUAVAWH
+0x1400ADC40-0x1400AE1F0	@SUVWATAVH | @SUVWH | @SUWAVH | ATAUH | Ic_ 
+0x1400AE1F0-0x1400AE784	@SUWAVH | ATAUH
+0x1400AE7C4-0x1400AE8B2	@SUVWATAVH
+0x1400AEFC0-0x1400AF1EE	@SUVWATAVAWH
+0x1400AF1F0-0x1400AF44A	@SUVWAVHcA | @SVWATAUAVAWH | @USVWATAUAVAWH
+0x1400AF460-0x1400AF4B2	@SUVWAVAWH
+0x1400B0355-0x1400B041F	@SUWAVH
+0x1400B3F40-0x1400B3FEA	E+A@I
+0x1400B42C8-0x1400B4378	E+A@I
+0x1400B51B8-0x1400B533F	,X< w | <NuA
+0x1400B5340-0x1400B54C7	,X< w | <NuA
+0x1400B5678-0x1400B5BB0	D8k8 | D8kL | D9k |j
+0x1400B6020-0x1400B65A0	D8c8 | D8cL
+0x1400B661C-0x1400B668F	(null)
+0x1400B6690-0x1400B68E9	,I<%w
+0x1400B68EC-0x1400B6B66	,I<%w
+0x1400B6D00-0x1400B6DB6	HcC H
+0x1400B6DB8-0x1400B6E51	(null)
+0x1400B6E54-0x1400B6EEE	(null)
+0x1400B75E0-0x1400B76F1	@USVWATAVAWH
+0x1400B9A28-0x1400B9B6F	COMSPEC | cmd.exe
+0x1400BA18C-0x1400BA2E7	HcS H
+0x1400BB764-0x1400BBB98	@8i(u:
+0x1400BBF88-0x1400BC165	D8c:u
+0x1400BC3E8-0x1400BC421	__crt_strtox::floating_point_value::as_double | _is_double | minkernel\crts\ucrt\inc\corecrt_internal_strtox.h
+0x1400BC424-0x1400BC45D	!_is_double | __crt_strtox::floating_point_value::as_float | minkernel\crts\ucrt\inc\corecrt_internal_strtox.h
+0x1400BEEF4-0x1400BEFAA	@8{:t
+0x1400BF4F4-0x1400BF68A	@8(u&I
+0x1400BFCE8-0x1400BFFE5	HcE H+
+0x1400BFFF0-0x1400C028B	UUUUUU
+0x1400C0290-0x1400C04AF	UUUUUU
+0x1400C04B0-0x1400C0808	@USVAVH | fmodf
+0x1400C0810-0x1400C08AB	@USVAVH | sqrtf
+0x1400C08D0-0x1400C0996	@USVAVH | acosf
+0x1400C0AF0-0x1400C0E5A	UUUUUU
+0x1400C0E60-0x1400C11AD	UUUUUU
+0x1400C1274-0x1400C18B8	         (((((                  H | @SUVWATAVAWH | @UATAUAVAWH
+0x1400C20BC-0x1400C253D	@USVWATAVAWH
+0x1400C2838-0x1400C2ACD	@USVWATAUAVAWH
+0x1400C2AD0-0x1400C2E36	@UATAUAVAWH | @USVWATAUAVAWH
+0x1400C3A88-0x1400C3C25	D81u`L9r
+0x1400C3D8C-0x1400C3EF7	98t H
+0x1400C4104-0x1400C4168	CorExitProcess | mscoree.dll
+0x1400C6070-0x1400C6222	api-ms- | ext-ms-
+0x1400C6224-0x1400C6280	AppPolicyGetProcessTerminationMethod
+0x1400C6280-0x1400C62DC	AppPolicyGetThreadInitializationType
+0x1400C62DC-0x1400C6326	AreFileApisANSI
+0x1400C63EC-0x1400C6490	EnumSystemLocalesEx
+0x1400C64BC-0x1400C6550	GetLocaleInfoEx
+0x1400C6550-0x1400C65C0	GetUserDefaultLocaleName
+0x1400C65C8-0x1400C662F	IsValidLocaleName
+0x1400C6630-0x1400C66B7	LCIDToLocaleName
+0x1400C66B8-0x1400C67AA	LCMapStringEx
+0x1400C67AC-0x1400C680E	LocaleNameToLCID
+0x1400C6810-0x1400C6860	RoInitialize
+0x1400C6860-0x1400C68A2	RoUninitialize
+0x1400C68A4-0x1400C6901	SystemFunction036
+0x1400C6918-0x1400C6ABF	AreFileApisANSI | EnumSystemLocalesEx | GetDateFormatEx | GetLocaleInfoEx | GetTimeFormatEx | GetUserDefaultLocaleName | IsValidLocaleName | LCIDToLocaleName | LCMapStringEx | LocaleNameToLCID
+0x1400C6AF0-0x1400C6B32	FlsGetValue2
+0x1400C6DB4-0x1400C6EBC	@UATAUAVAWH
+0x1400C73B8-0x1400C7599	e+000
+0x1400C7D18-0x1400C7EC8	8_(u
+0x1400C7EC8-0x1400C8040	E8q(u
+0x1400C811C-0x1400C82D9	fD9c
+0x1400C8380-0x1400C83C7	@SUVWATAVAWH
+0x1400C83C8-0x1400C857D	@SUVWATAVAWH | D8/u
+0x1400C8FB4-0x1400C9447	@89t
+0x1400C9878-0x1400C9995	@USVWATAUAVAWH
+0x1400CB684-0x1400CB8D2	.com | @8:t
+0x1400CBDA0-0x1400CC103	D8:t
+0x1400CC2BC-0x1400CC57D	UTF-16LEUNICODE | UTF-8
+0x1400CC580-0x1400CC882	UTF-16LEUNICODE | UTF-8 | fA9( | fD97t
+0x1400CD35C-0x1400CD5DA	fD9't
+0x1400CD764-0x1400CD87B	@USVWATAVAWH
+0x1400CDD30-0x1400CDDBC	@USVAVH | cosf
+0x1400CDDC0-0x1400CDE4C	@USVAVH
+0x1400CE000-0x1400CE0CB	@USVAVH | acosf
+0x1400CE390-0x1400CE3B0	log10
+0x1400CE3B0-0x1400CE449	@USVAVH
+0x1400CE8C0-0x1400CEA88	@UAVAWH
+0x1400CEF4C-0x1400CEFE2	@UATAUAVAWH
+0x1400CF0F0-0x1400CF60B	@SUVWATAVAWH
+0x1400CF678-0x1400CF95F	@SUVWATAVAWH
+0x1400CF994-0x1400CFCD2	@SUVWATAVAWH
+0x1400D08CC-0x1400D0AC1	@UATAUAVAWH
+0x1400D1720-0x1400D17DF	utf-8 | utf8
+0x1400D18E8-0x1400D1B61	utf8
+0x1400D1B64-0x1400D1C4C	f;0t
+0x1400D25C8-0x1400D26E7	8_0t
+0x1400D26E8-0x1400D28E0	E8q(u
+0x1400D2988-0x1400D2A9B	8_0t | @USVWATAUAVAWH
+0x1400D2A9C-0x1400D2DDB	E8a(u | fD9 t
+0x1400D336C-0x1400D3769	ATAUAVAWH
+0x1400D3AD0-0x1400D3E28	9t$x
+0x1400D4E08-0x1400D6087	1#IND | 1#INF | 1#QNAN | 1#SNAN
+0x1400D6A20-0x1400D6CD7	D8l$pt
+0x1400D815C-0x1400D82FB	D8}?t
+0x1400D8580-0x1400D8B2B	UUUUUU
+0x1400D8B2C-0x1400D8B7E	CONOUT$
+0x1400D8B9C-0x1400D8C5A	CONOUT$
+0x1400D90AC-0x1400D9135	@USVWATAUAVAWH
+0x1400D91D0-0x1400D935E	@8~0t | @USVWATAUAVAWH
+0x1400D96D0-0x1400D971A	LcA<E3
+0x1400D9750-0x1400D97B8	@SUVWH
+0x1400D97C0-0x1400D980B	@SUVWATAUAVAWH

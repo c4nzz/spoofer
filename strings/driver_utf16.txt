@@ -1,0 +1,14 @@
+0x000025F0	\DosDevices\NyxoriaFilter
+0x00002630	\Device\NyxoriaFilter
+0x00002660	\Driver\Nyxoria_%08X
+0x00002690	\??\PhysicalDrive%lu
+0x000026C0	\??\C:\
+0x000026D0	SystemSerialNumber
+0x00002700	\Registry\Machine\HARDWARE\DESCRIPTION\System\BIOS
+0x00002770	BaseBoardSerialNumber
+0x000027A0	ChassisSerialNumber
+0x000027D0	MachineGuid
+0x000027F0	\Registry\Machine\SOFTWARE\Microsoft\Cryptography
+0x00002860	ProductId
+0x00002880	\Registry\Machine\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+0x00002B48	(null)

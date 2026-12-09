@@ -1,0 +1,1070 @@
+0x0002B620	.acf
+0x0002C226	.dat
+0x000DE1F0	00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
+0x000DE4B0	powershell.exe -NoProfile -NonInteractive -WindowStyle Hidden -Command "
+0x000DE610	Get-NetAdapter | Disable-NetAdapter -Confirm:$false
+0x000DE9F8	https://discord.gg/hexrdm
+0x000DEA30	open
+0x000DEA40	HexRdmWnd
+0x000DEA58	HexRDm Spoofer
+0x000DECA0	{%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X}
+0x000DED10	{%08x-%04x-%04x-%02x%02x-%02x%02x%02x%02x%02x%02x}
+0x000DED80	%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X
+0x000DEDF0	%08x-%04x-%04x-%02x%02x-%02x%02x%02x%02x%02x%02x
+0x000DEE58	%05u-%05u-%05u-AA%03u
+0x000DEE88	BCDFGHJKMPQRTVWXY2346789
+0x000DEEC8	MachineGuid
+0x000DEEE0	SOFTWARE\WOW6432Node\Microsoft\Cryptography
+0x000DEF40	SOFTWARE\Microsoft\Windows NT\CurrentVersion
+0x000DEFA0	BuildGUID
+0x000DEFB8	BuildGUIDEx
+0x000DEFD0	InstallDate
+0x000DEFE8	InstallTime
+0x000DF000	DigitalProductId
+0x000DF028	DigitalProductId4
+0x000DF050	\DefaultProductKey
+0x000DF078	\DefaultProductKey2
+0x000DF0A0	ProductId
+0x000DF0B8	OSProductContentId
+0x000DF0E0	\SoftwareProtectionPlatform
+0x000DF118	BackupProductKeyDefault
+0x000DF148	ProductActivationTime
+0x000DF178	\Activation
+0x000DF190	actionlist
+0x000DF1A8	ServiceSessionId
+0x000DF1D0	PreviousHwid
+0x000DF1F0	\ClipSVC\Diagnostics
+0x000DF220	SOFTWARE\Microsoft\SQMClient
+0x000DF260	MachineId
+0x000DF278	WinSqmFirstSessionStartTime
+0x000DF2B0	SusClientIdValidation
+0x000DF2E0	UserId
+0x000DF2F0	SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate
+0x000DF360	SusClientId
+0x000DF378	AccountDomainSid
+0x000DF3A0	PingID
+0x000DF3B0	deviceId
+0x000DF3D0	SOFTWARE\Microsoft\Windows\CurrentVersion\OneSettings\WSD\UpdateAgent\QueryParameters
+0x000DF480	LastEventlogWrittenTime
+0x000DF4B0	SOFTWARE\Microsoft\Windows\CurrentVersion\Diagnostics\DiagTrack\SevilleEventlogManager
+0x000DF560	StartTime
+0x000DF580	SOFTWARE\Microsoft\Windows\CurrentVersion\VFUProvider
+0x000DF5F0	IE Installed Date
+0x000DF620	SOFTWARE\Microsoft\Internet Explorer\Migration
+0x000DF680	HiberbootEnabled
+0x000DF6B0	SYSTEM\CurrentControlSet\Control\Session Manager\Power
+0x000DF720	WppRecorder_TraceGuid
+0x000DF750	SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows\Win32kWPP\Parameters
+0x000DF7E8	kbdclass
+0x000DF800	kbdhid
+0x000DF810	mouhid
+0x000DF820	\Parameters
+0x000DF840	SYSTEM\CurrentControlSet\Services\
+0x000DF890	HARDWARE\DESCRIPTION\System\BIOS
+0x000DF8D8	BaseBoardManufacturer
+0x000DF908	BaseBoardProduct
+0x000DF930	BaseBoardVersion
+0x000DF958	BiosMajorRelease
+0x000DF980	BiosMinorRelease
+0x000DF9A8	BIOSReleaseDate
+0x000DF9C8	BIOSVendor
+0x000DF9E0	BIOSVersion
+0x000DF9F8	ECFirmwareMajorRelease
+0x000DFA28	ECFirmwareMinorRelease
+0x000DFA58	EnclosureType
+0x000DFA78	SystemFamily
+0x000DFA98	SystemManufacturer
+0x000DFAC0	SystemProductName
+0x000DFAE8	SystemSKU
+0x000DFB00	SystemVersion
+0x000DFB20	SYSTEM\HardwareConfig
+0x000DFB50	\ComputerIds
+0x000DFB70	\ProductIds
+0x000DFB88	LastUse
+0x000DFBA0	SystemBiosVersion
+0x000DFBD0	HARDWARE\DESCRIPTION\System\MultifunctionAdapter\0\DiskController\0\DiskPeripheral
+0x000DFC78	%08x-%08x-A
+0x000DFC90	Identifier
+0x000DFCB0	SYSTEM\CurrentControlSet\Enum\SCSI
+0x000DFCF8	\Device Parameters\Partmgr
+0x000DFD30	DiskId
+0x000DFD40	SYSTEM\CurrentControlSet\Control\GraphicsDrivers\Configuration
+0x000DFDC0	SYSTEM\CurrentControlSet\Control\GraphicsDrivers\Connectivity
+0x000DFE40	SetId
+0x000DFE50	SYSTEM\CurrentControlSet\Enum\PCI
+0x000DFE98	\Device Parameters
+0x000DFEC0	VideoID
+0x000DFED0	AOCID
+0x000DFEE0	SYSTEM\CurrentControlSet\Services\TPM\WMI
+0x000DFF38	\TaskStates
+0x000DFF50	\User
+0x000DFF60	EKNonce
+0x000DFF70	\Endorsement
+0x000DFF90	OwnerAuthNew
+0x000DFFB0	\Admin
+0x000DFFC0	EkPub
+0x000DFFD0	\INF\setupapi.dev.log
+0x000E0000	*.pf
+0x000E0010	\Prefetch
+0x000E0028	\Logs\WindowsUpdate
+0x000E0050	\Logs\CBS
+0x000E0068	\Logs\DISM
+0x000E0080	\Logs\DPX
+0x000E0098	\Logs\MeasuredBoot
+0x000E00C0	\Logs\NetSetup
+0x000E00E0	\Logs\waasmedic
+0x000E0100	\Microsoft\Windows\Caches
+0x000E0140	\Microsoft\Windows\ClipSVC\Archive\Apps
+0x000E0190	\Microsoft\Windows\ClipSVC\Archive\KeyHolder
+0x000E01F0	\Microsoft\Windows\WER\ReportArchive
+0x000E0240	\Microsoft\Windows\WER\ReportQueue
+0x000E0288	\Microsoft\Windows\WER\Temp
+0x000E02C0	\D3DSCache
+0x000E02D8	\ConnectedDevicesPlatform
+0x000E0310	\Steam\htmlcache
+0x000E0338	\Microsoft\Feeds
+0x000E0360	\Microsoft\Feeds Cache
+0x000E0390	\Microsoft\Windows\History
+0x000E03C8	\Microsoft\Windows\INetCache
+0x000E0408	\Microsoft\Windows\INetCookies
+0x000E0448	\Microsoft\Windows\WebCache
+0x000E0480	\AppData\LocalLow\Microsoft\CryptnetUrlCache
+0x000E04E0	\Microsoft\Windows\Recent
+0x000E0518	\config\config.vdf
+0x000E0540	\config\DialogConfig.vdf
+0x000E0578	\config\virtualgamepadinfo.txt
+0x000E05B8	DialogConfigOverlay_*.vdf
+0x000E05F0	\config
+0x000E0600	\userdata
+0x000E0618	\config\localconfig.vdf
+0x000E0648	\config\licensecache
+0x000E0678	\config\cloudstorage
+0x000E06A8	\config\librarycache
+0x000E06D8	\querycache
+0x000E06F0	\gamerecordings
+0x000E0710	SOFTWARE\Microsoft\Dfrg\Statistics
+0x000E0760	SYSTEM\CurrentControlSet\Services\bam\State\UserSettings
+0x000E07E0	SYSTEM\ControlSet001\Services\bam\State\UserSettings
+0x000E0850	SYSTEM\CurrentControlSet\Services\RdyBoost\Parameters
+0x000E08C0	_Classes
+0x000E08E0	\Local Settings\Software\Microsoft\Windows\Shell\BagMRU
+0x000E0950	\Local Settings\Software\Microsoft\Windows\Shell\Bags
+0x000E09C0	\Local Settings\Software\Microsoft\Windows\Shell\MuiCache
+0x000E0A40	\Software\Microsoft\IdentityCRL
+0x000E0A80	\Software\Epic Games
+0x000E0AB0	\Software\Valve\Steam\ActiveProcess
+0x000E0AF8	\Software\Valve\Steam\Apps
+0x000E0B30	\Software\Valve\Steam\Users
+0x000E0B68	\Software\Microsoft\OneDrive
+0x000E0BB0	\Software\Microsoft\DevDiv\Installation
+0x000E0C00	\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Compatibility Assistant\Store
+0x000E0CC0	\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedPidlMRU
+0x000E0D60	\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\OpenSavePidlMRU
+0x000E0E00	\Software\Microsoft\Windows\CurrentVersion\Explorer\RecentDocs
+0x000E0E80	\Software\Microsoft\Windows\CurrentVersion\Explorer\FeatureUsage\AppBadgeUpdated
+0x000E0F30	\Software\Microsoft\Windows\Shell\BagMRU
+0x000E0F90	\Software\Microsoft\Windows\Shell\Bags
+0x000E1020	DESKTOP-
+0x000E1038	COMPUTERNAME
+0x000E1058	SeRestorePrivilege
+0x000E1080	SeBackupPrivilege
+0x000E10A8	ComputerName
+0x000E10D0	SYSTEM\CurrentControlSet\Control\ComputerName\ActiveComputerName
+0x000E1160	SYSTEM\CurrentControlSet\Control\ComputerName\ComputerName
+0x000E11D8	Hostname
+0x000E11F0	SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
+0x000E1258	NV Hostname
+0x000E1270	Environment
+0x000E1288	HwProfileGuid
+0x000E12B0	SYSTEM\CurrentControlSet\Control\IDConfigDB\Hardware Profiles\0001
+0x000E1360	SOFTWARE\Microsoft\Cryptography
+0x000E13C8	BaseBoardSerialNumber
+0x000E1410	SystemSerialNumber
+0x000E1540	\\.\PhysicalDrive
+0x000E156E	lAdapter
+0x000E1920	powershell.exe -NoProfile -WindowStyle Hidden -Command "Reset-PhysicalDisk *"
+0x000E19C0	net.exe stop winmgmt /y
+0x000E19F0	net.exe start winmgmt /y
+0x000E1A28	wevtutil.exe cl System
+0x000E1A58	wevtutil.exe cl Application
+0x000E1A90	wevtutil.exe cl Security
+0x000E1AD0	wevtutil.exe cl "Windows PowerShell"
+0x000E1B20	wevtutil.exe cl "Microsoft-Windows-PowerShell/Operational"
+0x000E1BA0	wevtutil.exe cl "Microsoft-Windows-Kernel-PnP/Configuration"
+0x000E1C20	certutil.exe -URLCache * delete
+0x000E1C60	fsutil.exe usn deletejournal /d 
+0x000E1CA8	\Prefetch\
+0x000E1CC0	APPDATA
+0x000E1CD0	\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt
+0x000E1D58	LOCALAPPDATA
+0x000E1D78	\NYX\nyx.log
+0x000E1D98	\NYX\nyx.log.1
+0x000E1DB8	\NYX\crash.flag
+0x000E1DD8	\NYX\game-crash.flag
+0x000E1E10	\AegisSpoofer\spoof_baseline.txt
+0x000E2316	 GET
+0x000E26F0	\\.\PhysicalDrive0
+0x000E2720	ChassisSerialNumber
+0x000E2748	%08X
+0x000E2830	\\.\%c:
+0x000E2840	volume in use - could not open for raw write
+0x000E28A0	read boot sector failed: 
+0x000E28E0	unrecognised filesystem on that volume
+0x000E2940	dry run: would write 
+0x000E2970	 at 0x
+0x000E2990	volume is busy - Windows holds it open; serial unchanged (other vectors still applied)
+0x000E2A40	lock volume failed: 
+0x000E2A70	volume is busy - boot sector write denied; serial unchanged
+0x000E2AE8	write boot sector failed: 
+0x000E2B20	SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}
+0x000E2BC0	%02X%02X%02X%02X%02X%02X
+0x000E2C00	wintun
+0x000E2C10	wireguard
+0x000E2C30	vmware
+0x000E2C40	vbox
+0x000E2C50	kdnic
+0x000E2C60	loopback
+0x000E2C78	PCI\
+0x000E2C88	USB\
+0x000E2C98	Characteristics
+0x000E2CB8	ComponentId
+0x000E2CD8	DeviceInstanceID
+0x000E2D00	mac must be 6 bytes
+0x000E2D28	network class key not readable
+0x000E2D68	%04u
+0x000E2D78	OriginalNetworkAddress
+0x000E2DA8	InstallTimeStamp
+0x000E2DD0	NetworkInterfaceInstallTimestamp
+0x000E2E18	NetworkAddress
+0x000E2E40	no physical adapters found under the network class key
+0x000E2EB0	4262460
+0x000E2F38	{PROFILE}
+0x000E2F50	USERPROFILE
+0x000E2F68	{LOCAL}
+0x000E2F78	{ROAM}
+0x000E2F88	{TEMP}
+0x000E2F98	TEMP
+0x000E2FA8	{PROGRAMDATA}
+0x000E2FC8	ProgramData
+0x000E2FE0	{WINDIR}
+0x000E2FF8	  ->  
+0x000E3008	[DRY] 
+0x000E3018	[OK]  
+0x000E3030	[ERR] 
+0x000E3040	reg_
+0x000E3050	.dat
+0x000E3060	  (journaled)
+0x000E3080	  (no journal)
+0x000E30A8	\rob_run_path.txt
+0x000E30D0	[DRY] temp -> 
+0x000E30F0	Steam cloud cache (
+0x000E3118	LocalLow\Kefir
+0x000E3140	DevToDev database, previous device id
+0x000E3190	{PROFILE}\AppData\LocalLow\Kefir
+0x000E31D8	LocalLow\Unity
+0x000E31F8	Unity player cache and logs
+0x000E3230	{PROFILE}\AppData\LocalLow\Unity
+0x000E3278	LocalLow\Temp
+0x000E3298	Unity temp inside LocalLow
+0x000E32D0	{PROFILE}\AppData\LocalLow\Temp
+0x000E3310	Kefir registry
+0x000E3330	HKCU\Software\Kefir (Unity PlayerPrefs)
+0x000E3380	Software\Kefir
+0x000E33A0	Unity registry
+0x000E33C0	HKCU\Software\Unity (all keys)
+0x000E3400	Software\Unity
+0x000E3420	Unity graphics key
+0x000E3450	HKCU\Software\Unity\UnityGraphicsQuality
+0x000E34B0	Software\Unity\UnityGraphicsQuality
+0x000E34F8	Kefir machine key
+0x000E3520	HKLM\SOFTWARE\Kefir
+0x000E3548	SOFTWARE\Kefir
+0x000E3568	Prefetch
+0x000E3580	%WINDIR%\Prefetch\*.pf launch traces
+0x000E35D0	{WINDIR}\Prefetch
+0x000E35F8	User temp
+0x000E3610	%TEMP% contents
+0x000E3630	Local temp
+0x000E3648	%LOCALAPPDATA%\Temp contents
+0x000E3688	{LOCAL}\Temp
+0x000E36A8	Windows temp
+0x000E36C8	%WINDIR%\Temp contents
+0x000E36F8	{WINDIR}\Temp
+0x000E3718	Sentry roaming
+0x000E3740	%APPDATA%\Sentry installation id
+0x000E3788	{ROAM}\Sentry
+0x000E37A8	Sentry local
+0x000E37C8	%LOCALAPPDATA%\Sentry
+0x000E37F8	{LOCAL}\Sentry
+0x000E3818	EOS storage
+0x000E3830	Epic Online Services device ids
+0x000E3870	{LOCAL}\EpicOnlineServices
+0x000E38A8	EOS alternate
+0x000E38D0	Epic Online Services (spaced path)
+0x000E3918	{LOCAL}\Epic Online Services
+0x000E3958	EAC roaming
+0x000E3970	%APPDATA%\EasyAntiCheat cached modules
+0x000E39C0	{ROAM}\EasyAntiCheat
+0x000E39F0	EAC EOS setup temp
+0x000E3A20	%TEMP%\EasyAntiCheat_EOS_Setup.exe
+0x000E3A70	{TEMP}\EasyAntiCheat_EOS_Setup.exe
+0x000E3AB8	WER report archive
+0x000E3AE0	%PROGRAMDATA%\Microsoft\Windows\WER\ReportArchive
+0x000E3B50	{PROGRAMDATA}\Microsoft\Windows\WER\ReportArchive
+0x000E3BB8	WER report queue
+0x000E3BE0	%PROGRAMDATA%\Microsoft\Windows\WER\ReportQueue
+0x000E3C40	{PROGRAMDATA}\Microsoft\Windows\WER\ReportQueue
+0x000E3CA0	Unity analytics
+0x000E3CC0	%LOCALAPPDATA%\Unity\Analytics
+0x000E3D00	{LOCAL}\Unity\Analytics
+0x000E3D30	Unity persistent
+0x000E3D60	%LOCALAPPDATA%\Unity\UnityAnalytics
+0x000E3DA8	{LOCAL}\Unity\UnityAnalytics
+0x000E3DE8	Unity roaming
+0x000E3E08	%APPDATA%\Unity
+0x000E3E28	{ROAM}\Unity
+0x000E3E48	Unity program data
+0x000E3E70	%PROGRAMDATA%\Unity
+0x000E3E98	{PROGRAMDATA}\Unity
+0x000E3EC0	Unity cache
+0x000E3ED8	%LOCALAPPDATA%\Unity\cache
+0x000E3F10	{LOCAL}\Unity\cache
+0x000E3F38	Kefir local
+0x000E3F50	%LOCALAPPDATA%\Kefir leftovers
+0x000E3F90	{LOCAL}\Kefir
+0x000E3FB0	Kefir roaming
+0x000E3FD0	%APPDATA%\Kefir leftovers
+0x000E4008	{ROAM}\Kefir
+0x000E4028	Crash dumps
+0x000E4040	%LOCALAPPDATA%\CrashDumps
+0x000E4078	{LOCAL}\CrashDumps
+0x000E40A0	Steam cloud cache
+0x000E40D0	userdata\<id>\4262460 per account
+0x000E4128	Software\Valve\Steam
+0x000E4158	SteamPath
+0x000E4170	SOFTWARE\WOW6432Node\Valve\Steam
+0x000E41B8	InstallPath
+0x000E41D0	C:\Program Files (x86)\Steam
+0x000E4210	C:\Program Files\Steam
+0x000E4240	D:\Steam
+0x000E4258	D:\SteamLibrary
+0x000E4278	E:\Steam
+0x000E4290	E:\SteamLibrary
+0x000E42B0	\steamapps\libraryfolders.vdf
+0x000E42F0	\config\libraryfolders.vdf
+0x000E4328	\steamapps\common\Rob Run
+0x000E4360	.acf
+0x000E4370	\steamapps\appmanifest_
+0x000E43A0	installdir
+0x000E43B8	\steamapps\common\
+0x000E43E0	NyxoriaFilter
+0x000E69F0	\DosDevices\NyxoriaFilter
+0x000E6A30	\Device\NyxoriaFilter
+0x000E6A60	\Driver\Nyxoria_%08X
+0x000E6A90	\??\PhysicalDrive%lu
+0x000E6AC0	\??\C:\
+0x000E6AD0	SystemSerialNumber
+0x000E6B00	\Registry\Machine\HARDWARE\DESCRIPTION\System\BIOS
+0x000E6B70	BaseBoardSerialNumber
+0x000E6BA0	ChassisSerialNumber
+0x000E6BD0	MachineGuid
+0x000E6BF0	\Registry\Machine\SOFTWARE\Microsoft\Cryptography
+0x000E6C60	ProductId
+0x000E6C80	\Registry\Machine\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+0x000E6F48	(null)
+0x000E8588	\\.\NyxoriaFilter
+0x000E85B8	powershell.exe
+0x000E85D8	\FavSpoofer
+0x000E85F0	\journal
+0x000E8608	registry key not readable
+0x000E8640	journal write failed
+0x000E8670	SOFTWARE\Microsoft\Cryptography
+0x000E86B0	SOFTWARE\Microsoft\Windows NT\CurrentVersion
+0x000E8710	SOFTWARE\Microsoft\SQMClient
+0x000E8750	winid.dat
+0x000E8768	%llu
+0x000E8780	original identity could not be journaled
+0x000E87E0	-NoProfile -Command "Get-CimInstance Win32_OperatingSystem | Out-Null"
+0x000E8870	one or more identity values were rejected
+0x000E88D0	Micro-Star International Co., Ltd.
+0x000E8920	MAG B660M MORTAR WIFI DDR4 (MS-7D42)
+0x000E8970	American Megatrends International, LLC.
+0x000E89C0	B660
+0x000E89D0	1.40
+0x000E89E0	Gigabyte Technology Co., Ltd.
+0x000E8A20	B550M DS3H
+0x000E8A38	B550
+0x000E8A50	ASRock
+0x000E8A60	B450M Steel Legend
+0x000E8A88	American Megatrends Inc.
+0x000E8AC0	B450
+0x000E8AD0	P4.30
+0x000E8AE0	ASUSTeK COMPUTER INC.
+0x000E8B10	TUF GAMING B560M-PLUS
+0x000E8B40	B560
+0x000E8B50	1203
+0x000E8B60	Z690 UD AX DDR4
+0x000E8B80	Z690
+0x000E8BA0	HARDWARE\DESCRIPTION\System\BIOS
+0x000E8BF0	SYSTEM\CurrentControlSet\Control\SystemInformation
+0x000E8C58	wmi_bios.dat
+0x000E8C78	wmi_info.dat
+0x000E8DC8	%s/%02u/%u
+0x000E8DE0	unseeded
+0x000E8E00	BIOS key could not be journaled; 
+0x000E8E50	Default string
+0x000E8E70	ChassisAssetTag
+0x000E8E90	SystemInformation could not be journaled; 
+0x000E8EE8	hwid-main
+0x000E8F00	hwid-set-%d
+0x000E8F18	ComputerHardwareId
+0x000E8F40	ComputerHardwareIds
+0x000E8F68	 hardware GUIDs
+0x000E8F90	BIOS strings + SystemInformation + 
+0x000E8FD8	 values written
+0x000E9000	SYSTEM\CurrentControlSet\Services\TPM
+0x000E9050	SYSTEM\CurrentControlSet\Services\TPM\WMI
+0x000E90B0	SYSTEM\CurrentControlSet\Services\TPM\PlatformQuoteKeys
+0x000E9120	SYSTEM\CurrentControlSet\Services\TPM\WMI\Endorsement
+0x000E9190	SYSTEM\CurrentControlSet\Services\TPM\KeyAttestationKeys
+0x000E9210	SYSTEM\CurrentControlSet\Services\TPM\ClearInfo
+0x000E9270	SYSTEM\CurrentControlSet\Services\TPM\ProvisionInfo
+0x000E92D8	tpm_quote.dat
+0x000E92F8	tpm_ek.dat
+0x000E9310	tpm_aik.dat
+0x000E9328	tpm_clear.dat
+0x000E9350	EAC handle already absent from NVRAM
+0x000E93A0	TBS refused the command - TPM busy, close the game and retry
+0x000E9420	EAC persistent key 0x810EAC00 evicted - re-provisions on next launch
+0x000E94B0	EAC key eviction returned TPM rc 0x%03X
+0x000E9510	no TPM driver key on this machine - nothing to clear
+0x000E9580	SYSTEM\CurrentControlSet\Services\EasyAntiCheat_EOS\Attestation
+0x000E9600	WindowsAIKHash
+0x000E9620	TaskManufacturerId
+0x000E9648	%u.%u.0.0
+0x000E9660	FirmwareVersionAtLastProvision
+0x000E96A0	TaskFirmwareVersion
+0x000E96C8	TotalTPMProvisioningCount
+0x000E9700	LastTPMProvisionedBootId
+0x000E9740	 keys, original material not journaled - Restore will be partial
+0x000E97C8	cleared 
+0x000E97E0	already clear - quote key, EK store, AIK keys all absent
+0x000E9860	quote key, EK store, AIK keys cleared, AIK hash regenerated
+0x000E98E0	12th Gen Intel(R) Core(TM) i5-12400F
+0x000E9930	12th Gen Intel(R) Core(TM) i5-12600K
+0x000E9980	12th Gen Intel(R) Core(TM) i7-12700K
+0x000E99D0	13th Gen Intel(R) Core(TM) i5-13400F
+0x000E9A20	13th Gen Intel(R) Core(TM) i7-13700K
+0x000E9A70	HARDWARE\DESCRIPTION\System\CentralProcessor\0
+0x000E9AD0	SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}
+0x000E9B70	SYSTEM\CurrentControlSet\Control\Video
+0x000E9BC0	SYSTEM\CurrentControlSet\Control\ComputerName\ComputerName
+0x000E9C40	SYSTEM\CurrentControlSet\Control\ComputerName\ActiveComputerName
+0x000E9CD0	SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
+0x000E9D40	SOFTWARE\Microsoft\Windows NT\CurrentVersion
+0x000E9DA0	SOFTWARE\WOW6432Node\EasyAntiCheat_EOS
+0x000E9DF0	surf_vals.dat
+0x000E9E60	ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789
+0x000E9EB0	ProductsInstalled
+0x000E9ED8	ErrRpt_LastProductId
+0x000E9F08	ErrRpt_LastInitProductId
+0x000E9F40	ErrRpt_LastInitSandboxId
+0x000E9F78	ErrRpt_LastInitDeploymentId
+0x000E9FB0	ErrRpt_LastInitBuildId
+0x000E9FE0	ErrRpt_LastInitTime
+0x000EA008	ErrRpt_LastUnloadDuration
+0x000EA040	ErrRpt_LastInitInfo1
+0x000EA070	ErrRpt_LastInitInfo2
+0x000EA0A0	ErrRpt_GameState
+0x000EA0C8	ErrRpt_ServiceState
+0x000EA0F0	ErrRpt_GameCrashPID
+0x000EA118	ErrRpt_GameCrashProductId
+0x000EA150	ErrRpt_GameCrashCreateTime
+0x000EA188	ErrRpt_GameCrashExitTime
+0x000EA1C0	ErrRpt_GameCrashExitStatus
+0x000EA1F8	ErrRpt_GameCrashInfo01
+0x000EA228	ErrRpt_GameCrashInfo02
+0x000EA258	ErrRpt_GameCrashInfo03
+0x000EA288	ErrRpt_GameCrashInfo04
+0x000EA2B8	ErrRpt_GameCrashInfo05
+0x000EA2E8	ErrRpt_GameCrashInfo06
+0x000EA318	ErrRpt_GameCrashInfo07
+0x000EA348	ErrRpt_GameCrashInfo08
+0x000EA378	ErrRpt_GameCrashInfo09
+0x000EA3A8	ErrRpt_GameCrashInfo10
+0x000EA3D8	ErrRpt_GameCrashInfo11
+0x000EA408	ErrRpt_GameCrashInfo12
+0x000EA438	ErrRpt_GameCrashInfo13
+0x000EA468	ErrRpt_GameCrashInfo14
+0x000EA498	ProcessorNameString
+0x000EA4C0	~MHz
+0x000EA4D0	build-guid
+0x000EA4F0	SOFTWARE\EasyAntiCheat_EOS
+0x000EA530	surface originals could not be journaled; 
+0x000EA588	 + BuildGUID
+0x000EA5A8	CPU strings + machine name 
+0x000EA5E0	\AppData\LocalLow\Kefir\Rob Run
+0x000EA638	\.installation
+0x000EA658	\.sentry-native
+0x000EA680	\installation_id
+0x000EA6A8	\settings.dat
+0x000EA6C8	\Sentry
+0x000EA6D8	sentry-global
+0x000EA6F8	sentry-game
+0x000EA710	sentry-settings
+0x000EA730	sentry-run
+0x000EA750	no Sentry storage to seed - the game is not installed yet
+0x000EA7D0	 files, game id 
+0x000EA7F8	installation id seeded - 
+0x000EA830	{XXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX}
+0x000EA880	0123456789ABCDEF
+0x000EA8A8	0123456789abcdef
+0x000EA8D0	XXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+0x000EA950	Software\Blizzard Entertainment
+0x000EA990	Software\Hex-Rays\IDA\History
+0x000EA9D0	Software\Hex-Rays\IDA\History64
+0x000EAA10	Software\Microsoft\OneDrive\Accounts
+0x000EAA60	LastEnum
+0x000EAA80	Software\Microsoft\Windows\CurrentVersion\Explorer\BitBucket
+0x000EAB00	Software\Microsoft\Windows\CurrentVersion\Explorer\BitBucket\Volume
+0x000EAB90	Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2
+0x000EAC10	Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist
+0x000EAC90	SOFTWARE\Microsoft\Windows NT\CurrentVersion\NetworkCards\%i
+0x000EAD10	ServiceName
+0x000EAD28	UserModeDriverGUID
+0x000EAD50	SYSTEM\ControlSet001\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000
+0x000EADF0	MatchingDeviceId
+0x000EAE18	HardwareInformation.BiosString
+0x000EAE58	DriverVersion
+0x000EAE80	SYSTEM\ControlSet001\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\%04i
+0x000EAF20	SYSTEM\ControlSet001\Control\IDConfigDB\Hardware Profiles\%04i
+0x000EAFA0	SYSTEM\ControlSet001\Control\ProductOptions
+0x000EB000	SYSTEM\ControlSet001\Control\SystemInformation
+0x000EB060	SYSTEM\ControlSet001\Control\Video
+0x000EB0A8	EDID
+0x000EB0C0	SYSTEM\ControlSet001\Enum\DISPLAY
+0x000EB110	SYSTEM\ControlSet001\Services\monitor\Enum
+0x000EB168	AcpiData
+0x000EB180	SYSTEM\ControlSet001\Services\mssmbios
+0x000EB1D0	BiosData
+0x000EB1E8	RegistersData
+0x000EB208	SMBiosData
+0x000EB220	Dhcpv6DUID
+0x000EB240	SYSTEM\ControlSet001\Services\Tcpip6\Parameters
+0x000EB2A0	SYSTEM\ControlSet001\Services\TPM\WMI
+0x000EB2F0	SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000
+0x000EB3A0	SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\%04i
+0x000EB448	SYSTEM\MountedDevices
+0x000EB478	Blizzard Entertainment
+0x000EB4A8	IDA\History
+0x000EB4C0	BitBucket\Volume
+0x000EB4E8	Explorer\MountPoints2
+0x000EB518	Explorer\UserAssist
+0x000EB540	\Software\Blizzard Entertainment
+0x000EB588	\Software\Hex-Rays\IDA\History
+0x000EB5D0	\Software\Hex-Rays\IDA\History64
+0x000EB620	\Software\Microsoft\Windows\CurrentVersion\Explorer\BitBucket\Volume
+0x000EB6B0	\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2
+0x000EB740	\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist
+0x000EB9A8	ALPC Port
+0x000EB9C0	RPC Control
+0x000EBA00	ProcessIdentifier
+0x000EBA30	SOFTWARE\Microsoft\Wbem\Transports\Decoupled\Server
+0x000F6B58	\\.\ATSZIO
+0x000F6C30	ImagePath
+0x000F6C50	\Registry\Machine\System\CurrentControlSet\Services\
+0x000F6CC0	SYSTEM\ControlSet001\Services\
+0x000F6D00	SYSTEM\ControlSet002\Services\
+0x000F6D40	SYSTEM\CurrentControlSet\Enum\Root\LEGACY_
+0x000F6DA0	SYSTEM\ControlSet001\Enum\Root\LEGACY_
+0x000F6DF0	SYSTEM\ControlSet002\Enum\Root\LEGACY_
+0x000F6EA0	55555555
+0x000FAB37	#'+/37;?CGKOSW[_cgkosw{
+0x000FC8BB	5by Trista
+0x000FC9A1	!"#$%&'()*+,-./0123456789:;<=>?@A
+0x000FC9E8	DEFGHIJKLMNOPQRSTUVWXYZ[\]^_`
+0x000FCAE6	jikmln
+0x000FCAF4	oqprsutvw
+0x000FCB08	xzy{}|
+0x000FCE13	')O2
+0x000FCE3C	4:#*BA
+0x000FCE96	EEW6
+0x001002C0	Font
+0x001002CB	rge 
+0x0010037C	 !"#$%&'()*+
+0x001003A1	23456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]
+0x0010047B	jikmln
+0x00100489	oqprsutvw
+0x0010049D	xzy{}|
+0x001042E0	!x-sys-default-locale
+0x00105318	w+bx
+0x00106530	(null)
+0x00106F30	minkernel\crts\ucrt\inc\corecrt_internal_strtox.h
+0x00106FA0	__crt_strtox::floating_point_value::as_double
+0x00107000	_is_double
+0x00107020	__crt_strtox::floating_point_value::as_float
+0x00107080	!_is_double
+0x00108160	LC_ALL
+0x00108170	LC_COLLATE
+0x00108188	LC_CTYPE
+0x001081A0	LC_MONETARY
+0x001081B8	LC_NUMERIC
+0x001081D0	LC_TIME
+0x00108310	         (((((                  H
+0x00108812	         (((((                  H
+0x00108910	      (                          
+0x00108CB8	mscoree.dll
+0x00108EF0	api-ms-win-core-datetime-l1-1-1
+0x00108F30	api-ms-win-core-fibers-l1-1-2
+0x00108F70	api-ms-win-core-file-l1-2-4
+0x00108FA8	api-ms-win-core-file-l1-2-2
+0x00108FE0	api-ms-win-core-file-l2-1-4
+0x00109020	api-ms-win-core-localization-l1-2-1
+0x00109070	api-ms-win-core-localization-obsolete-l1-2-0
+0x001090D0	api-ms-win-core-processthreads-l1-1-2
+0x00109120	api-ms-win-core-string-l1-1-0
+0x00109160	api-ms-win-core-synch-l1-2-0
+0x001091A0	api-ms-win-core-sysinfo-l1-2-1
+0x001091E0	api-ms-win-core-winrt-l1-1-0
+0x00109220	api-ms-win-core-xstate-l2-1-0
+0x00109260	api-ms-win-rtcore-ntuser-window-l1-1-0
+0x001092B0	api-ms-win-security-systemfunctions-l1-1-0
+0x00109310	ext-ms-win-ntuser-dialogbox-l1-1-0
+0x00109360	ext-ms-win-ntuser-windowstation-l1-1-0
+0x001093B0	advapi32
+0x001093C8	kernel32
+0x001093E0	kernelbase
+0x001093F8	ntdll
+0x00109410	api-ms-win-appmodel-runtime-l1-1-2
+0x00109458	user32
+0x00109468	api-ms-
+0x00109478	ext-ms-
+0x00109AD0	Sunday
+0x00109AE0	Monday
+0x00109AF0	Tuesday
+0x00109B00	Wednesday
+0x00109B18	Thursday
+0x00109B30	Friday
+0x00109B40	Saturday
+0x00109BB8	January
+0x00109BC8	February
+0x00109BE0	March
+0x00109BF0	April
+0x00109C00	June
+0x00109C10	July
+0x00109C20	August
+0x00109C30	September
+0x00109C48	October
+0x00109C58	November
+0x00109C70	December
+0x00109C98	MM/dd/yy
+0x00109CB0	dddd, MMMM dd, yyyy
+0x00109CD8	HH:mm:ss
+0x00109CF0	en-US
+0x00109E76	Eccs
+0x00109E80	UTF-8
+0x00109E90	UTF-16LEUNICODE
+0x0010C270	ja-JP
+0x0010C280	zh-CN
+0x0010C290	ko-KR
+0x0010C2A0	zh-TW
+0x0010C848	american
+0x0010C860	american english
+0x0010C888	american-english
+0x0010C8B0	australian
+0x0010C8C8	belgian
+0x0010C8D8	canadian
+0x0010C900	chinese
+0x0010C910	chinese-hongkong
+0x0010C938	chinese-simplified
+0x0010C960	chinese-singapore
+0x0010C988	chinese-traditional
+0x0010C9B0	dutch-belgian
+0x0010C9D0	english-american
+0x0010C9F8	english-aus
+0x0010CA10	english-belize
+0x0010CA30	english-can
+0x0010CA48	english-caribbean
+0x0010CA70	english-ire
+0x0010CA88	english-jamaica
+0x0010CAA8	english-nz
+0x0010CAC0	english-south africa
+0x0010CAF0	english-trinidad y tobago
+0x0010CB28	english-uk
+0x0010CB40	english-us
+0x0010CB58	english-usa
+0x0010CB70	french-belgian
+0x0010CB90	french-canadian
+0x0010CBB0	french-luxembourg
+0x0010CBD8	french-swiss
+0x0010CBF8	german-austrian
+0x0010CC18	german-lichtenstein
+0x0010CC40	german-luxembourg
+0x0010CC68	german-swiss
+0x0010CC88	irish-english
+0x0010CCA8	italian-swiss
+0x0010CCC8	norwegian
+0x0010CCE0	norwegian-bokmal
+0x0010CD08	norwegian-nynorsk
+0x0010CD30	portuguese-brazilian
+0x0010CD60	spanish-argentina
+0x0010CD88	spanish-bolivia
+0x0010CDA8	spanish-chile
+0x0010CDC8	spanish-colombia
+0x0010CDF0	spanish-costa rica
+0x0010CE18	spanish-dominican republic
+0x0010CE50	spanish-ecuador
+0x0010CE70	spanish-el salvador
+0x0010CE98	spanish-guatemala
+0x0010CEC0	spanish-honduras
+0x0010CEE8	spanish-mexican
+0x0010CF08	spanish-modern
+0x0010CF28	spanish-nicaragua
+0x0010CF50	spanish-panama
+0x0010CF70	spanish-paraguay
+0x0010CF98	spanish-peru
+0x0010CFB8	spanish-puerto rico
+0x0010CFE0	spanish-uruguay
+0x0010D000	spanish-venezuela
+0x0010D028	swedish-finland
+0x0010D048	swiss
+0x0010D070	america
+0x0010D080	britain
+0x0010D090	china
+0x0010D0A0	czech
+0x0010D0B0	england
+0x0010D0C0	great britain
+0x0010D0E0	holland
+0x0010D0F0	hong-kong
+0x0010D108	new-zealand
+0x0010D128	pr china
+0x0010D140	pr-china
+0x0010D158	puerto-rico
+0x0010D170	slovak
+0x0010D180	south africa
+0x0010D1A0	south korea
+0x0010D1B8	south-africa
+0x0010D1D8	south-korea
+0x0010D1F0	trinidad & tobago
+0x0010D218	united-kingdom
+0x0010D238	united-states
+0x0010D258	utf8
+0x0010D270	utf-8
+0x0010E128	zh-CHS
+0x0010E320	ar-SA
+0x0010E330	bg-BG
+0x0010E340	ca-ES
+0x0010E350	cs-CZ
+0x0010E360	da-DK
+0x0010E370	de-DE
+0x0010E380	el-GR
+0x0010E390	fi-FI
+0x0010E3A0	fr-FR
+0x0010E3B0	he-IL
+0x0010E3C0	hu-HU
+0x0010E3D0	is-IS
+0x0010E3E0	it-IT
+0x0010E3F0	nl-NL
+0x0010E400	nb-NO
+0x0010E410	pl-PL
+0x0010E420	pt-BR
+0x0010E430	ro-RO
+0x0010E440	ru-RU
+0x0010E450	hr-HR
+0x0010E460	sk-SK
+0x0010E470	sq-AL
+0x0010E480	sv-SE
+0x0010E490	th-TH
+0x0010E4A0	tr-TR
+0x0010E4B0	ur-PK
+0x0010E4C0	id-ID
+0x0010E4D0	uk-UA
+0x0010E4E0	be-BY
+0x0010E4F0	sl-SI
+0x0010E500	et-EE
+0x0010E510	lv-LV
+0x0010E520	lt-LT
+0x0010E530	fa-IR
+0x0010E540	vi-VN
+0x0010E550	hy-AM
+0x0010E560	az-AZ-Latn
+0x0010E578	eu-ES
+0x0010E588	mk-MK
+0x0010E598	tn-ZA
+0x0010E5A8	xh-ZA
+0x0010E5B8	zu-ZA
+0x0010E5C8	af-ZA
+0x0010E5D8	ka-GE
+0x0010E5E8	fo-FO
+0x0010E5F8	hi-IN
+0x0010E608	mt-MT
+0x0010E618	se-NO
+0x0010E628	ms-MY
+0x0010E638	kk-KZ
+0x0010E648	ky-KG
+0x0010E658	sw-KE
+0x0010E668	uz-UZ-Latn
+0x0010E680	tt-RU
+0x0010E690	bn-IN
+0x0010E6A0	pa-IN
+0x0010E6B0	gu-IN
+0x0010E6C0	ta-IN
+0x0010E6D0	te-IN
+0x0010E6E0	kn-IN
+0x0010E6F0	ml-IN
+0x0010E700	mr-IN
+0x0010E710	sa-IN
+0x0010E720	mn-MN
+0x0010E730	cy-GB
+0x0010E740	gl-ES
+0x0010E750	kok-IN
+0x0010E760	syr-SY
+0x0010E770	div-MV
+0x0010E780	quz-BO
+0x0010E790	ns-ZA
+0x0010E7A0	mi-NZ
+0x0010E7B0	ar-IQ
+0x0010E7C0	de-CH
+0x0010E7D0	en-GB
+0x0010E7E0	es-MX
+0x0010E7F0	fr-BE
+0x0010E800	it-CH
+0x0010E810	nl-BE
+0x0010E820	nn-NO
+0x0010E830	pt-PT
+0x0010E840	sr-SP-Latn
+0x0010E858	sv-FI
+0x0010E868	az-AZ-Cyrl
+0x0010E880	se-SE
+0x0010E890	ms-BN
+0x0010E8A0	uz-UZ-Cyrl
+0x0010E8B8	quz-EC
+0x0010E8C8	ar-EG
+0x0010E8D8	zh-HK
+0x0010E8E8	de-AT
+0x0010E8F8	en-AU
+0x0010E908	es-ES
+0x0010E918	fr-CA
+0x0010E928	sr-SP-Cyrl
+0x0010E940	se-FI
+0x0010E950	quz-PE
+0x0010E960	ar-LY
+0x0010E970	zh-SG
+0x0010E980	de-LU
+0x0010E990	en-CA
+0x0010E9A0	es-GT
+0x0010E9B0	fr-CH
+0x0010E9C0	hr-BA
+0x0010E9D0	smj-NO
+0x0010E9E0	ar-DZ
+0x0010E9F0	zh-MO
+0x0010EA00	de-LI
+0x0010EA10	en-NZ
+0x0010EA20	es-CR
+0x0010EA30	fr-LU
+0x0010EA40	bs-BA-Latn
+0x0010EA58	smj-SE
+0x0010EA68	ar-MA
+0x0010EA78	en-IE
+0x0010EA88	es-PA
+0x0010EA98	fr-MC
+0x0010EAA8	sr-BA-Latn
+0x0010EAC0	sma-NO
+0x0010EAD0	ar-TN
+0x0010EAE0	en-ZA
+0x0010EAF0	es-DO
+0x0010EB00	sr-BA-Cyrl
+0x0010EB18	sma-SE
+0x0010EB28	ar-OM
+0x0010EB38	en-JM
+0x0010EB48	es-VE
+0x0010EB58	sms-FI
+0x0010EB68	ar-YE
+0x0010EB78	en-CB
+0x0010EB88	es-CO
+0x0010EB98	smn-FI
+0x0010EBA8	ar-SY
+0x0010EBB8	en-BZ
+0x0010EBC8	es-PE
+0x0010EBD8	ar-JO
+0x0010EBE8	en-TT
+0x0010EBF8	es-AR
+0x0010EC08	ar-LB
+0x0010EC18	en-ZW
+0x0010EC28	es-EC
+0x0010EC38	ar-KW
+0x0010EC48	en-PH
+0x0010EC58	es-CL
+0x0010EC68	ar-AE
+0x0010EC78	es-UY
+0x0010EC88	ar-BH
+0x0010EC98	es-PY
+0x0010ECA8	ar-QA
+0x0010ECB8	es-BO
+0x0010ECC8	es-SV
+0x0010ECD8	es-HN
+0x0010ECE8	es-NI
+0x0010ECF8	es-PR
+0x0010ED08	zh-CHT
+0x0010FB60	af-za
+0x0010FB70	ar-ae
+0x0010FB80	ar-bh
+0x0010FB90	ar-dz
+0x0010FBA0	ar-eg
+0x0010FBB0	ar-iq
+0x0010FBC0	ar-jo
+0x0010FBD0	ar-kw
+0x0010FBE0	ar-lb
+0x0010FBF0	ar-ly
+0x0010FC00	ar-ma
+0x0010FC10	ar-om
+0x0010FC20	ar-qa
+0x0010FC30	ar-sa
+0x0010FC40	ar-sy
+0x0010FC50	ar-tn
+0x0010FC60	ar-ye
+0x0010FC70	az-az-cyrl
+0x0010FC88	az-az-latn
+0x0010FCA0	be-by
+0x0010FCB0	bg-bg
+0x0010FCC0	bn-in
+0x0010FCD0	bs-ba-latn
+0x0010FCE8	ca-es
+0x0010FCF8	cs-cz
+0x0010FD08	cy-gb
+0x0010FD18	da-dk
+0x0010FD28	de-at
+0x0010FD38	de-ch
+0x0010FD48	de-de
+0x0010FD58	de-li
+0x0010FD68	de-lu
+0x0010FD78	div-mv
+0x0010FD88	el-gr
+0x0010FD98	en-au
+0x0010FDA8	en-bz
+0x0010FDB8	en-ca
+0x0010FDC8	en-cb
+0x0010FDD8	en-gb
+0x0010FDE8	en-ie
+0x0010FDF8	en-jm
+0x0010FE08	en-nz
+0x0010FE18	en-ph
+0x0010FE28	en-tt
+0x0010FE38	en-us
+0x0010FE48	en-za
+0x0010FE58	en-zw
+0x0010FE68	es-ar
+0x0010FE78	es-bo
+0x0010FE88	es-cl
+0x0010FE98	es-co
+0x0010FEA8	es-cr
+0x0010FEB8	es-do
+0x0010FEC8	es-ec
+0x0010FED8	es-es
+0x0010FEE8	es-gt
+0x0010FEF8	es-hn
+0x0010FF08	es-mx
+0x0010FF18	es-ni
+0x0010FF28	es-pa
+0x0010FF38	es-pe
+0x0010FF48	es-pr
+0x0010FF58	es-py
+0x0010FF68	es-sv
+0x0010FF78	es-uy
+0x0010FF88	es-ve
+0x0010FF98	et-ee
+0x0010FFA8	eu-es
+0x0010FFB8	fa-ir
+0x0010FFC8	fi-fi
+0x0010FFD8	fo-fo
+0x0010FFE8	fr-be
+0x0010FFF8	fr-ca
+0x00110008	fr-ch
+0x00110018	fr-fr
+0x00110028	fr-lu
+0x00110038	fr-mc
+0x00110048	gl-es
+0x00110058	gu-in
+0x00110068	he-il
+0x00110078	hi-in
+0x00110088	hr-ba
+0x00110098	hr-hr
+0x001100A8	hu-hu
+0x001100B8	hy-am
+0x001100C8	id-id
+0x001100D8	is-is
+0x001100E8	it-ch
+0x001100F8	it-it
+0x00110108	ja-jp
+0x00110118	ka-ge
+0x00110128	kk-kz
+0x00110138	kn-in
+0x00110148	kok-in
+0x00110158	ko-kr
+0x00110168	ky-kg
+0x00110178	lt-lt
+0x00110188	lv-lv
+0x00110198	mi-nz
+0x001101A8	mk-mk
+0x001101B8	ml-in
+0x001101C8	mn-mn
+0x001101D8	mr-in
+0x001101E8	ms-bn
+0x001101F8	ms-my
+0x00110208	mt-mt
+0x00110218	nb-no
+0x00110228	nl-be
+0x00110238	nl-nl
+0x00110248	nn-no
+0x00110258	ns-za
+0x00110268	pa-in
+0x00110278	pl-pl
+0x00110288	pt-br
+0x00110298	pt-pt
+0x001102A8	quz-bo
+0x001102B8	quz-ec
+0x001102C8	quz-pe
+0x001102D8	ro-ro
+0x001102E8	ru-ru
+0x001102F8	sa-in
+0x00110308	se-fi
+0x00110318	se-no
+0x00110328	se-se
+0x00110338	sk-sk
+0x00110348	sl-si
+0x00110358	sma-no
+0x00110368	sma-se
+0x00110378	smj-no
+0x00110388	smj-se
+0x00110398	smn-fi
+0x001103A8	sms-fi
+0x001103B8	sq-al
+0x001103C8	sr-ba-cyrl
+0x001103E0	sr-ba-latn
+0x001103F8	sr-sp-cyrl
+0x00110410	sr-sp-latn
+0x00110428	sv-fi
+0x00110438	sv-se
+0x00110448	sw-ke
+0x00110458	syr-sy
+0x00110468	ta-in
+0x00110478	te-in
+0x00110488	th-th
+0x00110498	tn-za
+0x001104A8	tr-tr
+0x001104B8	tt-ru
+0x001104C8	uk-ua
+0x001104D8	ur-pk
+0x001104E8	uz-uz-cyrl
+0x00110500	uz-uz-latn
+0x00110518	vi-vn
+0x00110528	xh-za
+0x00110538	zh-chs
+0x00110548	zh-cht
+0x00110558	zh-cn
+0x00110568	zh-hk
+0x00110578	zh-mo
+0x00110588	zh-sg
+0x00110598	zh-tw
+0x001105A8	zu-za
+0x001108A0	CONOUT$

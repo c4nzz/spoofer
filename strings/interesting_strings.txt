@@ -1,0 +1,664 @@
+
+########## registry ##########
+0x000DEC78	system
+0x000E13F8	Reg SystemSerial
+0x000E1490	SMBIOS System Serial
+0x000E14F8	SMBIOS System UUID
+0x000E1888	Failed writing hardware identity registry keys.
+0x000EB950	NtQuerySystemInformation
+0x000F6A10	%%%%%%%%%%%%%%%%HHHHHHHHHHHHHHHHTTTTTTTTTTTTTTTTSYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters
+0x000F6AA0	Software\HexRDm
+0x000F6AB0	Software\VeoxDMA
+0x000F6AC8	SYSTEM\ZxrgvC
+0x000F6B10	HARDWARE\RESOURCEMAP\System Resources\Physical Memory
+0x000F8EE8	read FAQ "About ID Stack System"
+0x00104810	read only file system
+0x00104888	too many files open in system
+0x001094C0	EnumSystemLocalesEx
+0x00109668	SystemFunction036
+0x001238D4	GetSystemMetrics
+0x00123EA8	NtQuerySystemInformation
+0x00124116	GetSystemDirectoryA
+0x0012415A	GetSystemFirmwareTable
+0x00124254	GetSystemTimeAsFileTime
+0x0012432E	GetPhysicallyInstalledSystemMemory
+0x001248EA	EnumSystemLocalesW
+0x0013A720	.?AVsystem_error@std@@
+0x0013A748	.?AV_System_error@std@@
+0x0013A7C8	.?AV<lambda_7>@?1??spoof_registry@@YAXXZ@
+0x0013A808	.?AV<lambda_6>@?1??spoof_registry@@YAXXZ@
+0x0013A848	.?AV<lambda_5>@?1??spoof_registry@@YAXXZ@
+0x0013A888	.?AV<lambda_4>@?1??spoof_registry@@YAXXZ@
+0x0013A8C8	.?AV<lambda_3>@?1??spoof_registry@@YAXXZ@
+0x0013A908	.?AV<lambda_2>@?1??spoof_registry@@YAXXZ@
+0x0013A948	.?AV<lambda_1>@?1??spoof_registry@@YAXXZ@
+0x0013AC00	.?AV_System_error_category@std@@
+0x0013AC70	.?AV?$_Ref_count_obj2@U_Dir_enum_impl@filesystem@std@@@std@@
+0x0013B080	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+0x0013B0E0	.?AV?$_Func_impl_no_alloc@V<lambda_2>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+0x0013B140	.?AV?$_Func_impl_no_alloc@V<lambda_3>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+0x0013B1A0	.?AV?$_Func_impl_no_alloc@V<lambda_4>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+0x0013B200	.?AV?$_Func_impl_no_alloc@V<lambda_5>@?1??spoof_registry@@YAXXZ@XPEAEI@std@@
+0x0013B260	.?AV?$_Func_impl_no_alloc@V<lambda_6>@?1??spoof_registry@@YAXXZ@XPEAEI@std@@
+0x0013B2C0	.?AV?$_Func_impl_no_alloc@V<lambda_7>@?1??spoof_registry@@YAXXZ@XPEAEI@std@@
+
+########## filesystem ##########
+0x000DEA88	C:\Windows\Fonts\segoeui.ttf
+0x000E7198	c:\Users\Mashti\Desktop\rr project\fav\driver\x64\Release\HwidSpoofer.pdb
+0x000E7DB8	ntoskrnl.exe
+0x000EB970	ntdll.dll
+0x000F6548	ntoskrnl.exe
+0x000F6558	WdFilter.sys
+0x000F68EC	ci.dll
+0x000F76D8	imgui_log.txt
+0x001019B8	xinput1_4.dll
+0x001019C8	xinput1_3.dll
+0x001019D8	xinput9_1_0.dll
+0x001019E8	xinput1_2.dll
+0x001019F8	xinput1_1.dll
+0x00106548	cmd.exe
+0x001237E0	d3d11.dll
+0x00123812	SHELL32.dll
+0x00123A82	USER32.dll
+0x00123AA0	bcrypt.dll
+0x00123B82	WINHTTP.dll
+0x00123D90	ADVAPI32.dll
+0x00123DBE	ole32.dll
+0x00123E72	SETUPAPI.dll
+0x00123E98	IPHLPAPI.DLL
+0x00123F12	ntdll.dll
+0x00123F60	tbs.dll
+0x0012467A	KERNEL32.dll
+0x001246DE	IMM32.dll
+
+########## network ##########
+0x000E22E8	WinHttpOpen failed: 
+0x000E2300	WinHttpConnect failed: 
+0x000E2320	WinHttpOpenRequest failed: 
+0x000E2370	WinHttpSendRequest failed for 
+0x000F8EA0	https://github.com/ocornut/imgui/blob/master/docs/FAQ.md#qa-usage
+0x00123AAE	WinHttpOpen
+0x00123ABC	WinHttpCloseHandle
+0x00123AD2	WinHttpConnect
+0x00123AE4	WinHttpReadData
+0x00123AF6	WinHttpQueryDataAvailable
+0x00123B12	WinHttpSetTimeouts
+0x00123B28	WinHttpOpenRequest
+0x00123B3E	WinHttpSendRequest
+0x00123B54	WinHttpReceiveResponse
+0x00123B6E	WinHttpQueryHeaders
+0x00123B82	WINHTTP.dll
+0x00123E72	SETUPAPI.dll
+0x00123E98	IPHLPAPI.DLL
+
+########## anti_cheat ##########
+0x000DE548	[EAC Cleaner] Starting trace cleanup...
+0x000DE590	[EAC Cleaner] Removed: 
+0x000DE5C0	[EAC Cleaner] TPM quote key: 
+0x000DE918	EAC Cleaner
+0x000E18F0	Mapped disk filter device was not reachable.
+0x000E7BAE	KeAcquireSpinLockAtDpcLevel
+0x000E7BCC	KeAcquireSpinLockRaiseToDpc
+0x000F7328	GraveAccent
+0x00104510	host unreachable
+0x001045F0	network unreachable
+
+########## spoof ##########
+0x0000B39F	MachineGH
+0x0000BF2A	Volume SH
+0x0000C7D9	EXDisk
+0x000DE5C0	[EAC Cleaner] TPM quote key: 
+0x000DE6B0	[Spoofer] Running full spoof pipeline...
+0x000DE6E0	[Spoofer] Spoof completed.
+0x000DE700	[Spoofer] Spoof failed.
+0x000DE718	[Spoofer] 
+0x000DE728	[Spoofer] Detail: 
+0x000DE7C8	[TPM] 
+0x000DE7D8	[TPM Quote Key] 
+0x000DE810	HEXRDM SPOOFER
+0x000DE820	Spoofer
+0x000DE8D8	Spoofing Logs
+0x000DE8E8	SpoofingLogs
+0x000DE8F8	Ready. Press SPOOF to start.
+0x000DE93C	SPOOF
+0x000DE950	Serial Checker
+0x000DE978	Scanning serials...
+0x000E1348	MachineGuid
+0x000E13A0	HwProfileGuid
+0x000E13B0	Reg BaseBoardSerial
+0x000E13F8	Reg SystemSerial
+0x000E1480	Volume Serial (
+0x000E1490	SMBIOS System Serial
+0x000E14F8	SMBIOS System UUID
+0x000E1510	SMBIOS Baseboard Serial
+0x000E1528	SMBIOS Chassis Serial
+0x000E1568	 Serial
+0x000E15CC	MAC [
+0x000E1808	Spoofer failure, please contact support.
+0x000E1838	Spoofer started without Administrator privileges.
+0x000E18B8	Failed sending profile to AegisSpoofer disk filter.
+0x000E18F0	Mapped disk filter device was not reachable.
+0x000E1E58	Spoofer successful.
+0x000E2640	kernel-mapper SMBIOS module failed: 
+0x000E2668	kernel-mapper disk filter failed: 
+0x000E7198	c:\Users\Mashti\Desktop\rr project\fav\driver\x64\Release\HwidSpoofer.pdb
+0x000EB9D8	wmic diskdrive get serialnumber,model
+0x00124092	GetVolumeInformationW
+0x0013A690	.?AV<lambda_1>@?1???R0?1??StartFullSpoof@?A0x2b23d740@@YAXAEAUAppState@2@_N1@Z@QEBA@XZ@
+0x0013A7C8	.?AV<lambda_7>@?1??spoof_registry@@YAXXZ@
+0x0013A808	.?AV<lambda_6>@?1??spoof_registry@@YAXXZ@
+0x0013A848	.?AV<lambda_5>@?1??spoof_registry@@YAXXZ@
+0x0013A888	.?AV<lambda_4>@?1??spoof_registry@@YAXXZ@
+0x0013A8C8	.?AV<lambda_3>@?1??spoof_registry@@YAXXZ@
+0x0013A908	.?AV<lambda_2>@?1??spoof_registry@@YAXXZ@
+0x0013A948	.?AV<lambda_1>@?1??spoof_registry@@YAXXZ@
+0x0013AAD0	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1???R1?1??StartFullSpoof@?A0x2b23d740@@YAXAEAUAppState@3@_N1@Z@QEBA@XZ@XAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@
+0x0013B080	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+0x0013B0E0	.?AV?$_Func_impl_no_alloc@V<lambda_2>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+0x0013B140	.?AV?$_Func_impl_no_alloc@V<lambda_3>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+0x0013B1A0	.?AV?$_Func_impl_no_alloc@V<lambda_4>@?1??spoof_registry@@YAXXZ@XPEA_W@std@@
+0x0013B200	.?AV?$_Func_impl_no_alloc@V<lambda_5>@?1??spoof_registry@@YAXXZ@XPEAEI@std@@
+0x0013B260	.?AV?$_Func_impl_no_alloc@V<lambda_6>@?1??spoof_registry@@YAXXZ@XPEAEI@std@@
+0x0013B2C0	.?AV?$_Func_impl_no_alloc@V<lambda_7>@?1??spoof_registry@@YAXXZ@XPEAEI@std@@
+0x00144CE2	  <assemblyIdentity version="1.0.0.0" processorArchitecture="amd64" name="AegisSpoofer" type="win32"/>
+0x00144D49	  <description>Aegis HWID Spoofer</description>
+
+########## license ##########
+0x000DE838	License
+0x000DE840	Enter your license key
+0x000DE858	##license
+0x000DE878	Invalid license key.
+0x000DE8A0	Contact your reseller to renew or recover your license.
+0x000E7198	c:\Users\Mashti\Desktop\rr project\fav\driver\x64\Release\HwidSpoofer.pdb
+0x00123B90	OpenProcessToken
+0x00123BA4	AdjustTokenPrivileges
+0x00123C5E	GetTokenInformation
+0x00144D49	  <description>Aegis HWID Spoofer</description>
+
+########## driver ##########
+0x000E25F0	kernel-mapper driver load failed: 
+0x000E2618	kernel-mapper args allocation failed
+0x000E2640	kernel-mapper SMBIOS module failed: 
+0x000E2668	kernel-mapper disk filter failed: 
+0x000E7198	c:\Users\Mashti\Desktop\rr project\fav\driver\x64\Release\HwidSpoofer.pdb
+0x000E7C34	IoCreateDevice
+0x000E7C46	IoCreateSymbolicLink
+0x000E7C88	IoCreateDriver
+0x000E7CE4	IofCallDriver
+0x000E80D0	Nyxoria Test Driver0
+0x000E8110	Nyxoria Test Driver0
+0x000E83BF	Nyxoria Test Driver
+0x000F6AE0	VirtualLock failed for the CR3 marker page
+0x000F6B70	opening \\.\ATSZIO failed
+0x000F6B90	ATSZIO device is not open
+0x000F6BB0	no cached, low-stub, or reverse-walk CR3 passed validation
+0x000F6BF0	the validated CR3 does not map an MZ kernel near LSTAR
+0x00123CC8	SetKernelObjectSecurity
+0x00123EF2	NtLoadDriver
+0x00123F02	NtUnloadDriver
+0x0012467A	KERNEL32.dll
+
+########## messages ##########
+0x0000064B	 A^_^][
+0x0000068D	 A^_^][
+0x0000071E	 A^_^][
+0x00000A18	 A_A^A]A\^
+0x00000D94	 A__^
+0x00001161	 A_A^^
+0x000015C6	 A^_]
+0x00001759	 A^A\_
+0x0000302A	[WindowsH
+0x000043AB	[NetworkH
+0x00004DC9	 A_A^A]A\_^]
+0x000061E7	 A_A^^
+0x00007352	 A^_^][
+0x0000739C	 A^_^][
+0x00007449	 A^_^][
+0x00007893	 A_A^A]A\^
+0x00008172	 A\_^][
+0x000082E0	 A^_[
+0x00008924	 A^A\_
+0x000090DE	 A_A^A\_^][
+0x00009C88	[-] H
+0x0000A49F	 A_A^_
+0x0000A557	 A_A^^
+0x0000AC2B	 A^_^][
+0x0000AC40	 A^_^][
+0x0000AC53	 A^_^][
+0x0000BF2A	Volume SH
+0x0000F26D	 A^][
+0x0000F3B0	 A_A^_
+0x0001BDC2	 A^A\_
+0x0001BE1C	 A^_[
+0x0001BEAA	 A^_[
+0x0001C011	 A^A\_
+0x00024E20	 A^_^][
+0x00025F88	 A_A^_^]
+0x00025F98	 A_A^_^]
+0x000295FF	 A^A\_
+0x00029A88	 A^_]
+0x00029FF6	 A_A\^
+0x0003062F	 A^_]
+0x000315A7	 A^A\^
+0x00043CD8	 A^_^
+0x00043EE5	[ UVWH
+0x00046240	 A_A^A\
+0x000463DF	 A^A\_
+0x00047C46	 A_A^A]A\_^]
+0x00048BE1	 A_A^_^[
+0x00048BEF	 A_A^_^[
+0x00048D29	 A^_^][
+0x00048D36	 A^_^][
+0x000493C1	 A_A^_^[
+0x000493CF	 A_A^_^[
+0x0004A5F9	 A_A]A\_]
+0x000548BC	HcC I
+0x000581DF	 A^_^][
+0x0005833A	 A^_^][
+0x00059241	 A_A^A\_^
+0x0005D46B	 A^][
+0x0005D550	 A^][
+0x0005F537	 u"L9
+0x0005F90B	 A^_^][
+0x0005F94F	 A^_^][
+0x0005FF06	[uyH;
+0x0006627C	 A^_^][
+0x0006CF75	 A^_^
+0x00071121	 A_A^_^]
+0x000711D1	 A^_^][
+0x000714CB	 A_A^A\
+0x00073783	 A^_^][
+0x0007495E	HcK H
+0x00076482	[ UVWH
+0x00076E0A	 HcQhH
+0x00076F45	 A^_^][
+0x00076FBC	HcC H;
+0x0007703C	HcC H;
+0x0007772E	 Lcr0I
+0x000779B4	 A_A^A\_^][
+0x00078210	 A^_^][
+0x00078A78	 A]A\_^]
+0x000791D1	ZHcE H
+0x0007932F	HcN H
+0x0007A50E	HcN H
+0x0007AEE1	 A_A^A]A\_^]
+0x0007AF97	 A]_^][
+0x0007B512	 A_A]]
+0x0007B528	 A_A]]
+0x0007BFEC	LcC H
+0x0007DB13	 A_A^^
+0x0007E144	HcM H
+0x00084D2E	 Hc1H
+0x00088338	 A^_^][
+0x0008E3CE	 HcAtH
+0x00090C6B	 A_A^^
+0x0009BA69	 A^_^][
+0x0009ECB2	uCHcC 
+0x000A3526	HcC H
+0x000A354E	HcC H
+0x000A608A	 A^_^][
+0x000A9D2C	 A^_^][
+0x000A9D40	 A^_^][
+0x000AA326	 A^_^][
+0x000AA33A	 A^_^][
+0x000AB17F	 A_A^_^]
+0x000AB2B0	 A_A^A]A\^
+0x000AB2C6	 A_A^A]A\^
+0x000B6197	HcC H
+0x000B658E	 A_A^_
+0x000B6660	 A_A^_
+0x000B769B	 A_A^A]A\_^]
+0x000B968A	HcS H
+0x000B96DA	 A_A^A]A\_^]
+0x000BB24A	 A_A^_
+0x000BB4C0	 tQD8c:u0M
+0x000BF24A	HcE H+
+0x000C4177	 A_A^_
+0x000C428E	 A_A^_
+0x000C55E4	 A_A^A]A\_
+0x000C6BBA	 A_A^_
+0x000C6E26	 A_A^A\
+0x000C99FE	 A_A^A]
+0x000CB132	 A_A^A]A\_
+0x000D0CDD	 A_A^A\
+0x000D1730	 A_A^_
+0x000D3FF7	 A_A^_
+0x000D733C	 A_A^_
+0x000D8756	 A_A^A\
+0x000D8B9C	 A^_^][
+0x000D8BB0	 A^_^][
+0x000DE398	Unknown exception
+0x000DE3E0	bad array new length
+0x000DE3F8	string too long
+0x000DE548	[EAC Cleaner] Starting trace cleanup...
+0x000DE590	[EAC Cleaner] Removed: 
+0x000DE5C0	[EAC Cleaner] TPM quote key: 
+0x000DE5E0	[Network] Disabling Wi-Fi / BT adapters...
+0x000DE678	Adapters disabled.
+0x000DE690	Disable failed (run as admin).
+0x000DE6B0	[Spoofer] Running full spoof pipeline...
+0x000DE6E0	[Spoofer] Spoof completed.
+0x000DE700	[Spoofer] Spoof failed.
+0x000DE718	[Spoofer] 
+0x000DE728	[Spoofer] Detail: 
+0x000DE740	[Cleaner] Starting standalone trace / identity cleanup...
+0x000DE780	[Cleaner] Traces removed: 
+0x000DE7B0	[Windows ID] 
+0x000DE7C0	[WMI] 
+0x000DE7C8	[TPM] 
+0x000DE7D8	[TPM Quote Key] 
+0x000DE7F0	[Cleaner] Cleanup completed.
+0x000DE810	HEXRDM SPOOFER
+0x000DE840	Enter your license key
+0x000DE868	SIGN IN
+0x000DE878	Invalid license key.
+0x000DE890	Need Help
+0x000DE8A0	Contact your reseller to renew or recover your license.
+0x000DE8D8	Spoofing Logs
+0x000DE918	EAC Cleaner
+0x000DE928	Disable Wi-Fi / BT
+0x000DE950	Serial Checker
+0x000DE978	Scanning serials...
+0x000DE990	No data. Reopen this tab to rescan.
+0x000DE9E0	ADMIN STATUS: %s
+0x000DEAB8	Sign in to continue
+0x000DEB08	vector too long
+0x000DEB18	invalid string position
+0x000DEC80	unknown error
+0x000E13B0	Reg BaseBoardSerial
+0x000E13F8	Reg SystemSerial
+0x000E1480	Volume Serial (
+0x000E1490	SMBIOS System Serial
+0x000E14F8	SMBIOS System UUID
+0x000E1510	SMBIOS Baseboard Serial
+0x000E1528	SMBIOS Chassis Serial
+0x000E1568	 Serial
+0x000E15CC	MAC [
+0x000E17E8	fuxlVH 7:#
+0x000E1808	Spoofer failure, please contact support.
+0x000E1838	Spoofer started without Administrator privileges.
+0x000E1870	PDB resolution failed: 
+0x000E1888	Failed writing hardware identity registry keys.
+0x000E18B8	Failed sending profile to AegisSpoofer disk filter.
+0x000E18F0	Mapped disk filter device was not reachable.
+0x000E1E58	Spoofer successful.
+0x000E1F30	iostream stream error
+0x000E1F60	bad cast
+0x000E1F90	bad locale name
+0x000E21B8	failed to read PE: 
+0x000E21D0	invalid DOS header: 
+0x000E21E8	invalid NT headers: 
+0x000E2200	unsupported PE format: 
+0x000E2218	truncated section headers: 
+0x000E2238	no debug directory: 
+0x000E2250	truncated debug directory: 
+0x000E22A0	no RSDS CodeView entry: 
+0x000E22E8	WinHttpOpen failed: 
+0x000E2300	WinHttpConnect failed: 
+0x000E2320	WinHttpOpenRequest failed: 
+0x000E2340	empty PDB response for 
+0x000E2358	 downloading 
+0x000E2368	HTTP 
+0x000E2370	WinHttpSendRequest failed for 
+0x000E23C0	Microsoft C/C++ MSF 7.00
+0x000E23E0	invalid MSF 7.0 header
+0x000E23F8	invalid MSF block map
+0x000E2410	truncated MSF directory map
+0x000E2430	invalid MSF directory block
+0x000E2450	truncated MSF stream directory
+0x000E2470	invalid MSF stream count
+0x000E2490	truncated MSF stream block list
+0x000E24B0	invalid TPI header
+0x000E24C8	truncated TPI stream
+0x000E24E0	type not found in TPI: 
+0x000E2500	member not found in TPI: 
+0x000E2520	invalid DBI stream in 
+0x000E2538	symbol not found in 
+0x000E25C8	invalid hash bucket count
+0x000E2760	NTFS    
+0x000E2778	EXFAT   
+0x000E80D0	Nyxoria Test Driver0
+0x000E8110	Nyxoria Test Driver0
+0x000E83BF	Nyxoria Test Driver
+0x000E852C	 NTnkAV@:/t
+0x000EB9D8	wmic diskdrive get serialnumber,model
+0x000EED12	[/r)l{M
+0x000EF39F	[(A][
+0x000F2763	[tK.$
+0x000F3BDA	[,!>_<
+0x000F4CC9	 C~cp
+0x000F6AE0	VirtualLock failed for the CR3 marker page
+0x000F6B70	opening \\.\ATSZIO failed
+0x000F6B90	ATSZIO device is not open
+0x000F6BB0	no cached, low-stub, or reverse-walk CR3 passed validation
+0x000F6BF0	the validated CR3 does not map an MZ kernel near LSTAR
+0x000F6F88	Dear ImGui 1.93.1 WIP (19301)
+0x000F6FA8	Size column to fit###SizeOne
+0x000F6FC8	Size all columns to fit###SizeAll
+0x000F6FF0	Size all columns to default###SizeAll
+0x000F7020	Reset order###ResetOrder
+0x000F7040	Reset visibility###ResetVisibility
+0x000F7090	Open '%s'
+0x000F70A0	Copy Link###CopyLink
+0x000F76E8	[io] Super+Left Click aliased into Right Click
+0x000F82B8	Calling PopStyleColor() too many times!
+0x000F82E0	Calling PushStyleVar() variant with wrong type!
+0x000F8310	Calling PopStyleVar() too many times!
+0x000F8348	Forgot to shutdown Platform backend?
+0x000F8370	Forgot to shutdown Renderer backend?
+0x000F8408	Invalid flags for IsItemHovered()!
+0x000F8518	Forgot to call ImGui::NewFrame()?
+0x000F8540	[io] Calling Platform_SetImeDataFn(): WantVisible: %d, InputPos (%.2f,%.2f) for Viewport 0x%08X
+0x000F85E8	Calling End() too many times!
+0x000F8608	Must call EndPopup() and not End()!
+0x000F8630	Must call EndChild() and not End()!
+0x000F8658	Calling PopItemFlag() too many times!
+0x000F8680	Calling EndDisabled() too many times!
+0x000F86A8	Calling PopTextWrapPos() too many times!
+0x000F86D8	Invalid flags for IsWindowHovered()!
+0x000F8700	Calling PopFocusScope() too many times!
+0x000F8728	Calling PopFont() too many times!
+0x000F8750	Calling PopID() too many times!
+0x000F88D0	[io] LockWheelingWindow() "%s"
+0x000F8908	[io] %s: MousePos (-FLT_MAX, -FLT_MAX)
+0x000F8930	[io] %s: MousePos (%.1f, %.1f) (%s)
+0x000F8968	[io] %s: MouseButton %d %s (%s)
+0x000F8990	[io] %s: MouseWheel (%.3f, %.3f) (%s)
+0x000F89B8	[io] %s: Key "%s" %s
+0x000F89D0	[io] %s: Text: '%s' (U+%08X)
+0x000F89F0	[io] %s: AppFocused %d
+0x000F8A30	Code uses SetCursorPos()/SetCursorScreenPos() to extend window/parent boundaries.
+0x000F8A82	Please submit an item e.g. Dummy() afterwards in order to grow window/parent boundaries.
+0x000F8AE0	Missing EndTable()
+0x000F8AF8	Missing EndChild()
+0x000F8B10	Missing End()
+0x000F8B20	Missing EndTabBar()
+0x000F8B38	Missing EndMultiSelect()
+0x000F8B58	Missing EndMenuBar()
+0x000F8B70	Missing TreePop()
+0x000F8B88	Missing EndGroup()
+0x000F8BA0	Missing PopID()
+0x000F8BB0	Missing EndDisabled()
+0x000F8BC8	Missing PopStyleColor()
+0x000F8BE0	Missing PopItemFlag()
+0x000F8BF8	Missing PopStyleVar()
+0x000F8C10	Missing PopFont()
+0x000F8C28	Missing PopFocusScope()
+0x000F8C40	[imgui-error] (current settings: Assert=%d, Log=%d, Tooltip=%d)
+0x000F8C88	[imgui-error] In window '%s': %s
+0x000F8CB0	In window '%s': %s
+0x000F8CE0	Programmer error: %d visible items with conflicting ID!
+0x000F8D20	Code should use PushID()/PopID() in loops, or append "##xx" to same-label identifiers!
+0x000F8D80	Empty label e.g. Button("") == same ID as parent widget/node. Use Button("##xx") instead!
+0x000F8DE0	Set io.ConfigDebugHighlightIdConflicts=false to disable this warning in non-programmers builds.
+0x000F8E58	Item Picker
+0x000F8E68	 to break in item call-stack, or 
+0x000F8EE8	read FAQ "About ID Stack System"
+0x000F8F10	Enable Asserts
+0x000F8F30	MESSAGE FROM DEAR IMGUI
+0x000F8F48	Calling PopItemWidth() too many times!
+0x000F8F98	[popup] OpenPopup("%s" -> 0x%08X)
+0x000F8FC0	[popup] OpenPopupEx(0x%08X)
+0x000F8FE8	[popup] ClosePopupsOverWindow("%s")
+0x000F9010	[popup] ClosePopupToLevel(%d), restore_under=%d
+0x000F9048	[popup] - Closing PopupID 0x%08X Window "%s"
+0x000F9078	[popup] CloseCurrentPopup %d -> %d
+0x000F90C0	Calling EndPopup() in wrong window!
+0x000F90F0	[focus] FocusWindow("%s", UnlessBelowModal): prevented by "%s".
+0x000F9138	[focus] SetNavWindow("%s")
+0x000F9158	[focus] NavRestoreLayer: from "%s" to SetNavWindow("%s")
+0x000F91A0	[nav] NavInitRequest: from NavInitWindow(), init_for_nav=%d, window="%s", layer=%d
+0x000F9200	[nav] NavInitRequest: ApplyResult: NavID 0x%08X in Layer %d Window "%s"
+0x000F9250	[nav] NavMoveRequestForward %d
+0x000F9270	[nav] NavInitRequest: from move, window "%s", layer=%d
+0x000F92A8	[nav] NavMoveRequest: clamp NavRectRel for gamepad move
+0x000F92E8	[nav] NavMoveSubmitted but not led to a result!
+0x000F9320	[focus] NavMoveRequest: SetNavWindow("%s")
+0x000F9350	[nav] NavMoveRequest: result NavID 0x%08X in Layer %d Window "%s"
+0x000F9398	[nav] NavUpdateCancelRequest()
+0x000F93F8	[dragdrop] ClearDragDrop()
+0x000F9480	[%s][%s]
+0x000F9518	[%s] [%05d] 
+0x000F9528	[%05d] 
+0x000F9530	[imgui] 
+0x000F9560	Press ESC to abort picking.
+0x000F95A0	Remap w/ Ctrl+Shift: click anywhere to select new mouse button.
+0x000F95E0	Click %s Button to break in debugger! (remap w/ Ctrl+Shift)
+0x000F9870	Incorrect parameter. Did you swap 'thickness' and 'flags'?
+0x000FD880	[RWb$?O0
+0x000FD95F	[>EF=Z
+0x000FD997	[RVc$@O/
+0x000FDC86	 G-!;J.>[;
+0x000FE735	 A,!>
+0x001002F4	FontForge 2.0 : .
+0x00100326	Version 
+0x00100528	[font] ImFontAtlas::ClearFonts()
+0x00100550	Backend does not support ImGuiBackendFlags_RendererHasTextures, and font atlas is not built! Update backend OR make sure you called ImGui_ImplXXXX_NewFrame() function for renderer backend, which should call io.Fonts->GetTexDataAsRGBA32() / GetTexDataAsAlpha8().
+0x00100660	Called ImFontAtlas::Build() before ImGuiBackendFlags_RendererHasTextures got set! With new backends: you don't need to call Build().
+0x00100710	While loading '%s'
+0x00100728	Could not load font file!
+0x00100750	[font] Created baked %.2fpx
+0x00100770	[font] Discard baked %.2f for "%s"
+0x001007A0	[font] Texture #%03d: resize+repack %dx%d => Texture #%03d: %dx%d
+0x001007E8	[font] Texture #%03d: resize failed. Will grow.
+0x00100820	[font] Failed packing %dx%d rectangle. Returning fallback.
+0x00100860	[font] Texture #%03d: create %dx%d
+0x00100890	[font] Texture #%03d: destroy %dx%d, texid=0x%I64X, backend_data=%p
+0x001008E0	[font] Texture #%03d: update %d regions, texid=0x%I64X, backend_data=0x%I64X
+0x00100B78	Mismatching PushID/PopID!
+0x00100B98	Too many PopItemWidth!
+0x00100C20	[table] Reconcile columns for table 0x%08X
+0x00100C50	[table] - old %d -> new %d "%s"
+0x00100CB8	Column %d%n
+0x00100D38	[%s][0x%08X,%d]
+0x00100D60	Column %-2d
+0x00100D70	 Weight=%.4f
+0x00100D80	 Width=%d
+0x00100D90	 Visible=%d
+0x00100DA0	 Order=%d
+0x00100DB0	 Sort=%d%c
+0x00100DC0	 ID=0x%08X
+0x00100EC0	Calling EndCombo() in wrong window!
+0x00101118	[selection] %s: Request: SetAll %d (= %s)
+0x00101150	[selection] %s: Request: SetRange %I64d..%I64d (0x%I64X..0x%I64X) = %d (dir %d)
+0x001011D0	[selection] EndMultiSelect: Reset RangeSrcItem.
+0x00101208	[selection] EndMultiSelect: Reset NavIdItem.
+0x00101248	Calling EndMenu() in wrong window!
+0x00101270	Mismatched BeginTabBar()/EndTabBar()!
+0x001013CC	Microsoft (R) HLSL Shader Compiler 10.1
+0x0010170A	Microsoft (R) HLSL Shader Compiler 10.1
+0x00101A90	device or resource busy
+0x00101AA8	invalid argument
+0x00101AC0	no such process
+0x00101AD0	not enough memory
+0x00101AE8	operation not permitted
+0x00101B00	resource deadlock would occur
+0x00101B20	resource unavailable try again
+0x00101B98	bad allocation
+0x00101BC0	bad function call
+0x00104318	address family not supported
+0x00104338	address in use
+0x00104348	address not available
+0x00104360	already connected
+0x00104378	argument list too long
+0x00104390	argument out of domain
+0x001043A8	bad address
+0x001043B8	bad file descriptor
+0x001043D0	bad message
+0x001043E0	broken pipe
+0x001043F0	connection aborted
+0x00104408	connection already in progress
+0x00104428	connection refused
+0x00104440	connection reset
+0x00104458	cross device link
+0x00104470	destination address required
+0x00104490	directory not empty
+0x001044A8	executable format error
+0x001044C0	file exists
+0x001044D0	file too large
+0x001044E0	filename too long
+0x001044F8	function not supported
+0x00104510	host unreachable
+0x00104528	identifier removed
+0x00104540	illegal byte sequence
+0x00104558	inappropriate io control operation
+0x00104590	invalid seek
+0x001045A0	io error
+0x001045B0	is a directory
+0x001045C0	message size
+0x001045D0	network down
+0x001045E0	network reset
+0x001045F0	network unreachable
+0x00104608	no buffer space
+0x00104618	no child process
+0x00104630	no link
+0x00104638	no lock available
+0x00104650	no message available
+0x00104668	no message
+0x00104678	no protocol option
+0x00104690	no space on device
+0x001046A8	no stream resources
+0x001046C0	no such device or address
+0x001046E0	no such device
+0x001046F0	no such file or directory
+0x00104710	not a directory
+0x00104720	not a socket
+0x00104730	not a stream
+0x00104740	not connected
+0x00104750	not supported
+0x00104760	operation canceled
+0x00104778	operation in progress
+0x00104790	operation not supported
+0x001047A8	operation would block
+0x001047C0	owner dead
+0x001047D0	permission denied
+0x001047E8	protocol error
+0x001047F8	protocol not supported
+0x00104810	read only file system
+0x00104828	result out of range
+0x00104840	state not recoverable
+0x00104858	stream timeout
+0x00104868	text file busy
+0x00104878	timed out
+0x00104888	too many files open in system
+0x001048A8	too many files open
+0x001048C0	too many links
+0x001048D0	too many symbolic link levels
+0x001048F0	value too large
+0x00104900	wrong protocol type
+0x001050B0	unknown error
+0x001050C0	invalid random_device value
+0x001054B8	bad exception
+0x001055B8	 delete
+0x00105894	 new[]
+0x001058A0	 delete[]
+0x00105A98	operator "" 
+0x00105AA8	operator co_await
+0x00105AD0	 Type Descriptor'
+0x00105AE8	 Base Class Descriptor at (
+0x00105B08	 Base Class Array'
+0x00105B20	 Class Hierarchy Descriptor'
+0x00105B40	 Complete Object Locator'
+0x001066AC	[aOni*{
+0x00137A45	Rs v:
+0x001388A0	[)t+A

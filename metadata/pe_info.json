@@ -1,0 +1,178 @@
+{
+  "file": "C:\\Users\\muhta\\Downloads\\HexRDm.exe",
+  "size": 1334784,
+  "machine": "0x8664",
+  "characteristics": "0x22",
+  "timestamp": 1796670466,
+  "dll_characteristics": "0x8160",
+  "subsystem": 2,
+  "subsystem_version": "6.0",
+  "entrypoint": "0xab480",
+  "imagebase": "0x140000000",
+  "size_of_image": "0x15b000",
+  "checksum": "0x0",
+  "sections": [
+    {
+      "name": ".text",
+      "va": "0x1000",
+      "vsize": "0xdd2ac",
+      "rawptr": "0x400",
+      "rawsize": "0xdd400",
+      "characteristics": "0x60000020",
+      "entropy": 6.51
+    },
+    {
+      "name": ".rdata",
+      "va": "0xdf000",
+      "vsize": "0x4725a",
+      "rawptr": "0xdd800",
+      "rawsize": "0x47400",
+      "characteristics": "0x40000040",
+      "entropy": 6.252
+    },
+    {
+      "name": ".data",
+      "va": "0x127000",
+      "vsize": "0x264fc",
+      "rawptr": "0x124c00",
+      "rawsize": "0x16800",
+      "characteristics": "0xc0000040",
+      "entropy": 7.274
+    },
+    {
+      "name": ".pdata",
+      "va": "0x14e000",
+      "vsize": "0x95dc",
+      "rawptr": "0x13b400",
+      "rawsize": "0x9600",
+      "characteristics": "0x40000040",
+      "entropy": 6.067
+    },
+    {
+      "name": ".fptable",
+      "va": "0x158000",
+      "vsize": "0x100",
+      "rawptr": "0x144a00",
+      "rawsize": "0x200",
+      "characteristics": "0xc0000040",
+      "entropy": 0.0
+    },
+    {
+      "name": ".rsrc",
+      "va": "0x159000",
+      "vsize": "0x338",
+      "rawptr": "0x144c00",
+      "rawsize": "0x400",
+      "characteristics": "0x40000040",
+      "entropy": 4.587
+    },
+    {
+      "name": ".reloc",
+      "va": "0x15a000",
+      "vsize": "0xd84",
+      "rawptr": "0x145000",
+      "rawsize": "0xe00",
+      "characteristics": "0x42000040",
+      "entropy": 5.338
+    }
+  ],
+  "rich": {
+    "key": "0xfb1b966a",
+    "entries": [
+      {
+        "prod_id": 0,
+        "build": 0,
+        "count": 17138041
+      },
+      {
+        "prod_id": 0,
+        "build": 197,
+        "count": 17006969
+      },
+      {
+        "prod_id": 0,
+        "build": 23,
+        "count": 17010639
+      },
+      {
+        "prod_id": 0,
+        "build": 10,
+        "count": 17076175
+      },
+      {
+        "prod_id": 0,
+        "build": 19,
+        "count": 17141711
+      },
+      {
+        "prod_id": 0,
+        "build": 93,
+        "count": 17072505
+      },
+      {
+        "prod_id": 0,
+        "build": 33,
+        "count": 17203577
+      },
+      {
+        "prod_id": 0,
+        "build": 1,
+        "count": 16875897
+      },
+      {
+        "prod_id": 0,
+        "build": 31,
+        "count": 65536
+      },
+      {
+        "prod_id": 0,
+        "build": 291,
+        "count": 17141925
+      },
+      {
+        "prod_id": 0,
+        "build": 29,
+        "count": 16748709
+      },
+      {
+        "prod_id": 0,
+        "build": 1,
+        "count": 16945317
+      }
+    ]
+  },
+  "debug": [
+    {
+      "type": 13,
+      "size": 1052,
+      "rva": "0x114c84"
+    }
+  ],
+  "resources": [
+    {
+      "type": 24,
+      "name": 1,
+      "lang": 1033,
+      "rva": "0x159060",
+      "size": 722
+    }
+  ],
+  "version_info": {
+    "_error": "'PE' object has no attribute 'FileInfo'"
+  },
+  "imports": {
+    "d3d11.dll": 1,
+    "SHELL32.dll": 2,
+    "USER32.dll": 35,
+    "bcrypt.dll": 1,
+    "WINHTTP.dll": 10,
+    "ADVAPI32.dll": 26,
+    "ole32.dll": 2,
+    "SETUPAPI.dll": 6,
+    "IPHLPAPI.DLL": 1,
+    "ntdll.dll": 11,
+    "tbs.dll": 3,
+    "KERNEL32.dll": 136,
+    "IMM32.dll": 4
+  }
+}

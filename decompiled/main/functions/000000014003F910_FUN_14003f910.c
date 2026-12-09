@@ -1,0 +1,101 @@
+// FUN_14003f910 @ 14003f910  size=0x206
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+ulonglong FUN_14003f910(undefined4 *param_1,longlong param_2,undefined8 param_3,undefined8 param_4)
+
+{
+  code *pcVar1;
+  ulonglong uVar2;
+  HMODULE hModule;
+  FARPROC pFVar3;
+  INT_PTR IVar4;
+  undefined1 *puVar5;
+  undefined1 auStack_98 [8];
+  undefined1 auStack_90 [24];
+  longlong local_78 [4];
+  undefined2 local_58;
+  longlong local_56;
+  undefined2 local_4e;
+  char local_48;
+  char local_47;
+  char local_3e;
+  char local_3d;
+  ulonglong local_38;
+  
+  uVar2 = DAT_14013bd80 ^ (ulonglong)auStack_98;
+  puVar5 = auStack_98;
+  if ((param_1 != (undefined4 *)0x0) && (puVar5 = auStack_98, param_2 != 0)) {
+    local_38 = uVar2;
+    hModule = GetModuleHandleA("ntdll.dll");
+    puVar5 = auStack_98;
+    uVar2 = 0;
+    if (hModule != (HMODULE)0x0) {
+      pFVar3 = GetProcAddress(hModule,"NtAddAtom");
+      puVar5 = auStack_98;
+      uVar2 = 0;
+      if (pFVar3 != (FARPROC)0x0) {
+        local_58 = 0xb848;
+        local_4e = 0xe0ff;
+        uVar2 = 0;
+        puVar5 = auStack_98;
+        local_56 = param_2;
+        if (*(int *)(*(longlong *)((longlong)ThreadLocalStoragePointer + (ulonglong)_tls_index * 8)
+                    + 4) < DAT_14014a128) {
+          uVar2 = FUN_1400aae20(&DAT_14014a128);
+          puVar5 = auStack_98;
+          if (DAT_14014a128 == -1) {
+            local_78[2] = 9;
+            local_78[3] = 0xf;
+            local_78[0] = 0x6f7441646441744e;
+            local_78[1] = 0x6d;
+            DAT_14014a120 = FUN_140045070(DAT_14014a140,(byte *)local_78);
+            puVar5 = auStack_98;
+            if (0xf < (ulonglong)local_78[3]) {
+              puVar5 = auStack_98;
+              if ((0xfff < local_78[3] + 1U) &&
+                 (puVar5 = auStack_98, 0x1f < (local_78[0] - *(longlong *)(local_78[0] + -8)) - 8U))
+              {
+                pcVar1 = (code *)swi(0x29);
+                (*pcVar1)(5);
+                puVar5 = auStack_90;
+              }
+              *(undefined8 *)(puVar5 + -8) = 0x14003fb11;
+              FUN_1400aa6c0();
+            }
+            *(undefined8 *)(puVar5 + -8) = 0x14003fa65;
+            uVar2 = FUN_1400aadb0(&DAT_14014a128);
+          }
+        }
+        if (DAT_14014a120 != (undefined8 *)0x0) {
+          *(undefined8 *)(puVar5 + -8) = 0x14003f9d3;
+          uVar2 = FUN_140046090(DAT_14014a120,(undefined8 *)&local_48,0xc);
+          if ((char)uVar2 != '\0') {
+            if (((local_48 == (char)local_58) && (local_47 == local_58._1_1_)) &&
+               (local_3e == (char)local_4e)) {
+              uVar2 = 0;
+              if (local_3d == local_4e._1_1_) goto LAB_14003fa37;
+            }
+            *(undefined8 *)(puVar5 + -8) = 0x14003fa11;
+            uVar2 = FUN_140046640((ulonglong)DAT_14014a120,(undefined8 *)&local_58,0xc);
+            if ((char)uVar2 != '\0') {
+              *(undefined8 *)(puVar5 + -8) = 0x14003fa1d;
+              IVar4 = (*pFVar3)(param_3,param_4);
+              *param_1 = (int)IVar4;
+              *(undefined8 *)(puVar5 + -8) = 0x14003fa35;
+              uVar2 = FUN_140046640((ulonglong)DAT_14014a120,(undefined8 *)&local_48,0xc);
+              goto LAB_14003fa39;
+            }
+          }
+        }
+      }
+    }
+  }
+LAB_14003fa37:
+  uVar2 = uVar2 & 0xffffffffffffff00;
+LAB_14003fa39:
+  *(undefined8 *)(puVar5 + -8) = 0x14003fa45;
+  return uVar2;
+}
+
+

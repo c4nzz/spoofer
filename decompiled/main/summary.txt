@@ -1,0 +1,9 @@
+program: HexRDm.exe
+executable path: /C:/Users/muhta/OneDrive/Belgeler/Varsayılan Proje/HexRDm_src/_work/HexRDm.exe
+format: Portable Executable (PE)
+language: x86:LE:64:default
+compiler: visualstudio:unknown
+image base: 140000000
+functions: total=2365 decompiled=2365 failed=0
+sha256: 6b33355f0e2d37b87c72ac4f1578e9e043c596515a7908986e3435dc6fdc9698
+md5: 802fdf324ef507a51ce755a55183111f

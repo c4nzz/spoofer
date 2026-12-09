@@ -1,0 +1,392 @@
+/crtdefs.h/__lc_time_data	704	StructureDB
+    +0x0  char *[7]  wday_abbr
+    +0x38  char *[7]  wday
+    +0x70  char *[12]  month_abbr
+    +0xd0  char *[12]  month
+    +0x130  char *[2]  ampm
+    +0x140  char *  ww_sdatefmt
+    +0x148  char *  ww_ldatefmt
+    +0x150  char *  ww_timefmt
+    +0x158  int  ww_caltype
+    +0x15c  int  refcount
+    +0x160  wchar_t *[7]  _W_wday_abbr
+    +0x198  wchar_t *[7]  _W_wday
+    +0x1d0  wchar_t *[12]  _W_month_abbr
+    +0x230  wchar_t *[12]  _W_month
+    +0x290  wchar_t *[2]  _W_ampm
+    +0x2a0  wchar_t *  _W_ww_sdatefmt
+    +0x2a8  wchar_t *  _W_ww_ldatefmt
+    +0x2b0  wchar_t *  _W_ww_timefmt
+    +0x2b8  wchar_t *  _W_ww_locale_name
+/crtdefs.h/__lc_time_data *	8	PointerDB
+/PE/_IMAGE_RUNTIME_FUNCTION_ENTRY	12	StructureDB
+    +0x0  ImageBaseOffset32  BeginAddress
+    +0x4  dword  EndAddress
+    +0x8  ImageBaseOffset32  UnwindInfoAddressOrData
+/mbstring.h/_iobuf	48	StructureDB
+    +0x0  char *  _ptr
+    +0x8  int  _cnt
+    +0x10  char *  _base
+    +0x18  int  _flag
+    +0x1c  int  _file
+    +0x20  int  _charbuf
+    +0x24  int  _bufsiz
+    +0x28  char *  _tmpfname
+/crtdefs.h/_locale_t	8	TypedefDB
+/bool	1	BooleanDataType
+/byte	1	ByteDataType
+/byte[64]	64	ArrayDB
+/char	1	CharDataType
+/char *	8	PointerDB
+/char *[12]	96	ArrayDB
+/char *[2]	16	ArrayDB
+/char *[7]	56	ArrayDB
+/char[2]	2	ArrayDB
+/char[4]	4	ArrayDB
+/char[8]	8	ArrayDB
+/CLIENT_ID	16	StructureDB
+    +0x0  void *64  UniqueProcess
+    +0x8  void *64  UniqueThread
+/PDB/DotNetPdbInfo	97	StructureDB
+    +0x0  string  signature
+    +0x4  GUID  guid
+    +0x14  dword  age
+    +0x18  string  pdbpath
+/dword	4	DWordDataType
+/dword[26]	104	ArrayDB
+/dword[5]	20	ArrayDB
+/mbstring.h/FILE	48	TypedefDB
+/mbstring.h/FILE *	8	PointerDB
+/CFG/GuardCfgTableEntry	4	StructureDB
+    +0x0  ImageBaseOffset32  Offset
+/CFG/GuardCfgTableEntry[12]	48	ArrayDB
+/GUID	16	GuidDataType
+/PE/IMAGE_DATA_DIRECTORY	8	StructureDB
+    +0x0  ImageBaseOffset32  VirtualAddress
+    +0x4  dword  Size
+/PE/IMAGE_DATA_DIRECTORY[16]	128	ArrayDB
+/PE/IMAGE_DEBUG_DIRECTORY	28	StructureDB
+    +0x0  dword  Characteristics
+    +0x4  dword  TimeDateStamp
+    +0x8  word  MajorVersion
+    +0xa  word  MinorVersion
+    +0xc  dword  Type
+    +0x10  dword  SizeOfData
+    +0x14  dword  AddressOfRawData
+    +0x18  dword  PointerToRawData
+/DOS/IMAGE_DOS_HEADER	128	StructureDB
+    +0x0  char[2]  e_magic
+    +0x2  word  e_cblp
+    +0x4  word  e_cp
+    +0x6  word  e_crlc
+    +0x8  word  e_cparhdr
+    +0xa  word  e_minalloc
+    +0xc  word  e_maxalloc
+    +0xe  word  e_ss
+    +0x10  word  e_sp
+    +0x12  word  e_csum
+    +0x14  word  e_ip
+    +0x16  word  e_cs
+    +0x18  word  e_lfarlc
+    +0x1a  word  e_ovno
+    +0x1c  word[4]  e_res[4]
+    +0x24  word  e_oemid
+    +0x26  word  e_oeminfo
+    +0x28  word[10]  e_res2[10]
+    +0x3c  dword  e_lfanew
+    +0x40  byte[64]  e_program
+/PE/IMAGE_FILE_HEADER	20	StructureDB
+    +0x0  word  Machine
+    +0x2  word  NumberOfSections
+    +0x4  dword  TimeDateStamp
+    +0x8  dword  PointerToSymbolTable
+    +0xc  dword  NumberOfSymbols
+    +0x10  word  SizeOfOptionalHeader
+    +0x12  word  Characteristics
+/PE/IMAGE_GUARD_FLAGS	4	EnumDB
+    IMAGE_GUARD_CF_INSTRUMENTED = 0x100
+    IMAGE_GUARD_CFW_INSTRUMENTED = 0x200
+    IMAGE_GUARD_CF_FUNCTION_TABLE_PRESENT = 0x400
+    IMAGE_GUARD_SECURITY_COOKIE_UNUSED = 0x800
+    IMAGE_GUARD_PROTECT_DELAYLOAD_IAT = 0x1000
+    IMAGE_GUARD_DELAYLOAD_IAT_IN_ITS_OWN_SECTION = 0x2000
+    IMAGE_GUARD_CF_EXPORT_SUPPRESSION_INFO_PRESENT = 0x4000
+    IMAGE_GUARD_CF_ENABLE_EXPORT_SUPPRESSION = 0x8000
+    IMAGE_GUARD_CF_LONGJUMP_TABLE_PRESENT = 0x10000
+    IMAGE_GUARD_RF_INSTRUMENTED = 0x20000
+    IMAGE_GUARD_RF_ENABLE = 0x40000
+    IMAGE_GUARD_RF_STRICT = 0x80000
+    IMAGE_GUARD_CF_FUNCTION_TABLE_SIZE_MASK_1 = 0x10000000
+    IMAGE_GUARD_CF_FUNCTION_TABLE_SIZE_MASK_2 = 0x20000000
+    IMAGE_GUARD_CF_FUNCTION_TABLE_SIZE_MASK_4 = 0x40000000
+    IMAGE_GUARD_CF_FUNCTION_TABLE_SIZE_MASK_8 = 0x80000000
+/PE/IMAGE_LOAD_CONFIG_CODE_INTEGRITY	12	StructureDB
+    +0x0  word  Flags
+    +0x2  word  Catalog
+    +0x4  dword  CatalogOffset
+    +0x8  dword  Reserved
+/PE/IMAGE_LOAD_CONFIG_DIRECTORY64	320	StructureDB
+    +0x0  dword  Size
+    +0x4  dword  TimeDateStamp
+    +0x8  word  MajorVersion
+    +0xa  word  MinorVersion
+    +0xc  dword  GlobalFlagsClear
+    +0x10  dword  GlobalFlagsSet
+    +0x14  dword  CriticalSectionDefaultTimeout
+    +0x18  qword  DeCommitFreeBlockThreshold
+    +0x20  qword  DeCommitTotalFreeThreshold
+    +0x28  pointer64  LockPrefixTable
+    +0x30  qword  MaximumAllocationSize
+    +0x38  qword  VirtualMemoryThreshold
+    +0x40  qword  ProcessAffinityMask
+    +0x48  dword  ProcessHeapFlags
+    +0x4c  word  CsdVersion
+    +0x4e  word  DependentLoadFlags
+    +0x50  pointer64  EditList
+    +0x58  pointer64  SecurityCookie
+    +0x60  pointer64  SEHandlerTable
+    +0x68  qword  SEHandlerCount
+    +0x70  pointer64  GuardCFCCheckFunctionPointer
+    +0x78  pointer64  GuardCFDispatchFunctionPointer
+    +0x80  pointer64  GuardCFFunctionTable
+    +0x88  qword  GuardCFFunctionCount
+    +0x90  IMAGE_GUARD_FLAGS  GuardFlags
+    +0x94  IMAGE_LOAD_CONFIG_CODE_INTEGRITY  CodeIntegrity
+    +0xa0  pointer64  GuardAddressTakenIatEntryTable
+    +0xa8  qword  GuardAddressTakenIatEntryCount
+    +0xb0  pointer64  GuardLongJumpTargetTable
+    +0xb8  qword  GuardLongJumpTargetCount
+    +0xc0  pointer64  DynamicValueRelocTable
+    +0xc8  pointer64  CHPEMetadataPointer
+    +0xd0  pointer64  GuardRFFailureRoutine
+    +0xd8  pointer64  GuardRFFailureRoutineFunctionPointer
+    +0xe0  dword  DynamicValueRelocTableOffset
+    +0xe4  word  DynamicValueRelocTableSection
+    +0xe6  word  Reserved2
+    +0xe8  pointer64  GuardRFVerifyStackPointerFunctionPointer
+    +0xf0  dword  HotPatchTableOffset
+    +0xf4  dword  Reserved3
+    +0xf8  pointer64  EnclaveConfigurationPointer
+    +0x100  pointer64  VolatileMetadataPointer
+    +0x108  pointer64  GuardEHContinuationTable
+    +0x110  qword  GuardEHContinuationCount
+    +0x118  pointer64  GuardXFGCheckFunctionPointer
+    +0x120  pointer64  GuardXFGDispatchFunctionPointer
+    +0x128  pointer64  GuardXFGTableDispatchFunctionPointer
+    +0x130  pointer64  CastGuardOsDeterminedFailureMode
+    +0x138  pointer64  GuardMemcpyFunctionPointer
+/PE/IMAGE_NT_HEADERS64	264	StructureDB
+    +0x0  char[4]  Signature
+    +0x4  IMAGE_FILE_HEADER  FileHeader
+    +0x18  IMAGE_OPTIONAL_HEADER64  OptionalHeader
+/PE/IMAGE_OPTIONAL_HEADER64	240	StructureDB
+    +0x0  word  Magic
+    +0x2  byte  MajorLinkerVersion
+    +0x3  byte  MinorLinkerVersion
+    +0x4  dword  SizeOfCode
+    +0x8  dword  SizeOfInitializedData
+    +0xc  dword  SizeOfUninitializedData
+    +0x10  ImageBaseOffset32  AddressOfEntryPoint
+    +0x14  ImageBaseOffset32  BaseOfCode
+    +0x18  pointer64  ImageBase
+    +0x20  dword  SectionAlignment
+    +0x24  dword  FileAlignment
+    +0x28  word  MajorOperatingSystemVersion
+    +0x2a  word  MinorOperatingSystemVersion
+    +0x2c  word  MajorImageVersion
+    +0x2e  word  MinorImageVersion
+    +0x30  word  MajorSubsystemVersion
+    +0x32  word  MinorSubsystemVersion
+    +0x34  dword  Win32VersionValue
+    +0x38  dword  SizeOfImage
+    +0x3c  dword  SizeOfHeaders
+    +0x40  dword  CheckSum
+    +0x44  word  Subsystem
+    +0x46  word  DllCharacteristics
+    +0x48  qword  SizeOfStackReserve
+    +0x50  qword  SizeOfStackCommit
+    +0x58  qword  SizeOfHeapReserve
+    +0x60  qword  SizeOfHeapCommit
+    +0x68  dword  LoaderFlags
+    +0x6c  dword  NumberOfRvaAndSizes
+    +0x70  IMAGE_DATA_DIRECTORY[16]  DataDirectory
+/IMAGE_RICH_HEADER	-1	PERichTableDataType
+/PE/IMAGE_SECTION_HEADER	40	StructureDB
+    +0x0  char[8]  Name
+    +0x8  Misc  Misc
+    +0xc  ImageBaseOffset32  VirtualAddress
+    +0x10  dword  SizeOfRawData
+    +0x14  dword  PointerToRawData
+    +0x18  dword  PointerToRelocations
+    +0x1c  dword  PointerToLinenumbers
+    +0x20  word  NumberOfRelocations
+    +0x22  word  NumberOfLinenumbers
+    +0x24  SectionFlags  Characteristics
+/ImageBaseOffset32	4	IBO32DataType
+/int	4	IntegerDataType
+/int *	8	PointerDB
+/crtdefs.h/lconv	152	StructureDB
+    +0x0  char *  decimal_point
+    +0x8  char *  thousands_sep
+    +0x10  char *  grouping
+    +0x18  char *  int_curr_symbol
+    +0x20  char *  currency_symbol
+    +0x28  char *  mon_decimal_point
+    +0x30  char *  mon_thousands_sep
+    +0x38  char *  mon_grouping
+    +0x40  char *  positive_sign
+    +0x48  char *  negative_sign
+    +0x50  char  int_frac_digits
+    +0x51  char  frac_digits
+    +0x52  char  p_cs_precedes
+    +0x53  char  p_sep_by_space
+    +0x54  char  n_cs_precedes
+    +0x55  char  n_sep_by_space
+    +0x56  char  p_sign_posn
+    +0x57  char  n_sign_posn
+    +0x58  wchar_t *  _W_decimal_point
+    +0x60  wchar_t *  _W_thousands_sep
+    +0x68  wchar_t *  _W_int_curr_symbol
+    +0x70  wchar_t *  _W_currency_symbol
+    +0x78  wchar_t *  _W_mon_decimal_point
+    +0x80  wchar_t *  _W_mon_thousands_sep
+    +0x88  wchar_t *  _W_positive_sign
+    +0x90  wchar_t *  _W_negative_sign
+/crtdefs.h/lconv *	8	PointerDB
+/crtdefs.h/localeinfo_struct	16	StructureDB
+    +0x0  pthreadlocinfo  locinfo
+    +0x8  pthreadmbcinfo  mbcinfo
+/crtdefs.h/localeinfo_struct *	8	PointerDB
+/crtdefs.h/localerefcount	32	StructureDB
+    +0x0  char *  locale
+    +0x8  wchar_t *  wlocale
+    +0x10  int *  refcount
+    +0x18  int *  wrefcount
+/crtdefs.h/locrefcount	32	TypedefDB
+/crtdefs.h/locrefcount[6]	192	ArrayDB
+/longlong	8	LongLongDataType
+/longlong *	8	PointerDB
+/PE/Misc	4	UnionDB
+    +0x0  dword  PhysicalAddress
+    +0x0  dword  VirtualSize
+/PEx64_UnwindInfo	-1	PEx64UnwindInfoDataType
+/pointer	8	PointerDB
+/pointer64	8	PointerDB
+/crtdefs.h/pthreadlocinfo	8	TypedefDB
+/crtdefs.h/pthreadmbcinfo	8	TypedefDB
+/qword	8	QWordDataType
+/PE/SectionFlags	4	EnumDB
+    IMAGE_SCN_TYPE_NO_PAD = 0x8
+    IMAGE_SCN_RESERVED_0001 = 0x10
+    IMAGE_SCN_CNT_CODE = 0x20
+    IMAGE_SCN_CNT_INITIALIZED_DATA = 0x40
+    IMAGE_SCN_CNT_UNINITIALIZED_DATA = 0x80
+    IMAGE_SCN_LNK_OTHER = 0x100
+    IMAGE_SCN_LNK_INFO = 0x200
+    IMAGE_SCN_RESERVED_0040 = 0x400
+    IMAGE_SCN_LNK_REMOVE = 0x800
+    IMAGE_SCN_LNK_COMDAT = 0x1000
+    IMAGE_SCN_GPREL = 0x8000
+    IMAGE_SCN_MEM_16BIT = 0x20000
+    IMAGE_SCN_MEM_PURGEABLE = 0x40000
+    IMAGE_SCN_MEM_LOCKED = 0x80000
+    IMAGE_SCN_MEM_PRELOAD = 0x100000
+    IMAGE_SCN_ALIGN_1BYTES = 0x200000
+    IMAGE_SCN_ALIGN_2BYTES = 0x300000
+    IMAGE_SCN_ALIGN_4BYTES = 0x400000
+    IMAGE_SCN_ALIGN_8BYTES = 0x500000
+    IMAGE_SCN_ALIGN_16BYTES = 0x600000
+    IMAGE_SCN_ALIGN_32BYTES = 0x700000
+    IMAGE_SCN_ALIGN_64BYTES = 0x800000
+    IMAGE_SCN_ALIGN_128BYTES = 0x900000
+    IMAGE_SCN_ALIGN_256BYTES = 0xa00000
+    IMAGE_SCN_ALIGN_512BYTES = 0xb00000
+    IMAGE_SCN_ALIGN_1024BYTES = 0xc00000
+    IMAGE_SCN_ALIGN_2048BYTES = 0xd00000
+    IMAGE_SCN_ALIGN_4096BYTES = 0xe00000
+    IMAGE_SCN_ALIGN_8192BYTES = 0x1000000
+    IMAGE_SCN_LNK_NRELOC_OVFL = 0x2000000
+    IMAGE_SCN_MEM_DISCARDABLE = 0x4000000
+    IMAGE_SCN_MEM_NOT_CACHED = 0x8000000
+    IMAGE_SCN_MEM_NOT_PAGED = 0x10000000
+    IMAGE_SCN_MEM_SHARED = 0x20000000
+    IMAGE_SCN_MEM_EXECUTE = 0x40000000
+    IMAGE_SCN_MEM_READ = 0x80000000
+/short	2	ShortDataType
+/short *	8	PointerDB
+/crtdefs.h/size_t	8	TypedefDB
+/string	-1	StringDataType
+/TerminatedCString	-1	TerminatedStringDataType
+/crtdefs.h/threadlocaleinfostruct	344	StructureDB
+    +0x0  int  refcount
+    +0x4  uint  lc_codepage
+    +0x8  uint  lc_collate_cp
+    +0xc  uint  lc_time_cp
+    +0x10  locrefcount[6]  lc_category
+    +0xd0  int  lc_clike
+    +0xd4  int  mb_cur_max
+    +0xd8  int *  lconv_intl_refcount
+    +0xe0  int *  lconv_num_refcount
+    +0xe8  int *  lconv_mon_refcount
+    +0xf0  lconv *  lconv
+    +0xf8  int *  ctype1_refcount
+    +0x100  ushort *  ctype1
+    +0x108  ushort *  pctype
+    +0x110  uchar *  pclmap
+    +0x118  uchar *  pcumap
+    +0x120  __lc_time_data *  lc_time_curr
+    +0x128  wchar_t *[6]  locale_name
+/crtdefs.h/threadlocaleinfostruct *	8	PointerDB
+/crtdefs.h/threadmbcinfostruct	552	StructureDB
+    +0x0  int  refcount
+    +0x4  int  mbcodepage
+    +0x8  int  ismbcodepage
+    +0xc  ushort[6]  mbulinfo
+    +0x18  uchar[257]  mbctype
+    +0x119  uchar[256]  mbcasemap
+    +0x220  wchar_t *  mblocalename
+/crtdefs.h/threadmbcinfostruct *	8	PointerDB
+/uchar	1	UnsignedCharDataType
+/uchar *	8	PointerDB
+/uchar[24]	24	ArrayDB
+/uchar[256]	256	ArrayDB
+/uchar[257]	257	ArrayDB
+/uchar[2]	2	ArrayDB
+/uint	4	UnsignedIntegerDataType
+/vadefs.h/uintptr_t	8	TypedefDB
+/ulonglong	8	UnsignedLongLongDataType
+/undefined *	8	PointerDB
+/undefined *64	8	PointerDB
+/undefined1	1	Undefined1DataType
+/undefined1 *	8	PointerDB
+/undefined1[16]	16	ArrayDB
+/undefined2	2	Undefined2DataType
+/undefined4	4	Undefined4DataType
+/undefined8	8	Undefined8DataType
+/undefined8 *	8	PointerDB
+/unicode	-1	UnicodeDataType
+/ushort	2	UnsignedShortDataType
+/ushort *	8	PointerDB
+/ushort[6]	12	ArrayDB
+/vadefs.h/va_list	8	TypedefDB
+/void	0	VoidDataType
+/void *64	8	PointerDB
+/void *64[11]	88	ArrayDB
+/void *64[233]	1864	ArrayDB
+/void *64[29]	232	ArrayDB
+/void *64[2]	16	ArrayDB
+/void *64[54]	432	ArrayDB
+/void *64[62]	496	ArrayDB
+/void *64[64]	512	ArrayDB
+/wchar16	2	WideChar16DataType
+/wchar16[261]	522	ArrayDB
+/wchar_t	2	WideCharDataType
+/wchar_t *	8	PointerDB
+/wchar_t *[12]	96	ArrayDB
+/wchar_t *[2]	16	ArrayDB
+/wchar_t *[6]	48	ArrayDB
+/wchar_t *[7]	56	ArrayDB
+/crtdefs.h/wint_t	2	TypedefDB
+/word	2	WordDataType
+/word[10]	20	ArrayDB
+/word[4]	8	ArrayDB

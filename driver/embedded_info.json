@@ -1,0 +1,93 @@
+{
+  "machine": "0x8664",
+  "subsystem": 1,
+  "characteristics": "0x22",
+  "dll_characteristics": "0x4160",
+  "timestamp": 1796351810,
+  "entrypoint": "0x7000",
+  "imagebase": "0x140000000",
+  "sections": [
+    {
+      "name": ".text",
+      "va": "0x1000",
+      "vsize": "0x24fe",
+      "rawptr": "0x400",
+      "rawsize": "0x2600",
+      "entropy": 6.203
+    },
+    {
+      "name": ".rdata",
+      "va": "0x4000",
+      "vsize": "0x77c",
+      "rawptr": "0x2a00",
+      "rawsize": "0x800",
+      "entropy": 3.756
+    },
+    {
+      "name": ".data",
+      "va": "0x5000",
+      "vsize": "0x320",
+      "rawptr": "0x3200",
+      "rawsize": "0x200",
+      "entropy": 0.322
+    },
+    {
+      "name": ".pdata",
+      "va": "0x6000",
+      "vsize": "0x1c8",
+      "rawptr": "0x3400",
+      "rawsize": "0x200",
+      "entropy": 3.564
+    },
+    {
+      "name": "INIT",
+      "va": "0x7000",
+      "vsize": "0x3c6",
+      "rawptr": "0x3600",
+      "rawsize": "0x400",
+      "entropy": 4.84
+    },
+    {
+      "name": ".reloc",
+      "va": "0x8000",
+      "vsize": "0x24",
+      "rawptr": "0x3a00",
+      "rawsize": "0x200",
+      "entropy": 0.0
+    }
+  ],
+  "imports": [
+    {
+      "dll": "ntoskrnl.exe",
+      "functions": [
+        "RtlInitUnicodeString",
+        "KeGetCurrentIrql",
+        "KeInitializeSpinLock",
+        "KeAcquireSpinLockAtDpcLevel",
+        "KeAcquireSpinLockRaiseToDpc",
+        "KeReleaseSpinLock",
+        "KeReleaseSpinLockFromDpcLevel",
+        "IofCompleteRequest",
+        "IoCreateDevice",
+        "IoCreateSymbolicLink",
+        "IoDeleteDevice",
+        "IoDeleteSymbolicLink",
+        "IoCreateDriver",
+        "ExAllocatePoolWithTag",
+        "ExFreePoolWithTag",
+        "IoAttachDeviceToDeviceStack",
+        "IofCallDriver",
+        "IoDetachDevice",
+        "IoGetDeviceObjectPointer",
+        "ObReferenceObjectByHandle",
+        "ObfDereferenceObject",
+        "ZwOpenFile",
+        "ZwClose",
+        "IoFileObjectType",
+        "ZwOpenKey",
+        "ZwSetValueKey",
+        "RtlAnsiCharToUnicodeChar"
+      ]
+    }
+  ]
+}

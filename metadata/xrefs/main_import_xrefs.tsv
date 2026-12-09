@@ -1,0 +1,278 @@
+function	imports
+0x1400066CF-0x1400067B3	KERNEL32.dll!WideCharToMultiByte
+0x1400067E0-0x140006B82	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateProcessW | KERNEL32.dll!GetExitCodeProcess | KERNEL32.dll!WaitForSingleObject
+0x140006C40-0x140006D36	USER32.dll!DefWindowProcW | USER32.dll!PostQuitMessage | USER32.dll!ScreenToClient
+0x14000745B-0x1400076B1	SHELL32.dll!ShellExecuteW | USER32.dll!CreateWindowExW | USER32.dll!GetSystemMetrics | USER32.dll!LoadCursorW | USER32.dll!RegisterClassExW
+0x1400076B1-0x140007D65	USER32.dll!DestroyWindow | USER32.dll!DispatchMessageW | USER32.dll!PeekMessageW | USER32.dll!ShowWindow | USER32.dll!TranslateMessage | USER32.dll!UnregisterClassW | USER32.dll!UpdateWindow
+0x140007D65-0x140007F01	USER32.dll!UnregisterClassW
+0x14000A970-0x14000AB29	KERNEL32.dll!FindClose | KERNEL32.dll!FindFirstFileW | KERNEL32.dll!FindNextFileW
+0x14000BEB0-0x14000DF87	IPHLPAPI.DLL!GetAdaptersAddresses | KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateFileW | KERNEL32.dll!DeviceIoControl | KERNEL32.dll!GetComputerNameW | KERNEL32.dll!GetEnvironmentVariableW | KERNEL32.dll!GetSystemFirmwareTable | KERNEL32.dll!GetVolumeInformationW | KERNEL32.dll!GetWindowsDirectoryW
+0x14000E390-0x14000E408	ADVAPI32.dll!LookupPrivilegeValueW | ADVAPI32.dll!OpenProcessToken | KERNEL32.dll!GetCurrentProcess
+0x14000E408-0x14000E450	ADVAPI32.dll!AdjustTokenPrivileges | KERNEL32.dll!CloseHandle | KERNEL32.dll!GetLastError
+0x14000E4A0-0x14000E6F2	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegEnumKeyExW | ADVAPI32.dll!RegOpenKeyExW
+0x14000E870-0x14000E92C	KERNEL32.dll!GetDriveTypeW | KERNEL32.dll!GetLogicalDrives
+0x14000E930-0x14000E9B7	KERNEL32.dll!GetSystemDirectoryA
+0x14000F110-0x14000F509	KERNEL32.dll!DeleteFileW | KERNEL32.dll!FindClose | KERNEL32.dll!FindFirstFileW | KERNEL32.dll!FindNextFileW | KERNEL32.dll!RemoveDirectoryW | KERNEL32.dll!SetFileAttributesW
+0x14000F5B0-0x14000F7E6	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegQueryValueExW
+0x14000F7F0-0x14000FAC7	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegQueryValueExW | ADVAPI32.dll!RegSetValueExW
+0x14000FAD0-0x14000FB60	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegSetValueExW
+0x14000FB60-0x14000FBF0	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegSetValueExW
+0x14000FBF0-0x14000FCF9	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegCreateKeyExW | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegSetValueExW
+0x14000FFD0-0x140011FEA	ADVAPI32.dll!RegDeleteTreeW | KERNEL32.dll!GetWindowsDirectoryW | ole32.dll!CoTaskMemFree
+0x140011FF0-0x14001443D	KERNEL32.dll!CloseHandle | KERNEL32.dll!FindClose | KERNEL32.dll!FindFirstFileW | KERNEL32.dll!FindNextFileW | KERNEL32.dll!GetEnvironmentVariableW | KERNEL32.dll!GetWindowsDirectoryW
+0x140014440-0x1400145AD	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateProcessW | KERNEL32.dll!WaitForSingleObject
+0x1400145B0-0x140014851	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateFileW | KERNEL32.dll!FlushFileBuffers | KERNEL32.dll!GetFileSizeEx | KERNEL32.dll!WriteFile
+0x140014CD0-0x140015A58	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegCreateKeyExW | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegSetValueExW | KERNEL32.dll!SetComputerNameExW | KERNEL32.dll!SetComputerNameW | KERNEL32.dll!SetEnvironmentVariableW | USER32.dll!SendMessageTimeoutW
+0x140015A60-0x140017E59	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegCreateKeyExW | ADVAPI32.dll!RegDeleteTreeW | ADVAPI32.dll!RegDeleteValueW | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegQueryValueExW | ADVAPI32.dll!RegSetValueExW
+0x140017E60-0x140019DED	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegCreateKeyExW | ADVAPI32.dll!RegDeleteValueW | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegSetValueExW
+0x14001FEB0-0x140020455	KERNEL32.dll!Sleep
+0x140020460-0x140021077	KERNEL32.dll!GetLastError | WINHTTP.dll!WinHttpCloseHandle | WINHTTP.dll!WinHttpConnect | WINHTTP.dll!WinHttpOpen | WINHTTP.dll!WinHttpOpenRequest | WINHTTP.dll!WinHttpQueryDataAvailable | WINHTTP.dll!WinHttpQueryHeaders | WINHTTP.dll!WinHttpReadData | WINHTTP.dll!WinHttpReceiveResponse | WINHTTP.dll!WinHttpSendRequest | WINHTTP.dll!WinHttpSetTimeouts
+0x1400255FF-0x1400256A5	KERNEL32.dll!MultiByteToWideChar
+0x1400273B0-0x14002755F	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegQueryValueExW
+0x1400283E0-0x14002845A	KERNEL32.dll!CreateFileW
+0x14002845A-0x14002859D	KERNEL32.dll!CloseHandle | KERNEL32.dll!DeviceIoControl
+0x140028A00-0x1400294E4	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateFileW | KERNEL32.dll!DeviceIoControl | KERNEL32.dll!GetLastError | KERNEL32.dll!ReadFile | KERNEL32.dll!SetFilePointer | KERNEL32.dll!WriteFile
+0x140029610-0x1400299BF	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegDeleteValueW | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegSetValueExW
+0x1400299C0-0x140029D1A	ADVAPI32.dll!RegQueryValueExW
+0x140029E00-0x140029E46	SETUPAPI.dll!SetupDiGetClassDevsW
+0x140029E46-0x140029E7B	SETUPAPI.dll!SetupDiEnumDeviceInfo
+0x140029E7B-0x14002A04D	SETUPAPI.dll!SetupDiCallClassInstaller | SETUPAPI.dll!SetupDiEnumDeviceInfo | SETUPAPI.dll!SetupDiGetDeviceInstanceIdW | SETUPAPI.dll!SetupDiSetClassInstallParamsW
+0x14002A04D-0x14002A062	SETUPAPI.dll!SetupDiDestroyDeviceInfoList
+0x14002B4C0-0x14002B523	KERNEL32.dll!DeleteFileW | KERNEL32.dll!MoveFileExW | KERNEL32.dll!SetFileAttributesW
+0x14002B530-0x14002BAED	KERNEL32.dll!DeleteFileW | KERNEL32.dll!FindClose | KERNEL32.dll!FindFirstFileW | KERNEL32.dll!FindNextFileW | KERNEL32.dll!RemoveDirectoryW | KERNEL32.dll!SetFileAttributesW
+0x14002BAF0-0x14002BEDB	KERNEL32.dll!GetEnvironmentVariableW | KERNEL32.dll!GetWindowsDirectoryW | ole32.dll!CoTaskMemFree
+0x14002BEE0-0x14002CCA9	KERNEL32.dll!GetFileAttributesW
+0x14002CE80-0x14002DA3C	KERNEL32.dll!FindClose | KERNEL32.dll!FindFirstFileW | KERNEL32.dll!FindNextFileW | KERNEL32.dll!GetFileAttributesW
+0x14002DA40-0x14002E1C3	KERNEL32.dll!DeleteFileW | KERNEL32.dll!FindClose | KERNEL32.dll!FindFirstFileW | KERNEL32.dll!FindNextFileW | KERNEL32.dll!GetFileAttributesW | KERNEL32.dll!MoveFileExW | KERNEL32.dll!SetFileAttributesW
+0x14002E440-0x14002E80C	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateFileW | KERNEL32.dll!GetFileSize | KERNEL32.dll!ReadFile
+0x14002E810-0x14002EF50	KERNEL32.dll!GetFileAttributesW | KERNEL32.dll!GetLastError
+0x14002EF50-0x14002F9A9	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegDeleteTreeW | ADVAPI32.dll!RegOpenKeyExW
+0x14002F9B0-0x14002FC9E	KERNEL32.dll!GetModuleFileNameW
+0x14002FCA0-0x1400303A3	KERNEL32.dll!GetFileAttributesW
+0x1400303B0-0x140030873	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegQueryValueExW | KERNEL32.dll!GetFileAttributesW
+0x1400313B0-0x1400313F4	ADVAPI32.dll!OpenProcessToken | KERNEL32.dll!GetCurrentProcess
+0x1400313F4-0x14003142A	ADVAPI32.dll!GetTokenInformation | KERNEL32.dll!CloseHandle
+0x140031440-0x1400314B5	KERNEL32.dll!CreateFileW | KERNEL32.dll!GetLastError
+0x1400314C0-0x140031ADE	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreatePipe | KERNEL32.dll!CreateProcessW | KERNEL32.dll!ReadFile | KERNEL32.dll!WaitForSingleObject
+0x140031AE0-0x140031B2E	KERNEL32.dll!DeviceIoControl
+0x140031B30-0x140032040	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegSetValueExW
+0x140032440-0x140032B1E	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegEnumKeyExW | ADVAPI32.dll!RegEnumValueW | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegQueryInfoKeyW
+0x140032B20-0x140032CF8	KERNEL32.dll!GetFileAttributesW
+0x140032D00-0x140032FF6	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateFileW | KERNEL32.dll!GetFileSize | KERNEL32.dll!ReadFile
+0x140033000-0x140033264	KERNEL32.dll!CreateDirectoryW | KERNEL32.dll!GetEnvironmentVariableW | ole32.dll!CoTaskMemFree
+0x140033270-0x1400338DF	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExW
+0x1400338E0-0x140033B0F	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateFileW | KERNEL32.dll!WriteFile
+0x140033CE0-0x140033F83	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegQueryValueExW
+0x140033F90-0x1400346BF	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegCreateKeyExW | ADVAPI32.dll!RegSetValueExW | KERNEL32.dll!GetSystemTimeAsFileTime | KERNEL32.dll!GetTickCount64 | ole32.dll!CoCreateGuid
+0x1400349E0-0x140034A9D	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegCreateKeyExW | ADVAPI32.dll!RegSetValueExW
+0x140034AA0-0x14003639F	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegCreateKeyExW | ADVAPI32.dll!RegSetValueExW
+0x140036400-0x140036549	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegDeleteTreeW | ADVAPI32.dll!RegOpenKeyExW
+0x1400367F0-0x1400372A9	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegCreateKeyExW | ADVAPI32.dll!RegDeleteTreeW | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegSetValueExW
+0x140037850-0x140037DEC	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegQueryValueExW
+0x140038FF0-0x140039EAF	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegCreateKeyExW | ADVAPI32.dll!RegDeleteValueW | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegSetValueExW
+0x140039ED0-0x14003A04B	KERNEL32.dll!CreateDirectoryW | KERNEL32.dll!GetFileAttributesW
+0x14003A3D0-0x14003AFF7	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateFileW | KERNEL32.dll!FindClose | KERNEL32.dll!FindFirstFileW | KERNEL32.dll!FindNextFileW | KERNEL32.dll!ReadFile | KERNEL32.dll!SetFilePointer | KERNEL32.dll!WriteFile
+0x14003B000-0x14003BF76	KERNEL32.dll!GetEnvironmentVariableW | KERNEL32.dll!GetFileAttributesW
+0x14003C200-0x14003C3C4	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateFileW | KERNEL32.dll!WriteFile
+0x14003C3D0-0x14003C5E3	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegEnumKeyExW | ADVAPI32.dll!RegOpenKeyExW
+0x14003C700-0x14003C800	ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegQueryValueExW | ADVAPI32.dll!RegSetValueExW
+0x14003C800-0x14003C9B8	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegEnumKeyExW | KERNEL32.dll!lstrlenW
+0x14003C9E0-0x14003CA44	ADVAPI32.dll!RegOpenKeyExW
+0x14003CA44-0x14003CC88	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegEnumKeyExW | ADVAPI32.dll!RegGetValueW | ADVAPI32.dll!RegSetValueExW | KERNEL32.dll!lstrlenW
+0x14003CCB0-0x14003CDAD	ADVAPI32.dll!RegOpenKeyExW
+0x14003CDFB-0x14003CE68	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegSetValueW
+0x14003CE70-0x14003CECF	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegDeleteValueW | ADVAPI32.dll!RegOpenKeyExW
+0x14003CF80-0x14003CFE3	ADVAPI32.dll!RegDeleteKeyW | ADVAPI32.dll!RegOpenKeyExW
+0x14003CFE3-0x14003D18C	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegDeleteKeyW | ADVAPI32.dll!RegEnumKeyExW | KERNEL32.dll!lstrlenW
+0x14003D1B0-0x14003D2AF	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegGetValueW | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegSetValueW
+0x14003D540-0x14003F25F	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegDeleteValueW | ADVAPI32.dll!RegGetValueW | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!RegSetValueW | USER32.dll!wsprintfW
+0x14003F2B0-0x14003F450	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegGetValueW | ADVAPI32.dll!RegOpenKeyExW | ADVAPI32.dll!SetKernelObjectSecurity | KERNEL32.dll!CloseHandle | KERNEL32.dll!DuplicateHandle | KERNEL32.dll!GetCurrentProcess | KERNEL32.dll!OpenProcess
+0x14003F450-0x14003F90D	KERNEL32.dll!CloseHandle | KERNEL32.dll!GetCurrentProcess | KERNEL32.dll!GetModuleHandleA | KERNEL32.dll!GetProcAddress | KERNEL32.dll!OpenProcess
+0x14003F910-0x14003FB17	KERNEL32.dll!GetModuleHandleA | KERNEL32.dll!GetProcAddress
+0x14003FE00-0x14003FE80	KERNEL32.dll!GetCurrentProcessId | KERNEL32.dll!GetCurrentThreadId
+0x14003FE80-0x1400401A1	KERNEL32.dll!VirtualAlloc | KERNEL32.dll!VirtualFree
+0x1400406D0-0x1400408D9	KERNEL32.dll!GetModuleHandleA | KERNEL32.dll!GetProcAddress
+0x1400408E0-0x140040AEB	KERNEL32.dll!GetModuleHandleA | KERNEL32.dll!GetProcAddress
+0x140040AF0-0x140040CF8	KERNEL32.dll!GetModuleHandleA | KERNEL32.dll!GetProcAddress
+0x140040D00-0x140040EE1	KERNEL32.dll!GetModuleHandleA | KERNEL32.dll!GetProcAddress
+0x140040EF0-0x1400410D1	KERNEL32.dll!GetModuleHandleA | KERNEL32.dll!GetProcAddress
+0x1400410E0-0x1400412F0	KERNEL32.dll!GetModuleHandleA | KERNEL32.dll!GetProcAddress
+0x1400412F0-0x1400414FC	KERNEL32.dll!GetModuleHandleA | KERNEL32.dll!GetProcAddress
+0x140041500-0x140041708	KERNEL32.dll!GetModuleHandleA | KERNEL32.dll!GetProcAddress
+0x140041710-0x140041917	KERNEL32.dll!GetModuleHandleA | KERNEL32.dll!GetProcAddress
+0x140042861-0x140042948	KERNEL32.dll!GetModuleHandleA
+0x140043260-0x1400434A0	KERNEL32.dll!GetCurrentProcessId | KERNEL32.dll!VirtualAlloc | KERNEL32.dll!VirtualFree
+0x140045152-0x1400451BC	KERNEL32.dll!VirtualAlloc | KERNEL32.dll!VirtualFree
+0x1400451BC-0x1400452F9	KERNEL32.dll!VirtualFree
+0x140045325-0x1400453D1	KERNEL32.dll!VirtualFree
+0x1400453E0-0x14004587F	KERNEL32.dll!GetCurrentThreadId | KERNEL32.dll!Sleep
+0x1400461A0-0x140046621	KERNEL32.dll!GetFileAttributesW
+0x140047660-0x1400479AE	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExA | ADVAPI32.dll!RegQueryValueExA | KERNEL32.dll!GetPhysicallyInstalledSystemMemory | KERNEL32.dll!GlobalMemoryStatusEx
+0x140047C0E-0x140047C7A	KERNEL32.dll!CloseHandle
+0x140047C80-0x140047D7F	KERNEL32.dll!DeviceIoControl
+0x140047D90-0x1400483B7	KERNEL32.dll!GetCurrentProcessId | KERNEL32.dll!GetTickCount64 | KERNEL32.dll!VirtualLock | KERNEL32.dll!VirtualUnlock
+0x140048970-0x140048A20	KERNEL32.dll!DeviceIoControl
+0x140048A20-0x140048D4A	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegCreateKeyExA | ADVAPI32.dll!RegOpenKeyExA | ADVAPI32.dll!RegQueryValueExA | ADVAPI32.dll!RegSetValueExA
+0x140048D50-0x140048DAD	KERNEL32.dll!DeviceIoControl
+0x140048DB0-0x1400492C7	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyExA | ADVAPI32.dll!RegQueryValueExA
+0x1400494E0-0x1400495C1	KERNEL32.dll!CreateFileW
+0x140049610-0x1400496C3	KERNEL32.dll!DeviceIoControl
+0x140049CE0-0x140049DAC	KERNEL32.dll!DeviceIoControl
+0x14004BA50-0x14004CC6D	ADVAPI32.dll!RegDeleteTreeW
+0x14004CC70-0x14004DA23	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegCreateKeyW | ADVAPI32.dll!RegDeleteTreeW | ADVAPI32.dll!RegSetKeyValueW | KERNEL32.dll!GetModuleHandleA
+0x14004DA30-0x14004E39B	ADVAPI32.dll!RegCloseKey | ADVAPI32.dll!RegOpenKeyW | KERNEL32.dll!GetModuleHandleA
+0x140051060-0x140051144	KERNEL32.dll!GetTempPathW
+0x140051150-0x14005120E	KERNEL32.dll!VirtualAlloc | KERNEL32.dll!VirtualFree
+0x14005120E-0x140051330	KERNEL32.dll!VirtualFree
+0x140051347-0x1400513AF	KERNEL32.dll!VirtualFree
+0x14005A67C-0x14005A69E	KERNEL32.dll!OutputDebugStringA
+0x14005E160-0x14005E343	KERNEL32.dll!MultiByteToWideChar
+0x1400671D0-0x140067224	USER32.dll!OpenClipboard
+0x140067224-0x140067250	USER32.dll!CloseClipboard | USER32.dll!GetClipboardData
+0x140067250-0x14006729D	KERNEL32.dll!GlobalLock
+0x14006729D-0x1400672F5	KERNEL32.dll!WideCharToMultiByte
+0x1400672F5-0x140067321	KERNEL32.dll!GlobalUnlock | USER32.dll!CloseClipboard
+0x140067330-0x14006749C	KERNEL32.dll!MultiByteToWideChar | SHELL32.dll!ShellExecuteW
+0x1400674A0-0x1400674B9	USER32.dll!OpenClipboard
+0x1400674B9-0x140067569	KERNEL32.dll!GlobalAlloc | KERNEL32.dll!GlobalFree | KERNEL32.dll!GlobalLock | KERNEL32.dll!GlobalUnlock | KERNEL32.dll!MultiByteToWideChar | USER32.dll!CloseClipboard | USER32.dll!EmptyClipboard | USER32.dll!SetClipboardData
+0x1400A4EB0-0x1400A4EEB	USER32.dll!GetMessageExtraInfo
+0x1400A4F00-0x1400A4F8D	KERNEL32.dll!QueryPerformanceCounter | KERNEL32.dll!QueryPerformanceFrequency
+0x1400A4F8D-0x1400A50A9	KERNEL32.dll!GetLocaleInfoA | KERNEL32.dll!LoadLibraryA | USER32.dll!GetKeyboardLayout
+0x1400A50A9-0x1400A50E1	KERNEL32.dll!GetProcAddress
+0x1400A5730-0x1400A59F7	KERNEL32.dll!QueryPerformanceCounter | USER32.dll!ClientToScreen | USER32.dll!GetClientRect | USER32.dll!GetCursorPos | USER32.dll!GetForegroundWindow | USER32.dll!GetKeyState | USER32.dll!ScreenToClient | USER32.dll!SetCursorPos
+0x1400A5A00-0x1400A5A87	KERNEL32.dll!FreeLibrary
+0x1400A5F80-0x1400A5FBE	KERNEL32.dll!GetLocaleInfoA | USER32.dll!GetKeyboardLayout
+0x1400A5FC0-0x1400A6168	USER32.dll!LoadCursorW | USER32.dll!SetCursor
+0x1400A61C0-0x1400A6A9B	KERNEL32.dll!IsDBCSLeadByte | KERNEL32.dll!MultiByteToWideChar | USER32.dll!DefWindowProcW | USER32.dll!GetCapture | USER32.dll!GetKeyState | USER32.dll!IsWindowUnicode | USER32.dll!ReleaseCapture | USER32.dll!ScreenToClient | USER32.dll!SetCapture | USER32.dll!TrackMouseEvent
+0x1400A6AE0-0x1400A6B00	KERNEL32.dll!CloseHandle
+0x1400A6B10-0x1400A6B9B	KERNEL32.dll!AcquireSRWLockExclusive | KERNEL32.dll!GetCurrentThreadId
+0x1400A6BA0-0x1400A6BC1	KERNEL32.dll!ReleaseSRWLockExclusive
+0x1400A8D00-0x1400A8DD4	KERNEL32.dll!FormatMessageA | KERNEL32.dll!GetLocaleInfoEx
+0x1400A8E50-0x1400A8ECD	KERNEL32.dll!GetLastError | KERNEL32.dll!SetFileInformationByHandle
+0x1400A8ED0-0x1400A8EF0	KERNEL32.dll!FindNextFileW | KERNEL32.dll!GetLastError
+0x1400A8EF0-0x1400A8F0F	KERNEL32.dll!FindClose
+0x1400A8F10-0x1400A8F97	KERNEL32.dll!FindClose | KERNEL32.dll!FindFirstFileExW | KERNEL32.dll!GetLastError
+0x1400A8FA0-0x1400A92C7	KERNEL32.dll!CloseHandle | KERNEL32.dll!FindClose | KERNEL32.dll!FindFirstFileW | KERNEL32.dll!GetFileAttributesExW | KERNEL32.dll!GetFileInformationByHandleEx | KERNEL32.dll!GetLastError
+0x1400A92D0-0x1400A934B	KERNEL32.dll!CreateFile2 | KERNEL32.dll!GetLastError
+0x1400A9350-0x1400A9688	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateFile2 | KERNEL32.dll!GetFileInformationByHandleEx | KERNEL32.dll!GetLastError | KERNEL32.dll!SetFileInformationByHandle
+0x1400AA2D0-0x1400AA2E5	KERNEL32.dll!WakeAllConditionVariable
+0x1400AA330-0x1400AA36B	KERNEL32.dll!EncodePointer
+0x1400AA370-0x1400AA66F	KERNEL32.dll!LCMapStringEx | KERNEL32.dll!MultiByteToWideChar | KERNEL32.dll!WideCharToMultiByte
+0x1400AAD70-0x1400AADAC	KERNEL32.dll!AcquireSRWLockExclusive | KERNEL32.dll!ReleaseSRWLockExclusive | KERNEL32.dll!WakeAllConditionVariable
+0x1400AADB0-0x1400AAE19	KERNEL32.dll!AcquireSRWLockExclusive | KERNEL32.dll!ReleaseSRWLockExclusive | KERNEL32.dll!WakeAllConditionVariable
+0x1400AAE20-0x1400AAEBC	KERNEL32.dll!AcquireSRWLockExclusive | KERNEL32.dll!ReleaseSRWLockExclusive | KERNEL32.dll!SleepConditionVariableSRW
+0x1400AB4D0-0x1400AB527	KERNEL32.dll!GetStartupInfoW
+0x1400AB540-0x1400AB58F	KERNEL32.dll!GetModuleHandleW
+0x1400AB600-0x1400AB664	KERNEL32.dll!IsProcessorFeaturePresent
+0x1400AB670-0x1400AB723	KERNEL32.dll!GetCurrentProcessId | KERNEL32.dll!GetCurrentThreadId | KERNEL32.dll!GetSystemTimeAsFileTime | KERNEL32.dll!QueryPerformanceCounter
+0x1400AB950-0x1400ABA02	KERNEL32.dll!RaiseException | ntdll.dll!RtlPcToFileHeader
+0x1400ABC67-0x1400ABD30	ntdll.dll!RtlLookupFunctionEntry
+0x1400ABE0B-0x1400ABEBB	ntdll.dll!RtlLookupFunctionEntry
+0x1400AC1B0-0x1400AC2DE	ntdll.dll!RtlUnwindEx
+0x1400AC2E0-0x1400AC456	ntdll.dll!RtlUnwindEx
+0x1400ACDB0-0x1400ACFB9	ntdll.dll!RtlUnwindEx
+0x1400AD110-0x1400AD1D6	KERNEL32.dll!FlsGetValue | KERNEL32.dll!FlsSetValue | KERNEL32.dll!GetLastError | KERNEL32.dll!SetLastError
+0x1400AD1F9-0x1400AD239	KERNEL32.dll!FlsGetValue | KERNEL32.dll!GetLastError | KERNEL32.dll!SetLastError
+0x1400AD240-0x1400AD2A2	KERNEL32.dll!FlsAlloc | KERNEL32.dll!FlsFree | KERNEL32.dll!FlsSetValue
+0x1400AD2B0-0x1400AD2D6	KERNEL32.dll!FlsFree
+0x1400AE7C4-0x1400AE8B2	KERNEL32.dll!EncodePointer
+0x1400AEA63-0x1400AED37	KERNEL32.dll!EncodePointer
+0x1400AF630-0x1400AF82A	KERNEL32.dll!RaiseException
+0x1400AF830-0x1400AFA67	KERNEL32.dll!RaiseException
+0x1400B08F0-0x1400B0977	KERNEL32.dll!DeleteCriticalSection | KERNEL32.dll!InitializeCriticalSectionEx
+0x1400B0990-0x1400B09BF	KERNEL32.dll!DeleteCriticalSection
+0x1400B0B18-0x1400B0B7D	KERNEL32.dll!ExitThread | KERNEL32.dll!GetLastError
+0x1400B0B80-0x1400B0BE1	KERNEL32.dll!CloseHandle | KERNEL32.dll!ExitThread | KERNEL32.dll!FreeLibraryAndExitThread
+0x1400B0BE4-0x1400B0C45	KERNEL32.dll!GetModuleHandleExW
+0x1400B0C48-0x1400B0D26	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateThread | KERNEL32.dll!FreeLibrary | KERNEL32.dll!GetLastError
+0x1400B20BF-0x1400B2108	KERNEL32.dll!GetLastError | KERNEL32.dll!SetLastError
+0x1400B7828-0x1400B7883	KERNEL32.dll!DeleteCriticalSection
+0x1400B9D00-0x1400B9D27	KERNEL32.dll!DeleteFileW | KERNEL32.dll!GetLastError
+0x1400B9D28-0x1400B9D99	KERNEL32.dll!GetSystemTimeAsFileTime
+0x1400BA2E8-0x1400BA46E	KERNEL32.dll!ReadFile
+0x1400C11B8-0x1400C120E	KERNEL32.dll!IsProcessorFeaturePresent
+0x1400C1274-0x1400C18B8	KERNEL32.dll!GetCPInfo
+0x1400C1968-0x1400C199F	KERNEL32.dll!DeleteCriticalSection
+0x1400C19BC-0x1400C19D7	KERNEL32.dll!EnterCriticalSection
+0x1400C3A88-0x1400C3C25	KERNEL32.dll!GetLastError
+0x1400C3FF0-0x1400C40D3	KERNEL32.dll!GetModuleHandleW
+0x1400C40D4-0x1400C4101	KERNEL32.dll!ExitProcess | KERNEL32.dll!GetCurrentProcess | KERNEL32.dll!TerminateProcess
+0x1400C4104-0x1400C4168	KERNEL32.dll!FreeLibrary | KERNEL32.dll!GetModuleHandleExW | KERNEL32.dll!GetProcAddress
+0x1400C43E8-0x1400C4561	KERNEL32.dll!GetModuleFileNameW
+0x1400C5820-0x1400C58D5	KERNEL32.dll!GetLastError | KERNEL32.dll!SetLastError
+0x1400C59A0-0x1400C5A30	KERNEL32.dll!GetLastError | KERNEL32.dll!SetLastError
+0x1400C5B00-0x1400C5B6A	KERNEL32.dll!GetLastError | KERNEL32.dll!SetLastError
+0x1400C5B6C-0x1400C5BB8	KERNEL32.dll!GetLastError | KERNEL32.dll!SetLastError
+0x1400C5BB8-0x1400C5D25	KERNEL32.dll!IsDebuggerPresent | KERNEL32.dll!SetUnhandledExceptionFilter | KERNEL32.dll!UnhandledExceptionFilter | ntdll.dll!RtlCaptureContext | ntdll.dll!RtlLookupFunctionEntry | ntdll.dll!RtlVirtualUnwind
+0x1400C5EA4-0x1400C5EEB	KERNEL32.dll!GetCurrentProcess | KERNEL32.dll!IsProcessorFeaturePresent | KERNEL32.dll!TerminateProcess
+0x1400C5EF0-0x1400C5F65	KERNEL32.dll!HeapAlloc
+0x1400C5F70-0x1400C5FAC	KERNEL32.dll!GetLastError | KERNEL32.dll!HeapFree
+0x1400C5FDC-0x1400C6036	KERNEL32.dll!EnumSystemLocalesW
+0x1400C6070-0x1400C6222	KERNEL32.dll!FreeLibrary | KERNEL32.dll!GetLastError | KERNEL32.dll!GetProcAddress | KERNEL32.dll!LoadLibraryExW | KERNEL32.dll!VirtualProtect
+0x1400C6328-0x1400C63E9	KERNEL32.dll!CompareStringW
+0x1400C64BC-0x1400C6550	KERNEL32.dll!GetLocaleInfoW
+0x1400C6550-0x1400C65C0	KERNEL32.dll!GetUserDefaultLCID
+0x1400C65C8-0x1400C662F	KERNEL32.dll!IsValidLocale
+0x1400C66B8-0x1400C67AA	KERNEL32.dll!LCMapStringW
+0x1400C6AC0-0x1400C6AF0	KERNEL32.dll!VirtualProtect
+0x1400C6B34-0x1400C6B75	KERNEL32.dll!FreeLibrary
+0x1400C6EC0-0x1400C6F1E	KERNEL32.dll!HeapAlloc
+0x1400C7D18-0x1400C7EC8	KERNEL32.dll!GetLastError
+0x1400C8714-0x1400C8811	KERNEL32.dll!GetFileType | KERNEL32.dll!GetStartupInfoW
+0x1400C8814-0x1400C891C	KERNEL32.dll!GetFileType | KERNEL32.dll!GetStdHandle
+0x1400C8998-0x1400C8A4A	KERNEL32.dll!DeleteCriticalSection
+0x1400C8C64-0x1400C8D31	KERNEL32.dll!CloseHandle | KERNEL32.dll!GetLastError
+0x1400C8E94-0x1400C8F1F	KERNEL32.dll!FlushFileBuffers | KERNEL32.dll!GetLastError
+0x1400C8FB4-0x1400C9447	KERNEL32.dll!GetConsoleOutputCP | KERNEL32.dll!GetLastError | KERNEL32.dll!WriteFile
+0x1400C9448-0x1400C954F	KERNEL32.dll!GetLastError | KERNEL32.dll!WriteFile
+0x1400C9550-0x1400C966B	KERNEL32.dll!GetLastError | KERNEL32.dll!WriteFile
+0x1400C966C-0x1400C97E0	KERNEL32.dll!GetLastError | KERNEL32.dll!WriteFile
+0x1400C9998-0x1400C9CC7	KERNEL32.dll!GetConsoleMode | KERNEL32.dll!GetLastError | KERNEL32.dll!WriteFile
+0x1400C9F2C-0x1400C9FB4	KERNEL32.dll!GetFileSizeEx | KERNEL32.dll!SetFilePointerEx
+0x1400CA080-0x1400CA27B	KERNEL32.dll!ReadFile
+0x1400CA27C-0x1400CA5AB	KERNEL32.dll!GetLastError | KERNEL32.dll!ReadFile
+0x1400CA6CC-0x1400CAB2B	KERNEL32.dll!GetConsoleMode | KERNEL32.dll!GetLastError | KERNEL32.dll!ReadConsoleW | KERNEL32.dll!ReadFile
+0x1400CAC4C-0x1400CACFB	KERNEL32.dll!GetLastError | KERNEL32.dll!SetFilePointerEx
+0x1400CB290-0x1400CB30A	KERNEL32.dll!HeapReAlloc
+0x1400CB8D4-0x1400CBB44	KERNEL32.dll!CloseHandle | KERNEL32.dll!GetExitCodeProcess | KERNEL32.dll!GetLastError | KERNEL32.dll!WaitForSingleObject
+0x1400CC10C-0x1400CC1C9	KERNEL32.dll!GetFileAttributesExW | KERNEL32.dll!GetLastError
+0x1400CD5DC-0x1400CD764	KERNEL32.dll!GetTimeZoneInformation
+0x1400CE8C0-0x1400CEA88	KERNEL32.dll!GetLastError
+0x1400CEA88-0x1400CEC17	KERNEL32.dll!GetStringTypeW
+0x1400D07B4-0x1400D0831	KERNEL32.dll!GetACP | KERNEL32.dll!GetOEMCP
+0x1400D08CC-0x1400D0AC1	KERNEL32.dll!GetCPInfo
+0x1400D0E68-0x1400D1130	KERNEL32.dll!GetCPInfo | KERNEL32.dll!IsValidCodePage
+0x1400D18E8-0x1400D1B61	KERNEL32.dll!GetACP | KERNEL32.dll!IsValidCodePage
+0x1400D1B64-0x1400D1C4C	KERNEL32.dll!GetLocaleInfoW
+0x1400D1C4C-0x1400D1D19	KERNEL32.dll!EnumSystemLocalesW
+0x1400D1D1C-0x1400D1DB2	KERNEL32.dll!EnumSystemLocalesW
+0x1400D1DB4-0x1400D1FF7	KERNEL32.dll!GetLocaleInfoW
+0x1400D1FF8-0x1400D2100	KERNEL32.dll!GetLocaleInfoW
+0x1400D2150-0x1400D2202	KERNEL32.dll!GetACP | KERNEL32.dll!GetLocaleInfoW
+0x1400D2204-0x1400D22BE	KERNEL32.dll!GetLocaleInfoW
+0x1400D2348-0x1400D25C8	KERNEL32.dll!EnumSystemLocalesW | KERNEL32.dll!GetLocaleInfoW | KERNEL32.dll!GetUserDefaultLCID | KERNEL32.dll!IsValidCodePage | KERNEL32.dll!IsValidLocale
+0x1400D26E8-0x1400D28E0	KERNEL32.dll!GetLastError
+0x1400D2A9C-0x1400D2DDB	KERNEL32.dll!GetLastError
+0x1400D2ED0-0x1400D31DA	KERNEL32.dll!RaiseException
+0x1400D3244-0x1400D3322	KERNEL32.dll!WideCharToMultiByte
+0x1400D336C-0x1400D3769	KERNEL32.dll!FindClose | KERNEL32.dll!FindFirstFileExW | KERNEL32.dll!FindNextFileW
+0x1400D38FC-0x1400D3921	KERNEL32.dll!GetCommandLineA | KERNEL32.dll!GetCommandLineW
+0x1400D3924-0x1400D3A32	KERNEL32.dll!FreeEnvironmentStringsW | KERNEL32.dll!GetEnvironmentStringsW
+0x1400D3A34-0x1400D3AD0	KERNEL32.dll!FreeEnvironmentStringsW | KERNEL32.dll!GetEnvironmentStringsW
+0x1400D3E28-0x1400D418C	KERNEL32.dll!SetEnvironmentVariableW
+0x1400D4440-0x1400D445C	KERNEL32.dll!GetProcessHeap
+0x1400D45FC-0x1400D464C	KERNEL32.dll!DeleteCriticalSection
+0x1400D471C-0x1400D47DB	KERNEL32.dll!SetStdHandle
+0x1400D4804-0x1400D4942	KERNEL32.dll!EnterCriticalSection | KERNEL32.dll!LeaveCriticalSection
+0x1400D4944-0x1400D49FE	KERNEL32.dll!SetStdHandle
+0x1400D6A20-0x1400D6CD7	KERNEL32.dll!CreateProcessW
+0x1400D75CC-0x1400D79DF	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateFileW | KERNEL32.dll!GetFileType | KERNEL32.dll!GetLastError
+0x1400D815C-0x1400D82FB	KERNEL32.dll!SetEnvironmentVariableW
+0x1400D8300-0x1400D8339	KERNEL32.dll!HeapSize
+0x1400D8B2C-0x1400D8B7E	KERNEL32.dll!CreateFileW
+0x1400D8B80-0x1400D8B9C	KERNEL32.dll!CloseHandle
+0x1400D8B9C-0x1400D8C5A	KERNEL32.dll!CloseHandle | KERNEL32.dll!CreateFileW | KERNEL32.dll!GetLastError | KERNEL32.dll!WriteConsoleW
+0x1400D8D1C-0x1400D90AB	KERNEL32.dll!GetCPInfo
+0x1400D91D0-0x1400D935E	KERNEL32.dll!GetLastError | KERNEL32.dll!SetEndOfFile
+0x1400D9810-0x1400D983A	ntdll.dll!RtlUnwind
+0x1400DE240-0x1400DE292	KERNEL32.dll!DecodePointer

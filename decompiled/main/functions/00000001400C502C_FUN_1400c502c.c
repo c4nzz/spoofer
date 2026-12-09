@@ -1,0 +1,17 @@
+// FUN_1400c502c @ 1400c502c  size=0x5b
+
+undefined1 FUN_1400c502c(void)
+
+{
+  FUN_1400c5f70(DAT_14014cf60);
+  DAT_14014cf60 = (LPVOID)0x0;
+  FUN_1400c5f70(DAT_14014cf68);
+  DAT_14014cf68 = (LPVOID)0x0;
+  FUN_1400c5f70(DAT_14014d4b8);
+  DAT_14014d4b8 = (LPVOID)0x0;
+  FUN_1400c5f70(DAT_14014d4c0);
+  DAT_14014d4c0 = (LPVOID)0x0;
+  return 1;
+}
+
+

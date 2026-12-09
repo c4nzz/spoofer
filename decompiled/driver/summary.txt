@@ -1,0 +1,9 @@
+program: HwidSpoofer.sys
+executable path: /C:/Users/muhta/OneDrive/Belgeler/Varsayılan Proje/HexRDm_src/driver/HwidSpoofer.sys
+format: Portable Executable (PE)
+language: x86:LE:64:default
+compiler: visualstudio:unknown
+image base: 140000000
+functions: total=47 decompiled=47 failed=0
+sha256: 06e59100140a20591c3996d66f00442ed14253476af9a193f4e031c79439dee4
+md5: 3016cfb8105ef8809d0df5b663afebb5

@@ -1,0 +1,10 @@
+function	strings
+0x140001044-0x1400010A7	\Driver\Nyxoria_%08X
+0x1400012C0-0x140001417	@USVWAVH | \Device\NyxoriaFilter | \DosDevices\NyxoriaFilter
+0x1400014D0-0x140001518	\DosDevices\NyxoriaFilter
+0x140001938-0x140001ABC	\??\PhysicalDrive%lu
+0x140001B44-0x140001C9E	\??\C:\
+0x140001CA0-0x140001DB7	fD9 t
+0x140001DB8-0x140001EE4	BaseBoardSerialNumber | ChassisSerialNumber | MachineGuid | ProductId | SystemSerialNumber | \Registry\Machine\HARDWARE\DESCRIPTION\System\BIOS | \Registry\Machine\SOFTWARE\Microsoft\Cryptography | \Registry\Machine\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+0x14000204C-0x140002995	(null) | D9\$`
+0x140002E80-0x140002EC3	AQAPRQPH

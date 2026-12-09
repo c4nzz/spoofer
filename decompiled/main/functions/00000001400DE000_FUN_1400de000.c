@@ -1,0 +1,11 @@
+// FUN_1400de000 @ 1400de000  size=0x20
+
+void FUN_1400de000(void)
+
+{
+  FUN_140047360(&DAT_14014a288);
+  FUN_1400473d0(&DAT_14014a278);
+  return;
+}
+
+
